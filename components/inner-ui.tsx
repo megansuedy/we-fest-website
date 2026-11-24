@@ -20,12 +20,11 @@ type InnerHeroProps = {
   secondaryLabel?: string;
   sponsorLogo?: FestivalPhoto;
   artwork: ReactNode;
-  showLocation?: boolean;
 };
 
 export function InnerHero({
   slug, title, accent, description, action, actionHref, secondaryHref,
-  secondaryLabel, sponsorLogo, artwork, showLocation = true,
+  secondaryLabel, sponsorLogo, artwork,
 }: InnerHeroProps) {
   const page = registry.find(item => item.slug === slug);
   const parent = registry.find(item => item.slug === page?.parent);
@@ -47,7 +46,6 @@ export function InnerHero({
               {action && actionHref && <FestivalButton href={actionHref}>{action}</FestivalButton>}
               {secondaryHref && <a className="wf-text-link" href={secondaryHref}>{secondaryLabel ?? "Explore the details"}<ArrowDown /></a>}
             </div>
-            {showLocation && <div className="wf-hero-location"><span>AUG 4–7, 2027</span><i />Soo Pass Ranch · Detroit Lakes, MN</div>}
           </div>
           <div className="wf-hero-art">
             {artwork}

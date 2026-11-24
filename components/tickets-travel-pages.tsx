@@ -77,11 +77,9 @@ export function LodgingContent() {
           <p>Ask your hotel about transportation before booking. The Chamber&apos;s published shuttle information still refers to 2026; 2027 routes, hours, and rates are awaiting confirmation.</p>
           <div className="wf-actions">
             <FestivalButton href="/map-parking">Explore arrival options</FestivalButton>
-            <a className="wf-text-link" href="tel:2188479202">Chamber: 218-847-9202</a>
           </div>
         </div>
       </div>
-      <SourceNote href={data.lodging.directory} label="Detroit Lakes lodging directory"/>
     </Section>
   </>;
 }
