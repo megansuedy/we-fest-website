@@ -186,9 +186,25 @@ export function VIPContent() {
   return (
     <>
       <PageNav items={[
-        ["VIP perks", "perks"], ["Life in VIP", "vip-life"], ["Maps", "vip-maps"],
+        ["Life in VIP", "vip-life"], ["VIP perks", "perks"], ["Maps", "vip-maps"],
         ["Meals & services", "vip-schedule"], ["Gallery", "vip-gallery"],
       ]} />
+      <Section id="vip-life">
+        <VIPVideo />
+        <div className="wf-vip-life-copy">
+          <div>
+            <p className="wf-eyebrow">Good company. Great seats.</p>
+            <h2>Live it up in VIP.</h2>
+          </div>
+          <div>
+            <FeatureList items={data.vip.verified2027Benefits} />
+            <div className="wf-actions">
+              <FestivalButton href={data.sourceUrls.vipVendor}>Buy now</FestivalButton>
+              <span className="wf-inline-price">{data.tickets[0].price}</span>
+            </div>
+          </div>
+        </div>
+      </Section>
       <Section id="perks" kicker="VIP Treatment" title="Benefits & Perks">
         <div className="wf-benefit-grid">
           {benefits.map(({ title, text, photo }) => (
@@ -206,22 +222,6 @@ export function VIPContent() {
           <Link href="/tickets-passes#addon-camp-access">Camp Access wristband</Link>{" "}
           is still required to enter the campgrounds.
         </Note>
-      </Section>
-      <Section id="vip-life">
-        <VIPVideo />
-        <div className="wf-vip-life-copy">
-          <div>
-            <p className="wf-eyebrow">Good company. Great seats.</p>
-            <h2>Live it up in VIP.</h2>
-          </div>
-          <div>
-            <FeatureList items={data.vip.verified2027Benefits} />
-            <div className="wf-actions">
-              <FestivalButton href={data.sourceUrls.vipVendor}>Buy now</FestivalButton>
-              <span className="wf-inline-price">{data.tickets[0].price}</span>
-            </div>
-          </div>
-        </div>
       </Section>
       <Section id="vip-maps" kicker="Know your way around" title="VIP Seating Chart">
         <VIPMaps />
