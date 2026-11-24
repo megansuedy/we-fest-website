@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Beer, ChevronLeft, ChevronRight, ConciergeBell, Martini, TicketCheck, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 import Link from "next/link";
 import { Tabs } from "radix-ui";
@@ -28,6 +28,33 @@ const benefits = [
     title: "Meals are part of the plan",
     text: "Dinner Thursday through Saturday, plus lunch Friday and Saturday.",
     photo: festivalPhoto("vip-benefit-meals"),
+  },
+];
+
+const services = [
+  {
+    title: "VIP West Bar",
+    text: "Find the second VIP bar on the west side of the stage, just behind the Grandstand.",
+    photo: festivalPhoto("vip-service-west-bar"),
+    color: "green",
+  },
+  {
+    title: "VIP Cocktail Menu",
+    text: "Order specialty cocktails for purchase alongside the complimentary drinks.",
+    photo: festivalPhoto("vip-service-cocktails"),
+    color: "red",
+  },
+  {
+    title: "VIP Concierge Gazebo",
+    text: "Stop by with questions from 10 AM – 5 PM, Thursday through Saturday. The gazebo is between Sponsor Tailgate and VIP Camping.",
+    photo: festivalPhoto("vip-service-concierge"),
+    color: "teal",
+  },
+  {
+    title: "Fast Lane Access",
+    text: "Premium Platinum, Platinum, and Prancing Pony members get express entry at the East VIP Gate and easy access between East VIP Hospitality and venue seating.",
+    photo: festivalPhoto("vip-service-entry"),
+    color: "gold",
   },
 ];
 
@@ -187,7 +214,7 @@ export function VIPContent() {
     <>
       <PageNav items={[
         ["Life in VIP", "vip-life"], ["VIP perks", "perks"], ["Maps", "vip-maps"],
-        ["Meals & services", "vip-schedule"], ["Gallery", "vip-gallery"],
+        ["Meals & services", "vip-schedule"], ["VIP FAQs", "vip-faqs"], ["Gallery", "vip-gallery"],
       ]} />
       <Section id="vip-life">
         <VIPVideo />
@@ -241,27 +268,20 @@ export function VIPContent() {
           </InfoCard>
         </div>
         <h3 className="wf-vip-services-heading">Get ready to experience life as a VIP</h3>
-        <div className="wf-card-grid two wf-vip-services">
-          <InfoCard title="VIP West Bar">
-            <Beer className="wf-vip-service-icon" aria-hidden="true" />
-            <p>Find the second VIP bar on the west side of the stage, just behind the Grandstand.</p>
-          </InfoCard>
-          <InfoCard title="VIP Cocktail Menu">
-            <Martini className="wf-vip-service-icon" aria-hidden="true" />
-            <p>Order specialty cocktails for purchase alongside the complimentary drinks.</p>
-          </InfoCard>
-          <InfoCard title="VIP Concierge Gazebo">
-            <ConciergeBell className="wf-vip-service-icon" aria-hidden="true" />
-            <p>Stop by with questions from 10 AM – 5 PM, Thursday through Saturday. The gazebo is between Sponsor Tailgate and VIP Camping.</p>
-          </InfoCard>
-          <InfoCard title="Fast Lane Access">
-            <TicketCheck className="wf-vip-service-icon" aria-hidden="true" />
-            <p>Premium Platinum, Platinum, and Prancing Pony members get express entry at the East VIP Gate and easy access between East VIP Hospitality and venue seating.</p>
-          </InfoCard>
+        <div className="wf-vip-services">
+          {services.map(({ title, text, photo, color }) => (
+            <article className={`wf-vip-service-card wf-vip-service-${color}`} key={title}>
+              <FestivalImage photo={photo} loading="lazy" />
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
         </div>
         <Note>
           A big WE Fest <strong>thank you to COUNTRY Financial</strong> for making our VIPs feel extra special year after year!
         </Note>
+      </Section>
+      <Section id="vip-faqs" title="VIP FAQs">
         <FAQList items={[
           { question: "Can we share a VIP wristband?", answer: "A VIP wristband stays with the same guest throughout the weekend." },
           { question: "Do I need a separate camping pass?", answer: <>Yes. Campsites and Camp Access wristbands are separate from VIP concert admission.{" "}<Link href="/camping">Find more camping information</Link>.</> },
