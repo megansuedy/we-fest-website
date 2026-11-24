@@ -1,4 +1,5 @@
 "use client";
+import {festivalPhoto} from '@/lib/festival-photos';
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { ArrowUpRight, Pause, Play, Volume2, VolumeX } from "lucide-react";
@@ -29,15 +30,15 @@ export function ArtistPreviews(){
   return <><div className="artist-audio-bar"><p className="artist-audio-hint">Hover to hear the headliners</p><Button className="music-toggle" variant="ghost" onClick={toggle} aria-pressed={enabled}>{enabled?<Volume2 />:<VolumeX />}{enabled?'Music on':'Enable music'}</Button><span className="sr-only" role="status">{notice}</span></div><div className="artist-photos">{artists.map((artist,i)=><div key={artist.name} className="artist-item"><a href={artist.href} className={`artist-photo artist-${artist.style} ${active===i?'is-playing':''}`} aria-label={`${artist.name} — artist page`} onPointerEnter={e=>{if(e.pointerType==='mouse')play(i)}} onPointerLeave={()=>{hovered.current=null;stop()}} onFocus={()=>play(i)} onBlur={()=>{hovered.current=null;stop()}} onClick={stop}><img src={'/assets/'+artist.photo} alt={artist.name} /><span className="artist-open"><ArrowUpRight /></span><span className="artist-now-playing" aria-hidden="true"><i /><i /><i /><i /><i /></span></a><div className="artist-track"><button onClick={()=>{if(active===i){stop();return}if(!enabledRef.current){enabledRef.current=true;setEnabled(true)}play(i)}} aria-label={`${active===i?'Stop':'Play'} ${artist.song} preview`}>{active===i?<Pause />:<Play />}<span>{artist.song}</span></button><a href={artist.musicUrl} target="_blank" rel="noreferrer" aria-label={`Listen to ${artist.name} on Spotify`}>Spotify <ArrowUpRight /></a></div></div>)}</div><audio ref={audio} preload="none" onEnded={()=>setActive(null)} /></>;
 }
 
-const partySets=[
-  [{file:'86-1174.webp',position:'50% 8%',alt:'WE Fest fans smiling in the concert seats'},{file:'87-1212.webp',position:'50% 20%',alt:'Friends making memories at WE Fest'},{file:'87-1215.webp',position:'50% 55%',alt:'Festival fans celebrating together'},{file:'87-1217.webp',position:'50% 0%',alt:'Friends enjoying the WE Fest VIP experience'}],
-  [{file:'86-1175.webp',position:'50% 0%',alt:'Friends together at WE Fest'},{file:'87-1214.webp',position:'50% 8%',alt:'Summer fun at the campground'},{file:'87-1218.webp',position:'50% 25%',alt:'Country music fans together at the Ranch'},{file:'87-1219.webp',position:'50% 0%',alt:'A night of good times at WE Fest'}],
+const partySets = [
+  (['home-party-first-1','home-party-first-2','home-party-first-3','home-party-first-4'] as const).map(festivalPhoto),
+  (['home-party-second-1','home-party-second-2','home-party-second-3','home-party-second-4'] as const).map(festivalPhoto),
 ];
 export function PartyPhotos(){
   const [index,setIndex]=useState(0),[visible,setVisible]=useState(false),[paused,setPaused]=useState(false),[reduced,setReduced]=useState(false);const ref=useRef<HTMLDivElement>(null);
   useEffect(()=>{const media=matchMedia('(prefers-reduced-motion: reduce)');const change=()=>setReduced(media.matches);change();media.addEventListener('change',change);const observer=new IntersectionObserver(entries=>setVisible(entries[0]?.isIntersecting??false),{threshold:.1});if(ref.current)observer.observe(ref.current);return()=>{observer.disconnect();media.removeEventListener('change',change)}},[]);
   useEffect(()=>{if(!visible||paused||reduced)return;const id=setInterval(()=>{if(!document.hidden)setIndex(i=>(i+1)%4)},2000);return()=>clearInterval(id)},[visible,paused,reduced]);
-  return <div ref={ref} className="party-photos" aria-label="WE Fest photo slideshow">{partySets.map((photos,row)=><div key={row} className="party-photo-cell">{photos.map((photo,i)=><img key={photo.file} src={'/assets/'+photo.file} style={{objectPosition:photo.position}} alt={index===i?photo.alt:''} aria-hidden={index!==i} className={index===i?'active':''} loading="lazy" />)}</div>)}<Button className="photo-pause" variant="ghost" onClick={()=>setPaused(p=>!p)} aria-label={paused?'Play photo slideshow':'Pause photo slideshow'} aria-pressed={paused}>{paused?<Play />:<Pause />}</Button></div>
+  return <div ref={ref} className="party-photos" aria-label="WE Fest photo slideshow">{partySets.map((photos,row)=><div key={row} className="party-photo-cell">{photos.map((photo,i)=><img key={photo.src} src={photo.src} style={{objectPosition:'50% 35%'}} alt={index===i?photo.alt:''} aria-hidden={index!==i} className={index===i?'active':''} loading="lazy" />)}</div>)}<Button className="photo-pause" variant="ghost" onClick={()=>setPaused(p=>!p)} aria-label={paused?'Play photo slideshow':'Pause photo slideshow'} aria-pressed={paused}>{paused?<Play />:<Pause />}</Button></div>
 }
 
 export function WordHighlight({text,start=0,total}:{text:string;start?:number;total?:number}){
