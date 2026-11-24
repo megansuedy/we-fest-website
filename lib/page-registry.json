@@ -98,20 +98,9 @@
     ]
   },
   {
-    "slug": "getting-there",
-    "title": "Getting There",
-    "parent": "home",
-    "group": "Travel",
-    "description": "Navigation hub for arrival and transportation.",
-    "photo": "87-1215.webp",
-    "sections": [
-      "Plan Your Arrival"
-    ]
-  },
-  {
     "slug": "map-parking",
     "title": "Map & Parking",
-    "parent": "getting-there",
+    "parent": "home",
     "group": "Travel",
     "description": "Find your route, parking, and arrival options.",
     "photo": "82-1093.webp",

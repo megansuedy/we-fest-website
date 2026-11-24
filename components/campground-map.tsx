@@ -166,7 +166,11 @@ function MapAmenities({accessibleSelected, onAccessibleCamping}: {
   </g>;
 }
 
-export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string) => void}) {
+export function CampgroundMap({onCampgroundLink, campgroundPath = '', hilltopMap}: {
+  onCampgroundLink?: (id: string) => void;
+  campgroundPath?: string;
+  hilltopMap?: string;
+}) {
   const markers = useRef(new Map<string, SVGGElement>());
   const [selected, setSelected] = useState('');
   const [hovered, setHovered] = useState('');
@@ -220,6 +224,8 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
                 <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
               </g>;
             })}
+            {hilltopMap && <rect x="536" y="524" width="316" height="130" rx="12"
+              className="wf-camp-hilltop-highlight" aria-hidden="true"/>}
             <RanchLabels/>
             <TooltipProvider delayDuration={100}>
               <MapAmenities accessibleSelected={selected === 'accessible'} onAccessibleCamping={element => {
@@ -235,7 +241,7 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
           <h4>{camp.name}</h4>
           <p>{camp.detail}</p>
           <p>{camp.concerts}. {camp.power}.</p>
-          {selected && <a href={'#campground-' + camp.id} onClick={() => onCampgroundLink(camp.id)}>See campground details <ArrowDown aria-hidden="true"/></a>}
+          {selected && <a href={campgroundPath + '#campground-' + camp.id} onClick={() => onCampgroundLink?.(camp.id)}>See campground details <ArrowDown aria-hidden="true"/></a>}
         </div>}
       </div>
       <div className="wf-camp-map-foot">
@@ -244,8 +250,11 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
             <svg viewBox="-15 -15 30 30" aria-hidden="true"><MapSymbol kind={kind}/></svg>{symbolStyles[kind].label}
           </li>)}
         </ul>
-        <p>Hover over or tap a map icon for its name. Select a campground for details. Locations are approximate. Restrooms are available in every campground.</p>
-        <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>
+        {hilltopMap ? <p>The outlined area shows Hilltop Parking &amp; Transit, including the West Gate shuttle stop and ride-share area.</p>
+          : <p>Hover over or tap a map icon for its name. Select a campground for details. Locations are approximate. Restrooms are available in every campground.</p>}
+        <a href={hilltopMap ?? officialCampgroundMap} target="_blank" rel="noreferrer">
+          {hilltopMap ? 'Open official Hilltop shuttle map' : 'Open official ranch map'}
+        </a>
       </div>
     </div>
   );
