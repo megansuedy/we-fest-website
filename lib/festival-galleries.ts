@@ -41,7 +41,6 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
   stay: {title: 'Make Yourself at Home', photos: camping},
   camping: {title: 'Camping, Where the Fun happens', photos: camping},
   'off-site-lodging': {title: 'Settle In Near the Ranch', photos: aroundTheRanch},
-  'getting-there': {title: 'On the Road to the Ranch', photos: aroundTheRanch},
   'map-parking': {title: 'Get Your Bearings', photos: aroundTheRanch},
   music: {title: 'Live from WE Fest', photos: music},
   'festival-history': {title: 'Memories from the Main Stage', photos: music},
