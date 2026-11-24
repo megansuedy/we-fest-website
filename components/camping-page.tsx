@@ -1,13 +1,14 @@
 "use client";
 
 import {useState} from 'react';
-import {Accessibility, Check, Crown, Droplets, Headphones, MapPin, Plug, Tent, Users, Waves} from 'lucide-react';
+import {Accessibility, Check, ChevronDown, Crown, Droplets, Headphones, MapPin, Plug, Tent, Users, Waves} from 'lucide-react';
+import {CampingGallery} from '@/components/camping-gallery';
 import {CampingVideo} from '@/components/camping-video';
 import {CampgroundMap} from '@/components/campground-map';
 import {FestivalImage} from '@/components/festival-image';
 import {FAQList, FeatureList, Note, PageNav, Section} from '@/components/inner-ui';
 import {FestivalButton} from '@/components/site-chrome';
-import {campgroundFeatures, campgrounds, packingList, prohibitedItems, siteSetup} from '@/lib/camping-page';
+import {campgroundFeatures, campgrounds, officialCampgroundMap, packingList, prohibitedItems, ranchDirections, siteSetup} from '@/lib/camping-page';
 import {festivalPhoto} from '@/lib/festival-photos';
 import data from '@/lib/ticket-data.json';
 
@@ -84,7 +85,12 @@ export function CampingContent() {
     <Section id="camp-map" kicker="Campsite Map" title="Find Your Campsite on the Map">
       <CampgroundMap onCampgroundLink={id => {
         setFilter('All campgrounds');
-        requestAnimationFrame(() => document.getElementById('campground-' + id)?.scrollIntoView());
+        requestAnimationFrame(() => {
+          const card = document.getElementById('campground-' + id);
+          const details = card?.querySelector('details');
+          if (details) details.open = true;
+          card?.scrollIntoView();
+        });
       }}/>
     </Section>
 
@@ -102,16 +108,17 @@ export function CampingContent() {
                 : <Accessibility aria-hidden="true"/>}
               <h3>{camp.name}</h3>
             </div>
-            <p>{camp.detail}</p>
             <ul className="wf-camp-tags">
               {camp.features.map(feature => {
                 const Icon = featureIcons[feature];
                 return <li key={feature}><Icon aria-hidden="true"/>{campgroundFeatures[feature]}</li>;
               })}
             </ul>
-            <div className="wf-camp-profile-links">
+            <details className="wf-camp-profile-details">
+              <summary>Full description <ChevronDown aria-hidden="true"/></summary>
+              <p>{camp.description}</p>
               {camp.id === 'accessible' && <a className="wf-inline-link" href="/accessibility-information">Accessibility details</a>}
-            </div>
+            </details>
           </article>
         ))}
       </div>
@@ -128,9 +135,9 @@ export function CampingContent() {
             <tbody>
               <tr><th scope="row">Sat, July 31</th><td>VIP drop-off only, no overnight camping</td><td>{vipTimes[0]?.hours}</td></tr>
               <tr><th scope="row">Sun, August 1</th><td>VIP drop-off only, no overnight camping</td><td>{vipTimes[1]?.hours}</td></tr>
-              {data.camping.checkIn.slice(1, 3).map(day => <tr key={day.date}><th scope="row">{day.date}</th><td>{day.description}</td><td>{'hours' in day ? day.hours : 'Closed'}</td></tr>)}
+              {data.camping.checkIn.slice(1, 3).map((day, index) => <tr key={day.date}><th scope="row">{index === 0 ? "Mon, August 2" : "Tue, August 3"}</th><td>{day.description}</td><td>{'hours' in day ? day.hours : 'Closed'}</td></tr>)}
               <tr><th scope="row">Tue, August 3</th><td>VIP early arrival with the VIP pass</td><td>{vipTimes[2]?.hours}</td></tr>
-              <tr><th scope="row">August 4–7, 2027</th><td>All campers welcome</td><td>{data.camping.checkIn[3].hours}</td></tr>
+              <tr><th scope="row">Wed, August 4 – Sat, August 7</th><td>All campers welcome</td><td>{data.camping.checkIn[3].hours}</td></tr>
             </tbody>
           </table>
         </div>
@@ -142,8 +149,8 @@ export function CampingContent() {
       </div>
       <Note>Check in before the booth closes at 10 PM. Confirm early-arrival hours on your pass before traveling.</Note>
       <div className="wf-card-grid three wf-camp-useful">
-        <article><MapPin aria-hidden="true"/><h3>Driving in</h3><p>Starting Thursday, County Highway 22 is southbound only. Blue Ox campers arriving Thursday or later should approach from the north.</p></article>
-        <article><Droplets aria-hidden="true"/><h3>Showers and supplies</h3><p>Every campground has free showers, restrooms and water access. Buy ice, firewood and bottled water near the tollbooths daily from 1–7 PM.</p></article>
+        <article><MapPin aria-hidden="true"/><h3>Driving in</h3><p>Starting Thursday, County Highway 22 is southbound only. Blue Ox campers arriving Thursday or later should approach from the north.</p><a className="wf-inline-link" href={ranchDirections} target="_blank" rel="noreferrer">Get directions</a></article>
+        <article><Droplets aria-hidden="true"/><h3>Showers and supplies</h3><p>Every campground has free showers, restrooms and water access. Buy ice, firewood and bottled water near the tollbooths daily from 1–7 PM.</p><a className="wf-inline-link" href={officialCampgroundMap} target="_blank" rel="noreferrer">View official campground map</a></article>
         <article><Tent aria-hidden="true"/><h3>Early access</h3><p>Early-arrival passes are available for each campground. Bring your campsite pass, campground wristband and 3-day admission.</p><a className="wf-inline-link" href={wristband.href}>Find early-arrival passes</a></article>
       </div>
     </Section>
@@ -181,5 +188,6 @@ export function CampingContent() {
         </details>
       </div>
     </Section>
+    <CampingGallery/>
   </>;
 }
