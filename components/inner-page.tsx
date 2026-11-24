@@ -5,15 +5,16 @@ import {ArrowUpRight} from "lucide-react";
 import registry from "@/lib/page-registry.json";
 import {SiteHeader,SiteFooter,InnerFestivalBanner,FestivalButton} from "@/components/site-chrome";
 import {InnerHero,Section,InfoCard,FAQList,Note,FeatureList,Reveal} from "@/components/inner-ui";
-import {TicketsContent,VIPContent,StayContent,CampingContent,LodgingContent,GettingThereContent,MapParkingContent} from "@/components/tickets-travel-pages";
+import {TicketsContent,StayContent,CampingContent,LodgingContent,GettingThereContent,MapParkingContent} from "@/components/tickets-travel-pages";
+import {VIPContent} from "@/components/vip-page";
 import {MusicContent,HistoryContent,ExperienceContent} from "@/components/music-experience-pages";
 import {FestivalInfoContent,FAQsContent,AccessibilityContent,SponsorsContent,WorkContent,VolunteeringContent,PressContent,AppContent,WristbandContent,ContactContent} from "@/components/festival-info-pages";
 
-type Hero={title:string;accent:string;description:string;photo:FestivalPhoto;action?:string;actionHref?:string;secondaryHref?:string;secondaryLabel?:string};
+type Hero={title:string;accent:string;description:string;photo:FestivalPhoto;action?:string;actionHref?:string;secondaryHref?:string;secondaryLabel?:string;sponsorLogo?:FestivalPhoto};
 const heroes:Record<string,Hero>={
  'privacy-policy':{title:'Your information.',accent:'Your choices.',description:'Understand how to find WE Fest’s privacy policy and reach the team with a question.',action:'Read privacy information',actionHref:'#privacy',photo:festivalPhoto('hero-privacy-policy')},
  'tickets-passes':{title:'Find your tickets',accent:'and passes.',description:'Big-stage moments, a spot for your lawn chair, or the whole VIP experience. Find your ticket to Country Heaven in ’27.',action:'Find your ticket',actionHref:'#ticket-finder',secondaryHref:'#seating',secondaryLabel:'Explore the seating map',photo:festivalPhoto('hero-tickets-passes')},
- 'vip-experience':{title:'Experience',accent:'VIP',description:'A great seat, good company, and a little extra comfort. Discover the VIP Experience hosted by COUNTRY Financial.',action:'Buy now',actionHref:'https://wefest.frontgatetickets.com/event/aorfmiwex6ha8o6j',secondaryHref:'#perks',secondaryLabel:'See the VIP perks',photo:festivalPhoto('hero-vip-experience')},
+ 'vip-experience':{title:'Experience',accent:'VIP',description:'A great seat, good company, and a little extra comfort. Discover the VIP Experience hosted by COUNTRY Financial.',action:'Buy now',actionHref:'https://wefest.frontgatetickets.com/event/aorfmiwex6ha8o6j',sponsorLogo:{src:'/assets/inner/vip-host.png',alt:'COUNTRY Financial',width:600,height:166},photo:festivalPhoto('hero-vip-experience')},
  stay:{title:'Stay awhile.',accent:'Make it yours.',description:'Make camp at the ranch or find your own home base in Detroit Lakes. There’s more than one way to settle into the weekend.',action:'Explore camping',actionHref:'/camping',secondaryHref:'/off-site-lodging',secondaryLabel:'Find off-site lodging',photo:festivalPhoto('hero-stay')},
  camping:{title:'Make friends.',accent:'Make camp.',description:'The good times don’t stop when the last song ends. Find a campsite, bring your crew, and make the ranch your home for the weekend.',action:'Find a campsite',actionHref:'#site-types',secondaryHref:'#camp-map',secondaryLabel:'Explore the campground map',photo:festivalPhoto('hero-camping')},
  'off-site-lodging':{title:'Your home base.',accent:'Your happy place.',description:'Make it a Detroit Lakes getaway. Find a place to recharge, then get back to the music.',action:'Explore local stays',actionHref:'#main-content',photo:{src:'/assets/inner/lodging.jpg',alt:'Lodging in the Detroit Lakes area',width:800,height:600}},

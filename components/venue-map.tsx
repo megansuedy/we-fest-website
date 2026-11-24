@@ -172,10 +172,6 @@ export function VenueMap() {
           <li key={group}><span className="wf-seat-swatch" style={{background: colors.fill}}/>{group}</li>
         ))}
       </ul>
-      <div className="wf-seating-source">
-        <p>Diagram based on the official venue map. Locations are approximate.</p>
-        <a href="/assets/inner/map-venue.jpg">View original venue map</a>
-      </div>
       <dialog ref={dialog} className="wf-seating-dialog" aria-label={title + ' enlarged'}
         onClose={() => setExpanded(false)}
         onClick={event => {if (event.target === event.currentTarget) dialog.current?.close()}}>

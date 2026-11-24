@@ -688,5 +688,105 @@
     "width": 1920,
     "height": 1280,
     "sha256": "ae4f0007eb2431bc049a6b8c1d3b892bb56a012ac16f78cf498d8fa800702ae0"
+  },
+  "vip-benefit-seats": {
+    "file": "library/vip-benefit-seats.webp",
+    "alt": "Fans settle into rows of stadium seats in the VIP section",
+    "id": "1WfUxHHIeqcWEE4OwGiSngDFlFgBdR-Lz",
+    "filename": "VIP_View_Fans_Day1_Aly Goelzer_257A6916.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "b7025cccab54d22f62dc68f27e60cec7c251dbc05705677fec0963b1acad3cfe"
+  },
+  "vip-benefit-lounge": {
+    "file": "library/vip-benefit-lounge.webp",
+    "alt": "Sofas and chairs in the shaded COUNTRY Financial VIP hospitality lounge",
+    "id": "19c5Cqhz3klSqulEspg3KqlkWNRFxViV-",
+    "filename": "VIP_Fans_Day1_Aly Goelzer_257A6435.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "acad8849101d1bd2eda093060829b1ab72abcbad21a862d9029e0810678b77b9"
+  },
+  "vip-benefit-meals": {
+    "file": "library/vip-benefit-meals.webp",
+    "alt": "A guest serves herself from the catered VIP buffet",
+    "id": "1y7apuEe6NIE9xt2PdwIfbp2yeT5MauHP",
+    "filename": "VIP_Day3_Aly Goelzer_257A3833.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "58fd044c27549b3eb11ebead4a52020f29d6f1d79b45868d5c26fe17ee2b6ec1"
+  },
+  "vip-gallery-friends": {
+    "file": "library/vip-gallery-friends.webp",
+    "alt": "Three friends cheer from the VIP deck overlooking the concert bowl",
+    "id": "1FXXRr5b3HuQHx9xR0CC6tomDo99jU9PI",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4174.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1904,
+    "height": 1920,
+    "sha256": "f792324fd1e781d7da71d3698b99721ab2218579f96969f2aec1abd0722dc579"
+  },
+  "vip-gallery-west-bar": {
+    "file": "library/vip-gallery-west-bar.webp",
+    "alt": "Two friends pose with a pink inflatable guitar at a VIP bar",
+    "id": "1H9d53TLUSWKPrHVmwm5S_r23oPIloTxD",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4199.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1309,
+    "sha256": "b0bf1c903afcd053a7a2fc4ee740d33006230666857aad349a1a4978d823d79e"
+  },
+  "vip-gallery-hat-bar": {
+    "file": "library/vip-gallery-hat-bar.webp",
+    "alt": "A smiling festivalgoer tries on a cowboy hat in VIP",
+    "id": "1gu4ZNfQr_6F63MNG8BLaDap5kCjxCjv0",
+    "filename": "HatBar_VIP_Fans_Day1_Aly Goelzer_257A6427.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "7de5a47cd85f4dba75bc716c11ac0c25d933e8a3d3fd1b041f79eb573f24b396"
+  },
+  "vip-gallery-deck": {
+    "file": "library/vip-gallery-deck.webp",
+    "alt": "Two friends pose together on the covered VIP deck",
+    "id": "1tjp-IUU6PrCaqeVH9E5hzirTKCef28zO",
+    "filename": "VIP_View_Fans_Day1_Aly Goelzer_257A6922.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1280,
+    "height": 1920,
+    "sha256": "a06a4cbab1289c8f41a574bb29093e2e4c9189c891d41754bd52f5f8114f47ba"
+  },
+  "vip-gallery-crew": {
+    "file": "library/vip-gallery-crew.webp",
+    "alt": "Four festivalgoers in matching flame-print shirts pose with their drinks",
+    "id": "1cPm9vlWql6zhc41BdcPRbmb3EFNC285B",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A3775.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "4b6eb32d3b0a085e113d93aef8b3db174204baa383b2dc0aa3bda38407c23e6b"
+  },
+  "vip-gallery-stage-sunset": {
+    "file": "library/vip-gallery-stage-sunset.webp",
+    "alt": "The sun sets behind the lighting and screens on the main stage",
+    "id": "1JzjMK-zEWqy0vt-aZfk5bxpE9zYVHRr8",
+    "filename": "VIP Area_Day2_Aly Goelzer_257A0101.jpg",
+    "folder": "FRIDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "058c5d6bf074411ff1a51a1016bed53d2b58fb88cdee98ae8d65db340cae26eb"
+  },
+  "vip-gallery-toast": {
+    "file": "library/vip-gallery-toast.webp",
+    "alt": "A group in cowboy hats gathers for drinks inside VIP hospitality",
+    "id": "1MO_DRMAX24JuOnoyG0v1tKaiDWCuS2NQ",
+    "filename": "VIP_Fans_Day2_Aly Goelzer_257A0764.jpg",
+    "folder": "FRIDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1514,
+    "sha256": "16e17430f18b5d33eb315f8293c1a6341edf876284054ac3eecc7db461a828fe"
   }
 }
