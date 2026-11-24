@@ -1,0 +1,692 @@
+{
+  "hero-tickets-passes": {
+    "file": "library/hero-tickets-passes.webp",
+    "alt": "Concertgoers cheer with their hands raised at WE Fest",
+    "id": "1WlAp6v6WaSpp7cTj1dgnv84F6xceSPFS",
+    "filename": "Fans_Day1_Aly Goelzer_A58I9498.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1224,
+    "sha256": "1ef873f29a80ae99ccea8c2fb1dca5fda68c353a0d314cbdb3358c95ff6ece7f"
+  },
+  "hero-vip-experience": {
+    "file": "library/hero-vip-experience.webp",
+    "alt": "Festival fans watch the show from the covered VIP seating area",
+    "id": "1wl9ESGSXRqXkUmKuSkz8ikrZaUFAH3pz",
+    "filename": "VIP_Seating_Venue_Day3_AlyGoelzer_A58I2990.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "9cf1b7962afb7fcde64739b7baa94a7223452008abda54daadda62d5096cdba4"
+  },
+  "hero-stay": {
+    "file": "library/hero-stay.webp",
+    "alt": "A group of festival campers gathers under a canopy beside their RV",
+    "id": "135pT4R4UqRcbZXaBSxW9-rIzF7sxA0_G",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A9125.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1920,
+    "height": 1283,
+    "sha256": "4732b7411e7d663210351c97ef0efc540d8bd22a121822bb4849acceec835273"
+  },
+  "hero-camping": {
+    "file": "library/hero-camping.webp",
+    "alt": "Friends celebrate together at their shady WE Fest campsite",
+    "id": "1TixE3kWPTfEIT_qI1PnaiZaUob6p4R9Q",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8676.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "de697eac6f0c33a169762bf0f80add728e2ff8b45d15208b663704baf342f739"
+  },
+  "hero-getting-there": {
+    "file": "library/hero-getting-there.webp",
+    "alt": "WE Fest fans get off a yellow shuttle bus beside the festival entrance",
+    "id": "1Ej_5JPth5NUZjN9ZM_sD3Ha5FSq0yTyY",
+    "filename": "ShuttleBus_fans_Day 1_AlyGoelzer_257A6334.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "13cc2083b2842a9c341831766f71485f813a6fc9ced5a990b0d5f3309dc95758"
+  },
+  "hero-map-parking": {
+    "file": "library/hero-map-parking.webp",
+    "alt": "Fans walk along the road toward the West Gate at Soo Pass Ranch",
+    "id": "1IoscYuUiYCVSGjUBkZqmbHNiVooc2qwZ",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6227.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "083236edccca691de14fb8ce09c0031e5426e4fef5bfee113190fcef406414ee"
+  },
+  "hero-music": {
+    "file": "library/hero-music.webp",
+    "alt": "A crowd faces the colorfully lit stage during a past WE Fest performance",
+    "id": "1QJJAmCd61olsOqfsuoQx205Du0LuxrKQ",
+    "filename": "Copy of Good light crowd with CA.jpg",
+    "folder": "WEDNESDAY/Collins Faves - dups",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "491a0f80333361001d2faa5233a1d144f382382af9137b141275b84662f350ec"
+  },
+  "hero-festival-history": {
+    "file": "library/hero-festival-history.webp",
+    "alt": "Fireworks burst over the Main Stage and a nighttime WE Fest crowd in 2026",
+    "id": "18f2Zej11GxpUWsqil7_zGcwwpcUHTL9L",
+    "filename": "AD4I3821.jpg",
+    "folder": "SATURDAY/PHOTO/fireworks",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "3874c718f699a5e6f5d7162c6078a002ec1fe8eb488eb3caf9aa9c25cbd71bfc"
+  },
+  "hero-experience": {
+    "file": "library/hero-experience.webp",
+    "alt": "The Neon Saloon guitar sign stands against a colorful evening sky at WE Fest",
+    "id": "1v0yuHaH2FyurzAKkZeAoPBdEoyQyb34Y",
+    "filename": "NeonSaloon_Day1_Aly Goelzer_257A7966.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "1b7735ae61929215d6a04eef7987d2627dce6ebefa9b7471ed958c23806e84ee"
+  },
+  "hero-festival-info": {
+    "file": "library/hero-festival-info.webp",
+    "alt": "WE Fest attendees line up outside the marked West Gate",
+    "id": "1Atl2ZCahCVESo4RwFWLS6Wmw7NUAAeKV",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6219.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1511,
+    "sha256": "e2309615eeefaa64cf21875a821a73f3cc6a4e164a39fb67c2c7b9c01a53fda5"
+  },
+  "hero-sponsors": {
+    "file": "library/hero-sponsors.webp",
+    "alt": "A WE Fest guest spins a prize wheel at a partner booth",
+    "id": "1BE1marqglFe7h0GoHgwynz90jdZ0o8ab",
+    "filename": "Nicolett Law_Sponsor_Day2_Aly Goelzer_257A9331.jpg",
+    "folder": "FRIDAY/PHOTO/Sponsorship",
+    "width": 1920,
+    "height": 1416,
+    "sha256": "c56202cb3f162355c5d956edfe3030c3da1dfd5baa27d6b67215419f4a665482"
+  },
+  "hero-work-at-wefest": {
+    "file": "library/hero-work-at-wefest.webp",
+    "alt": "A smiling WE Fest crew member walks beside the concert seating",
+    "id": "1qSmIgeMZI6a2iQi6i-ZC8mUnQlCX9kFU",
+    "filename": "Staff_Day3_Aly Goelzer_257A4142.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "f3536adf73d01e5bc3b053fb41cc840bb5057e29d4af059274484ad80eda355a"
+  },
+  "hero-volunteering": {
+    "file": "library/hero-volunteering.webp",
+    "alt": "A group gathers under a canopy at the WE Fest campgrounds",
+    "id": "1L7eD2ebDZlZIDft16yundBo8WE_QNMTi",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1874.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "ac3fe8bbce4766f935893f25adaa75e15c78aa2b33c749b60b4376a7517f0a31"
+  },
+  "hero-accessibility-information": {
+    "file": "library/hero-accessibility-information.webp",
+    "alt": "Two festivalgoers smile from their seats in the concert bowl",
+    "id": "13d3hHfvm3sTDeREPekEFONqkC_g6lXny",
+    "filename": "Fans_Day3_Aly Goelzer_A58I2985.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "d500144137af2034d26893abb6118edcbd7288c85a526c2a43f83f1d3ff4e3e3"
+  },
+  "hero-press-resources": {
+    "file": "library/hero-press-resources.webp",
+    "alt": "Elizabeth Nichols plays guitar on a purple-lit WE Fest stage in 2026",
+    "id": "1Ivf7tZG9BdnEHK6EAPFonW_NdVJf83NJ",
+    "filename": "Elizabeth Nichols_TradingPostStage_Day2_Aly Goelzer_A58I1437.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1303,
+    "sha256": "aed954fb3f9d21d5a4d5e86d510f500c726ee38210a27835b99f16e3ff0b2ca0"
+  },
+  "hero-festival-app": {
+    "file": "library/hero-festival-app.webp",
+    "alt": "A smiling fan in a blue cap stands among other WE Fest concertgoers",
+    "id": "1NLHhuMp7c1MgBWLrzUSL7ZHwn6Bay7Tg",
+    "filename": "Fans_Day3_Aly Goelzer_A58I1644.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1195,
+    "sha256": "ab937ddc10380d11855e070b570fa662aee1ede1c567e61959892a5563810eaf"
+  },
+  "hero-faqs": {
+    "file": "library/hero-faqs.webp",
+    "alt": "A smiling fan in a cowboy hat stands in the WE Fest crowd",
+    "id": "1t1mcM3Zf9DvyCQZqDC-KxhCvnVq2gRTR",
+    "filename": "Fans_Day3_Aly Goelzer_A58I1893.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1352,
+    "sha256": "a2dfbb21405e1d46856b67c0bae654bc0150e682e624b5bcb96cbcf0136c2ca1"
+  },
+  "hero-wristband-activation": {
+    "file": "library/hero-wristband-activation.webp",
+    "alt": "Festivalgoers bring their hands together to show their WE Fest wristbands",
+    "id": "1acklbhq_RMDI6OnevD8ayeURvj4ZX8yg",
+    "filename": "Wristbands_Fans_Day3_AlyGoelzer_257A1750.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "be700fc853a99a0b5a9ef7adc0e7e353595e49f0327140cec27dd55cc8993384"
+  },
+  "hero-contact-us": {
+    "file": "library/hero-contact-us.webp",
+    "alt": "A festival staff member smiles from behind a service counter",
+    "id": "14M4MQrODbz1dmvx6Z3m4nGW3lCyNy2Ks",
+    "filename": "Staff_Day2_Aly Goelzer_257A0606.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1319,
+    "sha256": "69fddf679fb2e4758d5155d6819c4f8cf1342f345886aed4db36790dab09b5ac"
+  },
+  "hero-design-system": {
+    "file": "library/hero-design-system.webp",
+    "alt": "The Neon Saloon sign and rustic storefront at Soo Pass Ranch",
+    "id": "1eHkosgSbjL-t4eBytNgqka697ESlrTIL",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6302.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "71db462f7ccaca1f0f86388a797a034294f3647ea7dfa4dc0be64b4ac697f491"
+  },
+  "hero-privacy-policy": {
+    "file": "library/hero-privacy-policy.webp",
+    "alt": "Evening clouds over the concert bowl and walkways at Soo Pass Ranch",
+    "id": "1ejU8OkpvvHYV7xX5Ud-v-EgJM0LoU2Pj",
+    "filename": "Places_Bowl_Day1_AlyGoelzer_257A7850.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1363,
+    "sha256": "9cf7c92e1c0d8b21435463ae01d78322ce3f534e38475040bba07a50689e84c1"
+  },
+  "home-story-ranch-wide": {
+    "file": "library/home-story-ranch-wide.webp",
+    "alt": "A wide view of the cheering WE Fest crowd at night",
+    "id": "17O-QCZ40Zzh0B-tYsbNeo0kjZ7jZ7CpL",
+    "filename": "good light crowd.jpg",
+    "folder": "WEDNESDAY/Fans/Crowds",
+    "width": 1920,
+    "height": 1232,
+    "sha256": "8b5d03f32527b22a29d8e1d68b876b27d764406915a3c487f9a5adb43ecbc08c"
+  },
+  "home-story-ranch-people": {
+    "file": "library/home-story-ranch-people.webp",
+    "alt": "A group of country music fans at WE Fest in the evening",
+    "id": "1d_sImdao-7zZGL9ULeKydMVLHSQrvp8D",
+    "filename": "Fans_Day1_Aly Goelzer_A58I9675.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1298,
+    "sha256": "61fe2fe4b9c368e47c010488c76772d2d445df0e9fdec31f728b98a6565a3e93"
+  },
+  "home-story-camp-wide": {
+    "file": "library/home-story-camp-wide.webp",
+    "alt": "A large group gathers among RVs and tents in the WE Fest campgrounds",
+    "id": "15Zd-gLTCvpL6Pg0W-N3_x9OWL1LzsAxv",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1647.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1920,
+    "height": 1209,
+    "sha256": "f66334db749dd407f8e3454d5c154ae370dbabcf2839b2c2a65c65a191691509"
+  },
+  "home-story-camp-people": {
+    "file": "library/home-story-camp-people.webp",
+    "alt": "Two campers crouch beside a fluffy dog at WE Fest",
+    "id": "1P_4xlaa-iISTorHdnsa1ZfLCXSWwxW6Y",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8536.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1920,
+    "height": 1325,
+    "sha256": "af67e52ff011bb402c4fdab724d8977ca8d5999bb44f986d3e9664dcba73344e"
+  },
+  "home-story-stage-wide": {
+    "file": "library/home-story-stage-wide.webp",
+    "alt": "The lit Main Stage seen from the back of the packed concert bowl",
+    "id": "1XmeUAkNKNSwzhuOiioefc3GKeUX3QTR7",
+    "filename": "Wide main stage LW.jpg",
+    "folder": "THURSDAY/PHOTO/Lainey Wilson/APPROVED",
+    "width": 1920,
+    "height": 922,
+    "sha256": "aace2cdc9a2b36d081788af9d31e723bf48b233cf4fd71ed855dc0d35196c97f"
+  },
+  "home-story-stage-artist": {
+    "file": "library/home-story-stage-artist.webp",
+    "alt": "Flatland Cavalry performs on stage at WE Fest in 2026",
+    "id": "1QhzTLgqYAyvDNNNBg3Qw7m0NTK7t50al",
+    "filename": "AD4I0442.JPEG",
+    "folder": "THURSDAY/PHOTO/Flatland Cavalry/APPROVED",
+    "width": 1920,
+    "height": 1536,
+    "sha256": "c802f7f3e7979d409e26657866b93334d66110d65af145553812a6b25469e01e"
+  },
+  "home-story-vip-wide": {
+    "file": "library/home-story-vip-wide.webp",
+    "alt": "Guests gather outside the shaded Country Club hospitality area",
+    "id": "1nck6k9rj_5ftAeQec36Pi43h-icivtxg",
+    "filename": "CountryClub VIP_Day2_Aly Goelzer_257A0159.jpg",
+    "folder": "FRIDAY/PHOTO/Premium Areas/Country Club",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "c804eb8cdc0c4899fc00f77f1e6562263c3df5efb21822eb39d6742ee94872ab"
+  },
+  "home-story-vip-people": {
+    "file": "library/home-story-vip-people.webp",
+    "alt": "Three friends in cowboy hats smile by the Country Club fence",
+    "id": "1J4eiLOVoPFRJhw0sJiwjyUBBNG6mYzsT",
+    "filename": "CountryClub VIP_Day2_Aly Goelzer_257A0105.jpg",
+    "folder": "FRIDAY/PHOTO/Premium Areas/Country Club",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "1aff9eeaca03c754f87a80703eb6b3465fc986b98e9160595821dc13c5442abf"
+  },
+  "home-card-tickets": {
+    "file": "library/home-card-tickets.webp",
+    "alt": "Front-row WE Fest fans raise their hands during a show",
+    "id": "1twJ9eqDMK-nPkn_GIsjlD-ckgbfKlHVL",
+    "filename": "Fans_Day2_Aly Goelzer_257A0871.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1524,
+    "sha256": "a1d097d78bfa3028188193ef72b817de550d0ab92771717ed9ef5656a8d6e6f1"
+  },
+  "home-card-camping": {
+    "file": "library/home-card-camping.webp",
+    "alt": "Bright pink inflatable floats beside a camper at WE Fest",
+    "id": "1Xb0qB4EJcVBxxkTNB7wTtIDyB0moJmqL",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8957.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1920,
+    "height": 1285,
+    "sha256": "93c2fae0d9aef434eda64f06831725b3705016fe60fe859730382b0995e20ac9"
+  },
+  "home-card-parking": {
+    "file": "library/home-card-parking.webp",
+    "alt": "Fans gather near a shuttle stop sign at Soo Pass Ranch",
+    "id": "1mdlldTaLbR63xG4YdHzMpEu23OE_upLu",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6224.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "301b8c17aa1b1fb57750c5c1e3d420f012dc27cc482dbd061d1433f0e3b8e4af"
+  },
+  "home-card-checklist": {
+    "file": "library/home-card-checklist.webp",
+    "alt": "Guests arrive at the staffed WE Fest entrance",
+    "id": "1TcEqKqoVaGl-EZ70gxhiqL--HG0lWyt4",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6245.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "bca27133c5d99370e4b0f1b8e6d5725466a6356bcbb5b2cc5014268be6c6ab6a"
+  },
+  "home-party-first-1": {
+    "file": "library/home-party-first-1.webp",
+    "alt": "Friends smile beside the WE Fest concert seats",
+    "id": "1i-mvndoCyfxP5TuDMSM72B-ZdttQkLQO",
+    "filename": "Fans_Day2_Aly Goelzer_257A0056.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1410,
+    "sha256": "683aab129dc1a13eff4bca6990f0fd64e7cdb3cb453b7ae4c4e30508c7566d4b"
+  },
+  "home-party-first-2": {
+    "file": "library/home-party-first-2.webp",
+    "alt": "A group waves and laughs together at night",
+    "id": "1upiE13FRX9EznUoGb-oc7GIMePx3b57c",
+    "filename": "Fans_Day2_Aly Goelzer_257A0997.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1496,
+    "sha256": "23e90406cacfded8a58af949d6543f3629ea90d5812f4bd0fc1205e8fbc68488"
+  },
+  "home-party-first-3": {
+    "file": "library/home-party-first-3.webp",
+    "alt": "Two fans in cowboy hats smile beside a festival building",
+    "id": "1rXgWmm8_pBQ6BAivVSapPXq4EU3nXiMd",
+    "filename": "Fans_Day1_Aly Goelzer_257A7530.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "2d94cd90296012b9e92c96f28e98f22f057790ca7c00c038d2979d70ffd4a2df"
+  },
+  "home-party-first-4": {
+    "file": "library/home-party-first-4.webp",
+    "alt": "Smiling fans gather against the barrier during a concert",
+    "id": "1-KFyIII_cpV7ZC-X9Yu9GLA5bDL689UO",
+    "filename": "Fans_Day2_Aly Goelzer_257A0890.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1400,
+    "sha256": "8dc0cf91e4699e73ae190c6631ae7fda0bf8eab05422e3ebc93b689d6e263649"
+  },
+  "home-party-second-1": {
+    "file": "library/home-party-second-1.webp",
+    "alt": "Five friends in festival outfits pose together in the afternoon",
+    "id": "1bI9NuRM779ILzwJ9GWvBZxiSW0QR46f_",
+    "filename": "Fans_Day1_Aly Goelzer_257A7430.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "a7843d6c619d1df66da9179401a3586eaa428972c69bdbe6b6891aeeecbc7aeb"
+  },
+  "home-party-second-2": {
+    "file": "library/home-party-second-2.webp",
+    "alt": "A campsite group throws their hands in the air",
+    "id": "1WW6G2A3YI2qtLkO-azDhx6uGIFfvr8_5",
+    "filename": "Campground_Day2_Aly Goelzer_257A8388.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1920,
+    "height": 1300,
+    "sha256": "93e43e72fe951742afeb8da3a97063ccb8b5eaa3fea788f64a214d46f0dc2336"
+  },
+  "home-party-second-3": {
+    "file": "library/home-party-second-3.webp",
+    "alt": "Four friends smile together in the WE Fest concert bowl",
+    "id": "1ihBWR9sva_Ld4VrUFaJwK7W76DWbhXn9",
+    "filename": "Fans_Day1_Aly Goelzer_257A7769.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1301,
+    "sha256": "afcfed5394a80e8074d97dde27a209e1a062bfe654e682d0e33e04c404c03851"
+  },
+  "home-party-second-4": {
+    "file": "library/home-party-second-4.webp",
+    "alt": "Festivalgoers wave their hands in matching stars-and-stripes outfits",
+    "id": "1usZlHfMdSO4PUFmasfQYcD8y1OUj3iNV",
+    "filename": "Fans_Day3_Aly Goelzer_257A4599.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1288,
+    "sha256": "a4dd5fe858a98efda240ab32832a378521d06bfbbf8994379f5356186706b596"
+  },
+  "tickets-group": {
+    "file": "library/tickets-group.webp",
+    "alt": "A group of friends stretches their arms out beside the concert crowd",
+    "id": "1LRFZ1ZbY_5D_xW1qSkBLqTHGtCFpn7F-",
+    "filename": "Fans_Day2_Aly Goelzer_257A1050.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "e37518c39ac428a5bc3861328d1a40d4e30258e60272fde661b933a897539620"
+  },
+  "vip-life": {
+    "file": "library/vip-life.webp",
+    "alt": "Friends relax together in a covered WE Fest VIP lounge",
+    "id": "12JUg-sqYYoez1s0h6gVvIm773dFXlJlV",
+    "filename": "VIP_Fans_Day2_Aly Goelzer_257A0770.jpg",
+    "folder": "FRIDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1229,
+    "sha256": "2ce78ef0250456d96b24e5704fb10b7af76df415745d3a1e226b6122120b8bbd"
+  },
+  "vip-gallery-hospitality": {
+    "file": "library/vip-gallery-hospitality.webp",
+    "alt": "Guests share a meal inside the VIP hospitality tent",
+    "id": "1Cqidr9v7hW-0xycXryCGqjWQkhyS0Y8e",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A3782.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "7365a796be83853b029f8690774bb0f636f9fc0db1cdb1a47a6d5cd9d70f6898"
+  },
+  "vip-gallery-balcony": {
+    "file": "library/vip-gallery-balcony.webp",
+    "alt": "Several VIP fans cheer from a covered balcony",
+    "id": "1WWrPfzlHGZvJtKXjZqHw6UzVVDvkVz_J",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4186.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "cf2fe0751fb36524ce6ae39d8be14effff4e778176f12d13ccf0170e15ce8b5c"
+  },
+  "vip-gallery-evening": {
+    "file": "library/vip-gallery-evening.webp",
+    "alt": "Guests gather at the VIP area under warm lights at dusk",
+    "id": "1HXQMKP2UL720LiM2o6I5NhLBjU1TmVVi",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4208.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "cb4d7dfc7f2bf66d7ae98fc06dc40095572d976cf75a2bec066667b64acc8326"
+  },
+  "vip-invitation": {
+    "file": "library/vip-invitation.webp",
+    "alt": "Fans relax beside the VIP seating area at WE Fest",
+    "id": "11PqTolbHeGjZPHXOvfOGaIYWVQmRti18",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4155.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "2db0e2b49ab22653a6153b8b6bae5f17774a4a405ce86e9cc7bdbc9a29217ae2"
+  },
+  "stay-camping": {
+    "file": "library/stay-camping.webp",
+    "alt": "Campers and RVs stretch across the ranch beyond the shade trees",
+    "id": "1Nyiie-eGA2wQoowT7a3mYYsdadsCoXbU",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1587.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1920,
+    "height": 1278,
+    "sha256": "9b2188f0eab8180c8de0fb79a416e4f22ad87f7e70043504ed8a9815fa9f55a6"
+  },
+  "stay-lodging": {
+    "file": "library/stay-lodging.webp",
+    "alt": "A view across the festival grounds under a colorful evening sky",
+    "id": "1Mmucr8wSN_njpWl2E7lyIE1g8VKyv5cf",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7964.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "eb656303b8e75071b54e2c28fc61a2f4d25c2f275e1728ea5e9064afb30b6a56"
+  },
+  "stay-ranch": {
+    "file": "library/stay-ranch.webp",
+    "alt": "Campers line the open fields at Soo Pass Ranch",
+    "id": "1-GjrtOD3RgB57531i68r9zZDPuy78q1V",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1804.jpg",
+    "folder": "SATURDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "c927a220045b4c6831282445184ac07152da3c15d1457345cbe0e24549820a8e"
+  },
+  "lodging-return": {
+    "file": "library/lodging-return.webp",
+    "alt": "A nighttime crowd gathers near a stage at WE Fest",
+    "id": "1XpRT_Mz4fc5VDVDF6aqdDjDCbNamfb_I",
+    "filename": "TradingPostStage_fans_Day2_Aly Goelzer_257A0692.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "44acdf1d381557b81613a39ad4b1b47d7d3ff61ed17992f4732fb98e26b3a06a"
+  },
+  "getting-there-ranch": {
+    "file": "library/getting-there-ranch.webp",
+    "alt": "Campers and vehicles on the grounds at Soo Pass Ranch",
+    "id": "1Ix2Lt-SIDwkJCph2a5kQNa5i5XH7ltAU",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1630.jpg",
+    "folder": "SATURDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "a490739d8ad5254c56db8683467eb75796852af93552f8a95739e25c68f2796f"
+  },
+  "music-ticket-callout": {
+    "file": "library/music-ticket-callout.webp",
+    "alt": "Two fans take in a show together from the concert seats",
+    "id": "10rPzRSKyVmmYmS_YjfMxoGeJMcLkp9f7",
+    "filename": "Fans_Day1_Aly Goelzer_257A6907.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "1b3cd2030eb96dffc2b5e1b48b8d6c56f7ee521e7c207cf2abfb7c5335dbc8d0"
+  },
+  "experience-lawn-games": {
+    "file": "library/experience-lawn-games.webp",
+    "alt": "Friends play a lawn game in the festival campgrounds",
+    "id": "1SdYi-oMszRfxc_FwZqyVDBgFe95J3UgH",
+    "filename": "Campgrounds_Fans_Day2_Aly Goelzer_257A9191.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1920,
+    "height": 1328,
+    "sha256": "35b9f808d264fd3d420e6d307bc9c73cbc8b5c344bbab4233cd338603dcfd182"
+  },
+  "experience-east-village-card": {
+    "file": "library/experience-east-village-card.webp",
+    "alt": "Guests visit a refreshment stand in the East Village",
+    "id": "1Nv1U67v25s4EraKYIhkN2d_FyNGUt8Ro",
+    "filename": "EastVillage_Vendors_Day2_Aly Goelzer_257A9475.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1275,
+    "sha256": "cbe8220e8f9d52a7ee6344fb367c140af037a6243e1c84fcd17ad1e90f031d58"
+  },
+  "experience-dancing-card": {
+    "file": "library/experience-dancing-card.webp",
+    "alt": "Festivalgoers practice dance steps outdoors in the East Village",
+    "id": "1SQ1LuxSd8xZsBh3VYlrliCI9UGcjC6ev",
+    "filename": "Swing Dance Lessons_East Village_Day 2_Aly Goelzer_257A9435.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1408,
+    "sha256": "ed829a32be045a136bc781d9a3fcf1d0b64c64f117cc99689aa4f3ede56ee6b2"
+  },
+  "experience-themes": {
+    "file": "library/experience-themes.webp",
+    "alt": "A festive red, white, and blue display at a WE Fest campsite",
+    "id": "1_MxB0B_bcq_mXgBIWvrorEhatp29hs5s",
+    "filename": "CampgroundContest_Day2_Aly Goelzer_257A8273.jpg",
+    "folder": "FRIDAY/PHOTO/Campground Contest",
+    "width": 1920,
+    "height": 1150,
+    "sha256": "39507fc704760deb560c14b62896a39bc096e1da796c622e46d131a0ae589c0e"
+  },
+  "experience-karaoke": {
+    "file": "library/experience-karaoke.webp",
+    "alt": "A singer holds a microphone in the Neon Saloon",
+    "id": "1UNZHz9oM33Qi24Hvd20GqqdZw82lq7DV",
+    "filename": "NeonSaloon_Karaoke_Fans_Day1_Aly Goelzer_257A6522.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1244,
+    "sha256": "f91c6294854e3f7874fb181dd1b33c3bafbfc20ac809ef95fab940eab709f2d8"
+  },
+  "experience-explore": {
+    "file": "library/experience-explore.webp",
+    "alt": "Guests explore the WE Fest merchandise building at dusk",
+    "id": "1PBSpOXOKkw1o2XSadPvt6q-NaqisNnHp",
+    "filename": "Places_Merch_Day2_Aly Goelzer_257A0641.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "32ff44b6c2edc69ab0e2235b158448c3c46157aee0c5c8f78f938bf9dbaa9585"
+  },
+  "experience-east-village": {
+    "file": "library/experience-east-village.webp",
+    "alt": "Food and drink vendors set up outdoors in the East Village",
+    "id": "1hEff5BQB-cv9woiY3Z_e25y0FpepXX6w",
+    "filename": "EastVillage_Vendors_Day2_Aly Goelzer_257A9516.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "063e66834c4678df91c40a2c3d35d51498f59216a35453f9050535902c3e359c"
+  },
+  "experience-dancing": {
+    "file": "library/experience-dancing.webp",
+    "alt": "A pair dances in cowboy hats at the WE Fest dance contest",
+    "id": "16pBz1Zg3eFvIc16XbhbaRK1bzvK679aW",
+    "filename": "Dance Contest_Day3_Aly Goelzer_A58I2534.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1267,
+    "sha256": "728e968dffff61f5a4ba630e4ca1967e56a8c23c3269a846127152446cb0499b"
+  },
+  "sponsors-invitation": {
+    "file": "library/sponsors-invitation.webp",
+    "alt": "Festival guests pose together at a partner booth",
+    "id": "1A7VwcNdtJ1Df8uxr-TfVu3LIE_WS_DtV",
+    "filename": "Sponsor_Nicolet_Day3_AlyGoelzer_257A1422.jpg",
+    "folder": "SATURDAY/PHOTO/Sponsorship/Vendors",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "25b5f4ebf47a9c24d3618ad898309774f0b8743c1322b028df82c624f882ee0d"
+  },
+  "work-crew": {
+    "file": "library/work-crew.webp",
+    "alt": "A WE Fest crew member in a red vest walks through the concert bowl",
+    "id": "1TzhH7ogTDKlxSOZPVLBpzIYfIzMFeDX-",
+    "filename": "Staff_Day3_Aly Goelzer_A58I2798.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "d577803e39fe109daadfda0a35b14edbf9e7b89a8cb19df4ef66c5f547999df4"
+  },
+  "work-community": {
+    "file": "library/work-community.webp",
+    "alt": "Two people smile together at a WE Fest service tent",
+    "id": "1eb0iEV4T1eeFFA3QmMJPFRgwlEf-hxXo",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3890.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1303,
+    "sha256": "03bbea864aa148797fae1caae03dd720b3c5f213a9244e7d2b15a2c966f86ee1"
+  },
+  "volunteering-community": {
+    "file": "library/volunteering-community.webp",
+    "alt": "A festival worker serves refreshments at the ranch",
+    "id": "1ESEhgb_Spu6bwwDDEik2aKd-zB3dyhou",
+    "filename": "Staff_preparty_Aly Goelzer_257A5754.jpg",
+    "folder": "WEDNESDAY/Staff/Vendors",
+    "width": 1920,
+    "height": 1291,
+    "sha256": "c186f50d4ad8b6d67e64f792bc060f7bd3bd3910ef733507947af8396cca8962"
+  },
+  "press-stage": {
+    "file": "library/press-stage.webp",
+    "alt": "A Flatland Cavalry musician performs at WE Fest in 2026",
+    "id": "1id2L1Gs1lSo9XMq3trRNaK0dLPPjnmZf",
+    "filename": "AD4I0469.JPEG",
+    "folder": "THURSDAY/PHOTO/Flatland Cavalry/APPROVED",
+    "width": 1920,
+    "height": 1536,
+    "sha256": "bc7de5c92916a1526b23f97801fbc66893641aa1f08d55826f4290522bcd3c85"
+  },
+  "app-concert": {
+    "file": "library/app-concert.webp",
+    "alt": "Fans in cowboy hats watch a nighttime show near the stage",
+    "id": "1SREFhmL1_iRc2A9FgHVPKRRVYJCwoB6U",
+    "filename": "TradingPostStage_fans_Day2_Aly Goelzer_257A0683.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "86ae2254fe46f2dd2ab5528cffb5e7709a8b01ec265887c1d52297edf09c7fd4"
+  },
+  "faqs-contact": {
+    "file": "library/faqs-contact.webp",
+    "alt": "Three friends smile from their concert seats at WE Fest",
+    "id": "1mkZ_ZG21tYQ-pWWriGJB97DaSJZNQi7T",
+    "filename": "Fans_Day1_Aly Goelzer_257A6891.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "0f2ea7ce5b46e4e8fa68f972be3c9af9508044e1e7b5f06eedfec595f9b28c55"
+  },
+  "wristband-entry": {
+    "file": "library/wristband-entry.webp",
+    "alt": "A guest enters the festival through a staffed gate",
+    "id": "1KIoYSxQrh5LMJwYj1MYZXQ88lYWTwwGK",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6290.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "ae4f0007eb2431bc049a6b8c1d3b892bb56a012ac16f78cf498d8fa800702ae0"
+  }
+}
