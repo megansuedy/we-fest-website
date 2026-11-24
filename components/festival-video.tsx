@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Volume2, VolumeX } from "lucide-react";
 
 type Player = { playVideo():void; pauseVideo():void; mute():void; unMute():void; setVolume(value:number):void; destroy():void };
-type YouTubeAPI = {Player:new (element:HTMLIFrameElement,options:{events:{onReady:(event:{target:Player})=>void;onError:()=>void}})=>Player};
+type YouTubeAPI = {Player:new (element:HTMLIFrameElement,options:{events:{onReady:(event:{target:Player})=>void;onError:()=>void;onStateChange?:(event:{data:number})=>void}})=>Player};
 declare global {interface Window {YT?:YouTubeAPI;onYouTubeIframeAPIReady?:()=>void}}
 let apiPromise:Promise<YouTubeAPI>|null=null;
-function loadYouTube(){
+export function loadYouTube(){
   if(window.YT?.Player)return Promise.resolve(window.YT);
   if(!apiPromise)apiPromise=new Promise<YouTubeAPI>((resolve,reject)=>{
     const previous=window.onYouTubeIframeAPIReady;

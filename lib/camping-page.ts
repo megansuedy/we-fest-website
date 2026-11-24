@@ -15,56 +15,52 @@ type Feature = keyof typeof campgroundFeatures;
 type CampgroundProfile = {
   name: string;
   logo?: string;
-  points: {x: number; y: number}[];
   concerts: string;
-  activity: string;
   power: string;
-  ages: string;
   features: Feature[];
 };
 
 const profiles = {
   vip: {
-    name: 'VIP', logo: 'VIP', points: [{x: 31.7, y: 45.5}],
-    concerts: 'Behind the Main Stage · easy walk', activity: 'VIP showers and restrooms',
-    power: 'Standard and electric sites', ages: 'Festival age rules apply',
+    name: 'VIP', logo: 'VIP',
+    concerts: 'Behind the Main Stage · easy walk',
+    power: 'Standard and electric sites',
     features: ['vip', 'electric'],
   },
   sallie: {
-    name: 'Lake Sallie', logo: 'Lake-Sallie', points: [{x: 16.4, y: 28.5}],
-    concerts: 'Easy access to the concert bowl', activity: 'Lakeside · Wrap Shack near showers',
-    power: 'Electric in South Sallie · standard elsewhere', ages: 'All ages',
+    name: 'Lake Sallie', logo: 'Lake-Sallie',
+    concerts: 'Easy access to the concert bowl',
+    power: 'Electric in South Sallie · standard elsewhere',
     features: ['lake', 'electric', 'accessible'],
   },
   northwoods: {
-    name: 'Northwoods', logo: 'Northwoods', points: [{x: 45.5, y: 13}],
-    concerts: 'North of the Barn Stage', activity: 'Wooded and hilly · neighborly',
-    power: 'Limited electric sites', ages: 'Multigenerational',
+    name: 'Northwoods', logo: 'Northwoods',
+    concerts: 'North of the Barn Stage',
+    power: 'Limited electric sites',
     features: ['quiet', 'electric', 'accessible'],
   },
   oatfield: {
-    name: 'Oatfield', logo: 'Oatfield', points: [{x: 65.4, y: 22}],
-    concerts: 'Northeast side · County Road 22 underpass', activity: 'Room for a range of camping setups',
-    power: 'Standard sites', ages: 'Mixed ages',
+    name: 'Oatfield', logo: 'Oatfield',
+    concerts: 'Northeast side · County Road 22 underpass',
+    power: 'Standard sites',
     features: ['mixed'],
   },
   blueox: {
-    name: 'Blue Ox', logo: 'Blue-Ox', points: [{x: 50, y: 56}],
-    concerts: 'South of the concert area', activity: 'Lively daytime gatherings',
-    power: 'Limited electric sites', ages: 'Mixed ages',
+    name: 'Blue Ox', logo: 'Blue-Ox',
+    concerts: 'South of the concert area',
+    power: 'Limited electric sites',
     features: ['social', 'electric'],
   },
   viking: {
-    name: 'Viking', logo: 'Viking', points: [{x: 74.2, y: 33.5}],
-    concerts: 'North near Oatfield for 2027', activity: 'Separate campground beside Oatfield',
-    power: 'Standard sites', ages: 'Festival age rules apply',
+    name: 'Viking', logo: 'Viking',
+    concerts: 'North near Oatfield for 2027',
+    power: 'Standard sites',
     features: ['relocated'],
   },
   accessible: {
-    name: 'Accessible', points: [{x: 33.3, y: 19.5}, {x: 18.6, y: 32.2}],
+    name: 'Accessible',
     concerts: 'Easy concert bowl access from Lake Sallie and Northwoods',
-    activity: 'Government-issued placard or disability plate required',
-    power: 'Confirm availability with Accessible Services', ages: 'Festival age rules apply',
+    power: 'Confirm availability with Accessible Services',
     features: ['accessible'],
   },
 } satisfies Record<string, CampgroundProfile>;
