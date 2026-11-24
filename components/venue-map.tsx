@@ -156,13 +156,6 @@ export function VenueMap() {
 
   return (
     <section id="concert-venue-map" className="wf-seating-map wf-venue-map" aria-label={title}>
-      <div className="wf-seating-heading">
-        <div>
-          <p>Soo Pass Ranch · Detroit Lakes, MN</p>
-          <h3>{title}</h3>
-          <span>Hover over or tap a marked area for details.</span>
-        </div>
-      </div>
       <VenueCanvas onEnlarge={() => {
         setExpanded(true);
         dialog.current?.showModal();
@@ -172,10 +165,6 @@ export function VenueMap() {
           <li key={group}><span className="wf-seat-swatch" style={{background: colors.fill}}/>{group}</li>
         ))}
       </ul>
-      <div className="wf-seating-source">
-        <p>Diagram based on the official venue map. Locations are approximate.</p>
-        <a href="/assets/inner/map-venue.jpg">View original venue map</a>
-      </div>
       <dialog ref={dialog} className="wf-seating-dialog" aria-label={title + ' enlarged'}
         onClose={() => setExpanded(false)}
         onClick={event => {if (event.target === event.currentTarget) dialog.current?.close()}}>

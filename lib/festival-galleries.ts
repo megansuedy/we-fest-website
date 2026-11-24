@@ -38,11 +38,6 @@ const festival = [
 export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = {
   home: {title: 'Good Times at the Ranch', photos: festival},
   'tickets-passes': {title: 'Find Your Spot in the Crowd', photos: tickets},
-  'vip-experience': {
-    title: 'A Look at the VIP Life',
-    photos: ['hero-vip-experience', 'vip-gallery-hospitality', 'vip-gallery-balcony',
-      'vip-life', 'home-story-vip-people', 'vip-gallery-evening', 'home-story-vip-wide'],
-  },
   stay: {title: 'Make Yourself at Home', photos: camping},
   camping: {title: 'Camping, Where the Fun happens', photos: camping},
   'off-site-lodging': {title: 'Settle In Near the Ranch', photos: aroundTheRanch},
