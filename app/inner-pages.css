@@ -95,3 +95,39 @@
 .wf-planner-content>.wf-fit-tool{padding-top:28px}
 @media(max-width:1180px){.wf-ticket-finder-intro{width:94%}}
 @media(max-width:760px){.wf-ticket-finder-intro{width:calc(100% - 36px);padding:38px 0 30px}.wf-ticket-finder-intro h2{font-size:43px}.wf-ticket-finder-intro>p{font-size:22px;margin-top:18px}.wf-planner-content>.wf-fit-tool{padding-top:28px}}
+
+.wf-lodging-cards {
+  gap: 28px;
+  padding: 6px 6px 10px;
+}
+
+.wf-lodging-cards .wf-info-card {
+  --lodging-tilt: -1.3deg;
+  --lodging-icon-ink: #a53d18;
+  --lodging-icon-fill: #f8e2ce;
+  border: 2px solid #141414;
+  box-shadow: 4px 5px 0 #141414;
+  transform: rotate(var(--lodging-tilt));
+}
+
+.wf-lodging-cards .wf-info-card:nth-child(even) { --lodging-tilt: 1.3deg; }
+.wf-lodging-cards .wf-info-card:nth-child(2) { --lodging-icon-ink: #1d5964; --lodging-icon-fill: #dcefed; }
+.wf-lodging-cards .wf-info-card:nth-child(3) { --lodging-icon-ink: #3a5a31; --lodging-icon-fill: #e7eedc; }
+.wf-lodging-cards .wf-info-card:nth-child(4) { --lodging-icon-ink: #814915; --lodging-icon-fill: #ffebbf; }
+
+.wf-lodging-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  color: var(--lodging-icon-ink);
+  background: var(--lodging-icon-fill);
+}
+
+.wf-lodging-icon svg { width: 27px; height: 27px; }
+
+@media (max-width: 720px) {
+  .wf-lodging-cards .wf-info-card { transform: rotate(calc(var(--lodging-tilt) / 2)); }
+}

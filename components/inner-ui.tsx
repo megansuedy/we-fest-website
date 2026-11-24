@@ -64,7 +64,7 @@ export function PageNav({items}:{items:[string,string][]}){return <nav className
 export function Note({children}:{children:ReactNode}){return <div className="wf-note"><span aria-hidden="true">✦</span><div>{children}</div></div>}
 export function FeatureList({items}:{items:string[]}){return <ul className="wf-feature-list">{items.map(x=><li key={x}><Check aria-hidden="true"/><span>{x}</span></li>)}</ul>}
 export function InfoCard({
-  title, children, href, label, number, id, linkStyle = "inline",
+  title, children, href, label, number, icon, id, linkStyle = "inline",
 }: {
   id?: string;
   title: string;
@@ -72,12 +72,13 @@ export function InfoCard({
   href?: string;
   label?: string;
   number?: string;
+  icon?: ReactNode;
   linkStyle?: "inline" | "button";
 }) {
   const linkLabel = label ?? "Find out more";
   return (
     <div id={id} className="wf-info-card">
-      {number && <span className="wf-card-number">{number}</span>}
+      {icon ?? (number && <span className="wf-card-number">{number}</span>)}
       <h3>{title}</h3>
       <div>{children}</div>
       {href && (linkStyle === "button"
