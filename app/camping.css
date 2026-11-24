@@ -382,8 +382,11 @@
 }
 .wf-camp-diagram-bowl { fill: #b8d4d4; stroke: #37536570; stroke-width: 1.5; }
 .wf-camp-diagram-stage { fill: #375365; }
-.wf-camp-diagram-labels,
-.wf-camp-map-amenities { pointer-events: none; }
+.wf-camp-diagram-labels { pointer-events: none; }
+.wf-camp-map-marker { cursor: pointer; outline: none; }
+.wf-camp-map-marker .wf-camp-symbol { pointer-events: none; }
+.wf-camp-map-marker:is(:focus-visible, [aria-pressed="true"]) .wf-camp-map-marker-hit { stroke: var(--ink); stroke-width: 2; }
+.wf-camp-map-tooltip { z-index: 90; font-size: 17px; line-height: 1.15; }
 
 .wf-camp-diagram-labels text {
   fill: #233e4d;
@@ -420,7 +423,8 @@
   border: 1px solid #37536528;
   border-radius: 7px;
   background: #fff9ea;
-  font-weight: 800;
+  font-weight: 400;
+  line-height: 1.15;
 }
 .wf-camp-map-key svg { width: 30px; height: 30px; }
 
