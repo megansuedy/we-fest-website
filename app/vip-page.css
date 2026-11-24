@@ -243,7 +243,7 @@
 }
 
 .wf-vip-meal-times .wf-info-card {
-  border-top: 5px solid var(--orange);
+  border-top: 5px solid var(--blue);
 }
 
 .wf-vip-meal-times .wf-info-card h3 {
@@ -261,8 +261,8 @@
 
 #vip-schedule {
   padding-bottom: clamp(32px, 4vw, 48px);
-  background: #de615b;
-  color: #111;
+  background: var(--orange);
+  color: #fff;
 }
 
 #vip-schedule::before {
@@ -271,15 +271,20 @@
 
 #vip-schedule :is(.wf-info-card, .wf-note) {
   background: var(--cream);
+  color: var(--ink);
 }
 
-#vip-schedule :is(.wf-eyebrow, .wf-time, .wf-faq-list a, .wf-faq-list summary:hover) {
+#vip-schedule .wf-time {
+  color: var(--blue);
+}
+
+#vip-schedule :is(.wf-eyebrow, .wf-faq-list a, .wf-faq-list summary:hover) {
   color: inherit;
 }
 
 #vip-schedule .wf-faq-list,
 #vip-schedule .wf-faq-list > details {
-  border-color: #1116;
+  border-color: #fff7;
 }
 
 #vip-schedule .wf-faq-list summary:hover {
@@ -304,7 +309,7 @@
 }
 
 .wf-vip-services .wf-info-card {
-  border-top: 4px solid var(--orange);
+  border-top: 4px solid var(--blue);
 }
 
 .wf-vip-services .wf-info-card h3 {
@@ -315,7 +320,7 @@
   width: 29px;
   height: 29px;
   margin-bottom: 10px;
-  color: var(--orange);
+  color: var(--blue);
 }
 
 #vip-schedule .wf-faq-list a {
@@ -324,7 +329,7 @@
 }
 
 #vip-gallery {
-  padding-top: 0;
+  padding-top: clamp(34px, 5vw, 70px);
 }
 
 #vip-gallery > .wf-container {
