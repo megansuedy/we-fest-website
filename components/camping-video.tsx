@@ -35,10 +35,10 @@ export function CampingVideo() {
 
     function sync() {
       if (inView.current && !document.hidden && previewRequested.current) {
-        player.current?.mute();
-        player.current?.playVideo();
+        player.current?.mute?.();
+        player.current?.playVideo?.();
       } else {
-        player.current?.pauseVideo();
+        player.current?.pauseVideo?.();
       }
     }
 
@@ -79,7 +79,7 @@ export function CampingVideo() {
       disposed = true;
       observer.disconnect();
       document.removeEventListener('visibilitychange', sync);
-      player.current?.destroy();
+      player.current?.destroy?.();
       player.current = null;
       iframe?.remove();
     };
@@ -88,7 +88,7 @@ export function CampingVideo() {
   function openFullVideo() {
     if (!dialog.current) return;
     previewRequested.current = false;
-    player.current?.pauseVideo();
+    player.current?.pauseVideo?.();
     setFullVideoOpen(true);
     dialog.current.showModal();
   }
@@ -96,14 +96,14 @@ export function CampingVideo() {
   function closeFullVideo() {
     setFullVideoOpen(false);
     previewRequested.current = !previewPaused;
-    if (previewRequested.current && inView.current && !document.hidden) player.current?.playVideo();
+    if (previewRequested.current && inView.current && !document.hidden) player.current?.playVideo?.();
   }
 
   function togglePreview() {
     previewRequested.current = previewPaused;
     setPreviewPaused(!previewPaused);
-    if (previewPaused) player.current?.playVideo();
-    else player.current?.pauseVideo();
+    if (previewPaused) player.current?.playVideo?.();
+    else player.current?.pauseVideo?.();
   }
 
   return <section id="camping-video" className="wf-camp-film" aria-labelledby="camping-video-title">
