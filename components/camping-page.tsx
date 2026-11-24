@@ -2,7 +2,6 @@
 
 import {useState} from 'react';
 import {Accessibility, Check, ChevronDown, Crown, Droplets, Headphones, MapPin, Plug, Tent, Users, Waves} from 'lucide-react';
-import {CampingGallery} from '@/components/camping-gallery';
 import {CampingVideo} from '@/components/camping-video';
 import {CampgroundMap} from '@/components/campground-map';
 import {FestivalImage} from '@/components/festival-image';
@@ -189,6 +188,5 @@ export function CampingContent() {
         </details>
       </div>
     </Section>
-    <CampingGallery/>
   </>;
 }

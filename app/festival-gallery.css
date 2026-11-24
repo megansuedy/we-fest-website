@@ -1,0 +1,21 @@
+.wf-festival-gallery { background: var(--cream); scroll-margin-top: 68px; padding: 20px 0 clamp(36px, 6vw, 72px); text-align: center; }
+.wf-festival-gallery :is(h1,h2) { font-family: var(--font-sans); font-weight: 800; text-transform: uppercase; margin: 0 20px 24px; font-size: clamp(48px, 7vw, 94px); line-height: .94; }
+.wf-festival-gallery-track { margin-left: 0; touch-action: pan-y pinch-zoom; }
+.wf-festival-gallery-slide { flex-basis: 33.333%; padding: 0 5px; }
+.wf-festival-gallery-slide img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 2px solid #141414;
+  border-radius: 14px;
+  display: block;
+}
+.wf-festival-gallery [role="region"]:focus-visible { outline: 3px solid var(--rust); outline-offset: -4px; }
+
+@media (max-width: 900px) { .wf-festival-gallery-slide { flex-basis: 43%; } }
+
+@media (max-width: 600px) { .wf-festival-gallery-slide { flex-basis: 88%; padding-inline: 4px; } }
+
+.wf-festival-gallery + .wf-festival-banner { margin-top: 0; }
+.wf-inner-page #main-content:has(+ .wf-festival-gallery) > .wf-section:last-child { padding-bottom: clamp(64px, 7.5vw, 96px); }
