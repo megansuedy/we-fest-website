@@ -243,59 +243,39 @@
 }
 
 .wf-vip-meal-times .wf-info-card {
-  border-top: 5px solid var(--blue);
+  border: 2px solid var(--ink);
+  background: #efb856;
+}
+
+.wf-vip-meal-times .wf-info-card + .wf-info-card {
+  background: #a9d0d4;
 }
 
 .wf-vip-meal-times .wf-info-card h3 {
   margin-bottom: 10px;
 }
 
-.wf-vip-meal-times .wf-info-card p:last-child,
-.wf-vip-services .wf-info-card p:last-child {
+.wf-vip-meal-times .wf-info-card p:last-child {
   margin-bottom: 0;
 }
 
-.wf-vip-services-heading {
-  margin: 46px 0 20px;
+#vip-schedule .wf-time {
+  color: var(--ink);
 }
 
 #vip-schedule {
   padding-bottom: clamp(32px, 4vw, 48px);
-  background: var(--orange);
-  color: #fff;
-}
-
-#vip-schedule::before {
-  opacity: .08;
-}
-
-#vip-schedule :is(.wf-info-card, .wf-note) {
-  background: var(--cream);
-  color: var(--ink);
-}
-
-#vip-schedule .wf-time {
-  color: var(--blue);
-}
-
-#vip-schedule :is(.wf-eyebrow, .wf-faq-list a, .wf-faq-list summary:hover) {
-  color: inherit;
-}
-
-#vip-schedule .wf-faq-list,
-#vip-schedule .wf-faq-list > details {
-  border-color: #fff7;
-}
-
-#vip-schedule .wf-faq-list summary:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 #vip-schedule .wf-section-heading {
   max-width: 1020px;
   margin-inline: auto;
   text-align: center;
+}
+
+.wf-vip-sponsor-line {
+  display: block;
+  white-space: nowrap;
 }
 
 #vip-schedule .wf-section-heading > p {
@@ -308,24 +288,79 @@
   margin: 24px auto 0;
 }
 
-.wf-vip-services .wf-info-card {
-  border-top: 4px solid var(--blue);
+.wf-inner-page .wf-vip-services-heading {
+  margin: 0 0 clamp(24px, 3vw, 40px);
+  padding-top: clamp(54px, 6vw, 90px);
+  text-align: center;
+  font-size: clamp(34px, 4.2vw, 58px);
+  text-wrap: balance;
 }
 
-.wf-vip-services .wf-info-card h3 {
-  margin-bottom: 12px;
+.wf-vip-services {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 1.8vw, 28px);
+  padding: 6px 7px 8px;
 }
 
-.wf-vip-service-icon {
-  width: 29px;
-  height: 29px;
-  margin-bottom: 10px;
-  color: var(--blue);
+.wf-vip-service-card {
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  padding: 11px;
+  background: var(--service-card-color);
+  color: #fff;
+  rotate: var(--service-card-tilt);
 }
 
-#vip-schedule .wf-faq-list a {
+.wf-vip-service-green { --service-card-color: #526637; --service-card-tilt: -1.5deg; }
+.wf-vip-service-red { --service-card-color: #ad3c2d; --service-card-tilt: 1.1deg; }
+.wf-vip-service-teal { --service-card-color: #275b64; --service-card-tilt: -1.1deg; }
+.wf-vip-service-gold { --service-card-color: var(--gold); --service-card-tilt: 1.5deg; color: var(--ink); }
+
+.wf-vip-service-card > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+}
+
+.wf-vip-service-card h3 {
+  margin: 16px 7px 8px;
+  text-align: center;
+  font-size: clamp(23px, 2vw, 29px);
+}
+
+.wf-vip-service-card p {
+  margin: 0 7px 10px;
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+#vip-faqs {
+  padding-block: clamp(34px, 5vw, 72px);
+}
+
+#vip-faqs .wf-faq-list a {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+@media (max-width: 1050px) {
+  .wf-vip-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  #vip-schedule .wf-section-heading h2 {
+    font-size: clamp(30px, 9.5vw, 44px);
+  }
+
+  .wf-vip-services {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 #vip-gallery {
@@ -354,7 +389,7 @@
 
 .wf-vip-carousel-slide {
   min-width: 0;
-  flex: 0 0 clamp(248px, 18vw, 368px);
+  flex: 0 0 clamp(270px, 20vw, 400px);
   padding-inline-start: var(--vip-slide-gap);
 }
 
@@ -452,7 +487,7 @@
   }
 
   .wf-vip-carousel-slide {
-    flex-basis: clamp(205px, 76vw, 325px);
+    flex-basis: clamp(220px, 81vw, 350px);
   }
 }
 

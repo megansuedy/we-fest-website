@@ -818,5 +818,45 @@
     "width": 1920,
     "height": 1280,
     "sha256": "67eb1ae125ffd1c9435cd47c868645b59e4c0925cdaeecedbf475af0baaa9667"
+  },
+  "vip-service-west-bar": {
+    "file": "library/vip-service-west-bar.webp",
+    "alt": "A guest speaks with staff at a WE Fest VIP bar",
+    "id": "1sM6wLyoWQQORe4-YUNFUmUanInEzLrXE",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3254.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1273,
+    "sha256": "2dc4a3e0d51fe80879a0f515e0989a81c86b24ca77967d30f04ed47608e18462"
+  },
+  "vip-service-cocktails": {
+    "file": "library/vip-service-cocktails.webp",
+    "alt": "A bartender prepares drinks at the VIP bar",
+    "id": "1T9gxnSJWozULdY8lo87OFElP_JNfRIyA",
+    "filename": "VIP_Day3_Aly Goelzer_257A3803.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "4d849f6521d4f1fa105cbcd2bb0189bff20875d0214d90257983dab337c22a4b"
+  },
+  "vip-service-concierge": {
+    "file": "library/vip-service-concierge.webp",
+    "alt": "Festivalgoers gather beneath a tent beside the illuminated VIP sign",
+    "id": "1aU29O20hXigU6D57shq8figVvl7Q33Ds",
+    "filename": "VIP_Places_Day1_Aly Goelzer_257A7549.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "ea76351a84b48ce45fa18458db038c84e525d82630ca11056db17dc40d9fff7a"
+  },
+  "vip-service-entry": {
+    "file": "library/vip-service-entry.webp",
+    "alt": "A festivalgoer passes through an entry turnstile in a VIP area",
+    "id": "1KBO-iiCX40sOj84zZDHx87oeL79J1Igd",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A3937.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1397,
+    "sha256": "8a1555b44823b41e910030a083a0b6f14c9923baf333859f2976f33e1e623f65"
   }
 }

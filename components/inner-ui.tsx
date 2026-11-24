@@ -59,11 +59,33 @@ export function InnerHero({
     </section>
   );
 }
-export function Section({id,kicker,title,description,headingExtra,children,tone='cream',className=''}:{id?:string;kicker?:string;title?:string;description?:string;headingExtra?:ReactNode;children:ReactNode;tone?:'cream'|'blue'|'white'|'teal'|'gold';className?:string}){return <section id={id} className={`wf-section wf-tone-${tone} ${className}`}><div className="wf-container"><Reveal><div className="wf-section-heading">{kicker?<p className="wf-eyebrow">{kicker}</p>:null}{title?<h2>{title}</h2>:null}{description?<p>{description}</p>:null}{headingExtra}</div></Reveal>{children}</div></section>}
+export function Section({id,kicker,title,description,headingExtra,children,tone='cream',className=''}:{id?:string;kicker?:string;title?:ReactNode;description?:string;headingExtra?:ReactNode;children:ReactNode;tone?:'cream'|'blue'|'white'|'teal'|'gold';className?:string}){return <section id={id} className={`wf-section wf-tone-${tone} ${className}`}><div className="wf-container"><Reveal><div className="wf-section-heading">{kicker?<p className="wf-eyebrow">{kicker}</p>:null}{title?<h2>{title}</h2>:null}{description?<p>{description}</p>:null}{headingExtra}</div></Reveal>{children}</div></section>}
 export function PageNav({items}:{items:[string,string][]}){return <nav className="wf-page-nav" aria-label="On this page"><div className="wf-container">{items.map(([label,id])=><a key={id} href={'#'+id}>{label}</a>)}</div></nav>}
 export function Note({children}:{children:ReactNode}){return <div className="wf-note"><span aria-hidden="true">✦</span><div>{children}</div></div>}
 export function FeatureList({items}:{items:string[]}){return <ul className="wf-feature-list">{items.map(x=><li key={x}><Check aria-hidden="true"/><span>{x}</span></li>)}</ul>}
-export function InfoCard({title,children,href,label,number,id}:{id?:string;title:string;children:ReactNode;href?:string;label?:string;number?:string}){return <div id={id} className="wf-info-card">{number?<span className="wf-card-number">{number}</span>:null}<h3>{title}</h3><div>{children}</div>{href?<a className="wf-inline-link" href={href}>{label??'Find out more'}<ArrowUpRight /></a>:null}</div>}
+export function InfoCard({
+  title, children, href, label, number, id, linkStyle = "inline",
+}: {
+  id?: string;
+  title: string;
+  children: ReactNode;
+  href?: string;
+  label?: string;
+  number?: string;
+  linkStyle?: "inline" | "button";
+}) {
+  const linkLabel = label ?? "Find out more";
+  return (
+    <div id={id} className="wf-info-card">
+      {number && <span className="wf-card-number">{number}</span>}
+      <h3>{title}</h3>
+      <div>{children}</div>
+      {href && (linkStyle === "button"
+        ? <FestivalButton href={href}>{linkLabel}</FestivalButton>
+        : <a className="wf-inline-link" href={href}>{linkLabel}<ArrowUpRight /></a>)}
+    </div>
+  );
+}
 export function PhotoLink({title,text,href,photo,tag}:{title:string;text:string;href:string;photo:FestivalPhoto;tag?:string}){return <a href={href} className="wf-photo-link"><img src={photo.src} alt="" loading="lazy"/><div><span>{tag??'Make it your weekend'}</span><h3>{title}</h3><p>{text}</p><ArrowUpRight /></div></a>}
 export function SearchField({label,value,onChange,placeholder}:{label:string;value:string;onChange:(value:string)=>void;placeholder?:string}){return <label className="wf-search"><span className="sr-only">{label}</span><Search aria-hidden="true"/><input type="search" value={value} onChange={e=>onChange(e.target.value)} placeholder={placeholder??label}/></label>}
 export type QA={question:string;answer:ReactNode;category?:string};
