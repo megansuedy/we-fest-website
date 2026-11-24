@@ -130,3 +130,16 @@
 @media (max-width: 720px) {
   .wf-lodging-cards .wf-info-card { transform: rotate(calc(var(--lodging-tilt) / 2)); }
 }
+
+.wf-travel-sidebar .wf-plan-quick-links { border-top: 0; margin-top: 0; padding-top: 0; }
+.wf-arrival-search { margin-bottom: 24px; }
+
+.wf-shuttle-cards .wf-info-card {
+  background: #dfedef;
+  border: 2px solid #141414;
+  color: var(--ink);
+}
+
+.wf-shuttle-cards .wf-info-card + .wf-info-card { background: #f9e6d3; }
+.wf-shuttle-icon { color: #235966; width: 29px; height: 29px; margin-bottom: 12px; }
+.wf-shuttle-cards .wf-info-card + .wf-info-card .wf-shuttle-icon { color: #913511; }
