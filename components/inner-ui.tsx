@@ -14,18 +14,17 @@ type InnerHeroProps = {
   title: string;
   accent: string;
   description: string;
-  photo: FestivalPhoto;
   action?: string;
   actionHref?: string;
   secondaryHref?: string;
   secondaryLabel?: string;
   sponsorLogo?: FestivalPhoto;
-  artwork?: ReactNode;
+  artwork: ReactNode;
   showLocation?: boolean;
 };
 
 export function InnerHero({
-  slug, title, accent, description, photo, action, actionHref, secondaryHref,
+  slug, title, accent, description, action, actionHref, secondaryHref,
   secondaryLabel, sponsorLogo, artwork, showLocation = true,
 }: InnerHeroProps) {
   const page = registry.find(item => item.slug === slug);
@@ -51,7 +50,7 @@ export function InnerHero({
             {showLocation && <div className="wf-hero-location"><span>AUG 4–7, 2027</span><i />Soo Pass Ranch · Detroit Lakes, MN</div>}
           </div>
           <div className="wf-hero-art">
-            {artwork ?? <div className="wf-hero-photo"><FestivalImage photo={photo} fetchPriority="high" /></div>}
+            {artwork}
             <span className="wf-photo-tag">Good music. Great company.</span>
             <span className="wf-hero-stamp" aria-hidden="true">SEE YOU<br />AT THE<br /><b>RANCH</b></span>
           </div>
@@ -61,7 +60,7 @@ export function InnerHero({
   );
 }
 export function Section({id,kicker,title,description,headingExtra,children,tone='cream',className=''}:{id?:string;kicker?:string;title?:string;description?:string;headingExtra?:ReactNode;children:ReactNode;tone?:'cream'|'blue'|'white'|'teal'|'gold';className?:string}){return <section id={id} className={`wf-section wf-tone-${tone} ${className}`}><div className="wf-container"><Reveal><div className="wf-section-heading">{kicker?<p className="wf-eyebrow">{kicker}</p>:null}{title?<h2>{title}</h2>:null}{description?<p>{description}</p>:null}{headingExtra}</div></Reveal>{children}</div></section>}
-export function PageNav({items,showArrows=true}:{items:[string,string][];showArrows?:boolean}){return <nav className="wf-page-nav" aria-label="On this page"><div className="wf-container">{items.map(([label,id])=><a key={id} href={'#'+id}>{label}{showArrows?<ChevronDown aria-hidden="true"/>:null}</a>)}</div></nav>}
+export function PageNav({items}:{items:[string,string][]}){return <nav className="wf-page-nav" aria-label="On this page"><div className="wf-container">{items.map(([label,id])=><a key={id} href={'#'+id}>{label}</a>)}</div></nav>}
 export function Note({children}:{children:ReactNode}){return <div className="wf-note"><span aria-hidden="true">✦</span><div>{children}</div></div>}
 export function FeatureList({items}:{items:string[]}){return <ul className="wf-feature-list">{items.map(x=><li key={x}><Check aria-hidden="true"/><span>{x}</span></li>)}</ul>}
 export function InfoCard({title,children,href,label,number,id}:{id?:string;title:string;children:ReactNode;href?:string;label?:string;number?:string}){return <div id={id} className="wf-info-card">{number?<span className="wf-card-number">{number}</span>:null}<h3>{title}</h3><div>{children}</div>{href?<a className="wf-inline-link" href={href}>{label??'Find out more'}<ArrowUpRight /></a>:null}</div>}

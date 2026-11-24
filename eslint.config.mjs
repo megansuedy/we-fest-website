@@ -14,6 +14,13 @@ const eslintConfig = defineConfig([
     "work/**",
   ]),
   {
+    files: ["app/**/*.{ts,tsx}", "components/*.{ts,tsx}"],
+    rules: {
+      // Keep document navigation for the migrated site's section links and dialog lifecycle.
+      "@next/next/no-html-link-for-pages": "off",
+    },
+  },
+  {
     files: ["components/ui/**/*.{ts,tsx}", "hooks/use-mobile.ts"],
     rules: {
       // These files are vendored verbatim from shadcn@4.17.0. Keep the

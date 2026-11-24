@@ -185,7 +185,7 @@ function VIPGallery() {
 export function VIPContent() {
   return (
     <>
-      <PageNav showArrows={false} items={[
+      <PageNav items={[
         ["VIP perks", "perks"], ["Life in VIP", "vip-life"], ["Maps", "vip-maps"],
         ["Meals & services", "vip-schedule"], ["Gallery", "vip-gallery"],
       ]} />
