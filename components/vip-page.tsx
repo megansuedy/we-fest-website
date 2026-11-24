@@ -253,7 +253,7 @@ export function VIPContent() {
       <Section id="vip-maps" kicker="Know your way around" title="VIP Seating Chart">
         <VIPMaps />
       </Section>
-      <Section id="vip-schedule" kicker="Meals and services" title="Live the VIP Life with COUNTRY Financial"
+      <Section id="vip-schedule" kicker="Meals and services" title={<>Live the VIP Life with{" "}<span className="wf-vip-sponsor-line">COUNTRY Financial</span></>}
         description="VIP tickets include access to two exclusive bars serving complimentary alcoholic beverages, soda, and water. Head to the spacious East VIP Hospitality tent for catered dinner on Thursday and lunch and dinner on Friday and Saturday."
         headingExtra={<FestivalImage className="wf-vip-meals-logo" photo={vipSponsorLogo} loading="lazy" />}
       >
