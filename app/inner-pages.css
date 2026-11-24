@@ -171,6 +171,11 @@
   background: var(--cream);
 }
 
+.wf-stay-card-lodging .wf-stay-card-action {
+  background: var(--blue);
+  color: #fff;
+}
+
 .wf-stay-card-action > svg {
   width: 18px;
   height: 18px;
