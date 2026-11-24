@@ -60,7 +60,9 @@ function PhotoCarousel({slug, title, photos}: {
     };
   }, [api, paused]);
 
-  return <section ref={section} id={id} className="wf-festival-gallery" aria-labelledby={id + '-title'}>
+  const className = slug === 'stay' ? 'wf-festival-gallery wf-stay-gallery' : 'wf-festival-gallery';
+
+  return <section ref={section} id={id} className={className} aria-labelledby={id + '-title'}>
     <Heading id={id + '-title'}>{title}</Heading>
     <p className="sr-only" id={id + '-keys'}>Use the arrow keys to browse. Press Space to pause or resume auto-advance.</p>
     <span className="sr-only" role="status">{paused ? 'Auto-advance paused' : 'Auto-advance enabled'}</span>

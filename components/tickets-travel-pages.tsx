@@ -74,16 +74,12 @@ const stayOptions = [
 export function StayContent() {
   return (
     <>
-      <Section
-        kicker="Settle in for the good times"
-        title="Find your place to stay in Detroit Lakes"
-        description="Make camp at the ranch or find a place in the Detroit Lakes area."
-      >
-        <div className="wf-stay-options">
+      <Section>
+        <div className="wf-stay-options" role="group" aria-label="Accommodations">
           {stayOptions.map(({ id, title, description, href, photo, icon: Icon }) => (
             <a key={id} className={`wf-stay-card wf-stay-card-${id}`} href={href}>
               <FestivalImage photo={festivalPhoto(photo)} loading="lazy" />
-              <h3>{title}</h3>
+              <h2>{title}</h2>
               <p>{description}</p>
               <span className="wf-stay-card-action">
                 <Icon aria-hidden="true" />
@@ -96,12 +92,12 @@ export function StayContent() {
       <Section tone="blue">
         <div className="wf-split">
           <div>
-            <p className="wf-eyebrow">Soo Pass Ranch</p>
-            <h2>The heart of your weekend.</h2>
+            <p className="wf-eyebrow">Maps and Parking</p>
+            <h2>Got your tickets. Now what?</h2>
             <p className="wf-stay-arrival-intro">
-              WE Fest takes over Soo Pass Ranch in Detroit Lakes, Minnesota. Pick your place to stay, then plan your arrival and your route to the music.
+              Get directions to Soo Pass Ranch, use the parking map to find your lot, and see which gate to head to. Check shuttle and drop-off details before festival day.
             </p>
-            <FestivalButton href="/getting-there">Plan your arrival</FestivalButton>
+            <FestivalButton href="/map-parking">Plan your arrival</FestivalButton>
           </div>
           <FestivalImage className="wf-rounded-photo" photo={festivalPhoto("stay-ranch-arrival")} loading="lazy" />
         </div>

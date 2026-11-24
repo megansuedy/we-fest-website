@@ -127,7 +127,8 @@
 }
 
 .wf-stay-card-lodging {
-  background: var(--blue);
+  background: var(--orange);
+  color: #fff;
 }
 
 .wf-stay-card > img {
@@ -139,7 +140,7 @@
   border-radius: 16px;
 }
 
-.wf-stay-card > h3 {
+.wf-stay-card > h2 {
   margin: 4px 0 0;
   color: inherit;
   font-size: clamp(26px, 2.4vw, 37px);
