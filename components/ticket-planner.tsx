@@ -1,15 +1,93 @@
 'use client';
-import {useEffect,useState,type ReactNode} from 'react';
+import {useEffect,useRef,useState,type MouseEvent,type ReactNode} from 'react';
 import {Ticket,PlusCircle,Tent,CarFront,Map,Users,Route,Bus,Armchair,Footprints,Check, type LucideIcon} from 'lucide-react';
 import data from '@/lib/ticket-data.json';
 import {Section} from '@/components/inner-ui';
 type NavItem={label:string;href:string;Icon:LucideIcon;step?:number};
+const planSteps = [
+ { id: 'perfect-fit', label: 'Find your ticket', Icon: Ticket },
+ { id: 'addons', label: 'Choose your add-ons', Icon: PlusCircle },
+ { id: 'camping-passes', label: 'Choose your campsite', Icon: Tent },
+ { id: 'parking', label: 'Pick your parking', Icon: CarFront },
+];
+const ticketLinks: NavItem[] = [
+ { label: 'Compare all tickets', href: '#admission', Icon: Ticket },
+ { label: 'Seating map', href: '#seating', Icon: Map },
+ { label: 'Group tickets', href: '#groups', Icon: Users },
+];
+const travelLinks: NavItem[] = [
+ { label: 'Festival maps', href: '#maps', Icon: Map },
+ { label: 'Directions', href: '#directions', Icon: Route },
+ { label: 'Shuttles & drop-offs', href: '#shuttles', Icon: Bus },
+];
+
 export function TicketPlannerLayout({children,travel=false}:{children:ReactNode;travel?:boolean}){
- const [active,setActive]=useState(travel?'maps':'perfect-fit');
- const items:NavItem[]=[{label:'Find your ticket',href:travel?'/tickets-passes#perfect-fit':'#perfect-fit',Icon:Ticket,step:1},{label:'Choose your add-ons',href:travel?'/tickets-passes#addons':'#addons',Icon:PlusCircle,step:2},{label:'Choose your campsite',href:travel?'/tickets-passes#camping-passes':'#camping-passes',Icon:Tent,step:3},{label:'Pick your parking',href:'#parking',Icon:CarFront,step:4}];
- const links:NavItem[]=travel?[{label:'Festival maps',href:'#maps',Icon:Map},{label:'Directions',href:'#directions',Icon:Route},{label:'Shuttles & drop-offs',href:'#shuttles',Icon:Bus}]:[{label:'Compare all tickets',href:'#admission',Icon:Ticket},{label:'Seating map',href:'#seating',Icon:Map},{label:'Group tickets',href:'#groups',Icon:Users}];
- useEffect(()=>{const targets=[...items,...links].filter(i=>i.href.startsWith('#')).map(i=>document.getElementById(i.href.slice(1))).filter((el):el is HTMLElement=>!!el);const update=()=>{let current=targets[0];for(const el of [...targets].sort((a,b)=>a.offsetTop-b.offsetTop)){if(el.getBoundingClientRect().top<=180)current=el}if(current)setActive(current.id)};update();window.addEventListener('scroll',update,{passive:true});return()=>window.removeEventListener('scroll',update)},[travel]);
- return <>{!travel&&<section id="ticket-finder" className="wf-ticket-finder-intro" aria-labelledby="ticket-finder-title"><h2 id="ticket-finder-title">Find what you need for your WE Fest weekend.</h2><p>Use our ticket finder to tell you exactly what you need to purchase for your WE Fest trip.</p></section>}<div className="wf-planner-layout"><aside className="wf-planner-sidebar"><nav aria-label="Plan your WE Fest weekend"><p className="wf-eyebrow">Make it your weekend</p><h2>Your WE Fest plan.</h2><ol>{items.map(({label,href,Icon,step})=><li key={href}><a href={href} aria-current={href==='#'+active?'step':undefined}><span className="wf-plan-number">0{step}</span><Icon aria-hidden="true"/><span>{label}</span></a></li>)}</ol><div className="wf-plan-quick-links">{links.map(({label,href,Icon})=><a key={href} href={href} aria-current={href==='#'+active?'location':undefined}><Icon aria-hidden="true"/>{label}</a>)}</div></nav></aside><div className="wf-planner-content">{children}</div></div></>;
+ const layout = useRef<HTMLDivElement>(null);
+ const sidebar = useRef<HTMLElement>(null);
+ const [active,setActive] = useState(travel ? 'maps' : 'perfect-fit');
+ const items = planSteps.map(({id,label,Icon},index) => ({
+  label, href: (travel && id !== 'parking' ? '/tickets-passes' : '') + '#' + id, Icon, step: index + 1,
+ }));
+ const links = travel ? travelLinks : ticketLinks;
+
+ useEffect(() => {
+  const container = layout.current;
+  const nav = sidebar.current;
+  if (!container || !nav) return;
+
+  const ids = new Set([
+   ...planSteps.filter(({id}) => !travel || id === 'parking').map(({id}) => id),
+   ...(travel ? travelLinks : ticketLinks).map(({href}) => href.slice(1)),
+  ]);
+  const sections = Array.from(container.querySelectorAll<HTMLElement>('.wf-planner-content [id]'))
+   .filter(section => ids.has(section.id));
+  const phone = matchMedia('(max-width: 760px)');
+  let frame = 0;
+  function update() {
+   frame = 0;
+   const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+   const threshold = padding + (phone.matches ? (nav?.offsetHeight ?? 0) : 0) + 4;
+   let current = sections[0];
+   for (const section of sections) {
+    if (section.getBoundingClientRect().top <= threshold) current = section;
+   }
+   if (current) setActive(current.id);
+  }
+  function schedule() {
+   if (!frame) frame = requestAnimationFrame(update);
+  }
+  function measure() {
+   container?.style.setProperty('--planner-anchor-offset', phone.matches ? `${nav?.offsetHeight ?? 0}px` : '0px');
+   schedule();
+  }
+  const observer = new ResizeObserver(measure);
+  observer.observe(nav);
+  measure();
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('hashchange',schedule);
+  phone.addEventListener('change',measure);
+  return () => {
+   cancelAnimationFrame(frame);
+   observer.disconnect();
+   window.removeEventListener('scroll',schedule);
+   window.removeEventListener('hashchange',schedule);
+   phone.removeEventListener('change',measure);
+  };
+ },[travel]);
+
+ function openSection(event: MouseEvent<HTMLAnchorElement>, href: string) {
+  if (!href.startsWith('#') || event.defaultPrevented || event.button !== 0 ||
+   event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const section = document.getElementById(href.slice(1));
+  if (!section) return;
+  event.preventDefault();
+  if (location.hash !== href) history.pushState(null, '', href);
+  section.scrollIntoView({block:'start',behavior:'instant'});
+  if (!section.hasAttribute('tabindex')) section.tabIndex = -1;
+  section.focus({preventScroll:true});
+  setActive(section.id);
+ }
+ return <>{!travel&&<section id="ticket-finder" className="wf-ticket-finder-intro" aria-labelledby="ticket-finder-title"><h2 id="ticket-finder-title">Find what you need for your WE Fest weekend.</h2><p>Use our ticket finder to tell you exactly what you need to purchase for your WE Fest trip.</p></section>}<div ref={layout} className="wf-planner-layout"><aside ref={sidebar} className="wf-planner-sidebar"><nav aria-label="Plan your WE Fest weekend"><p className="wf-eyebrow">Make it your weekend</p><h2>Your WE Fest plan.</h2><ol>{items.map(({label,href,Icon,step})=><li key={href}><a href={href} onClick={event=>openSection(event,href)} aria-current={href==='#'+active?'step':undefined}><span className="wf-plan-number">0{step}</span><Icon aria-hidden="true"/><span>{label}</span></a></li>)}</ol><div className="wf-plan-quick-links">{links.map(({label,href,Icon})=><a key={href} href={href} onClick={event=>openSection(event,href)} aria-current={href==='#'+active?'location':undefined}><Icon aria-hidden="true"/>{label}</a>)}</div></nav></aside><div className="wf-planner-content">{children}</div></div></>;
 }
 type Choice={value:string;title:string;text:string;Icon?:LucideIcon};
 function Choices({legend,name,value,onChange,options}:{legend:string;name:string;value:string;onChange:(value:string)=>void;options:Choice[]}){return <fieldset className="wf-fit-fieldset"><legend>{legend}</legend><div className="wf-fit-options">{options.map(({value:v,title,text,Icon})=><label key={v} className={value===v?'is-chosen':''}><input type="radio" name={name} value={v} checked={value===v} onChange={()=>onChange(v)}/>{Icon&&<Icon aria-hidden="true"/>}<span><strong>{title}</strong><small>{text}</small></span>{value===v&&<Check className="wf-fit-check" aria-hidden="true"/>}</label>)}</div></fieldset>}

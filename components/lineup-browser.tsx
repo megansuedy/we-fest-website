@@ -1,4 +1,5 @@
 "use client";
+import {festivalPhoto} from '@/lib/festival-photos';
 import {useEffect,useRef,useState,type MouseEvent} from 'react';
 import {ArrowLeft,ArrowRight,ArrowUpRight,Headphones,Music,Pause,Play,X} from 'lucide-react';
 import musicData from '@/lib/music-data.json';
@@ -68,6 +69,6 @@ export function LineupBrowser(){
    <SourceNote href="https://wefest.com/2027-artists/" label="Official 2027 lineup"/>
   </Section>
   <dialog ref={dialog} className="wf-lineup-dialog" aria-labelledby="artist-detail-name" onCancel={event=>{event.preventDefault();closeArtist()}} onClick={event=>{if(event.target===event.currentTarget)closeArtist()}}><div className="wf-lineup-dialog-bar"><button ref={closeButton} type="button" onClick={closeArtist} aria-label="Close artist and return to lineup"><ArrowLeft/>Back to lineup</button><button type="button" onClick={closeArtist} aria-label="Close artist details"><X/></button></div>{active?<ArtistPanel key={active.slug} artist={active} onRelated={a=>openArtist(a,true)}/>:null}</dialog>
-  <Section id="music-tickets" tone="blue"><Callout title="Don't make it a one-song trip." text="More artists to discover. More nights with your people. Make it a whole country-heaven weekend." href="/tickets-passes" label="Compare ticket options" photo="stage.webp"/></Section>
+  <Section id="music-tickets" tone="blue"><Callout title="Don't make it a one-song trip." text="More artists to discover. More nights with your people. Make it a whole country-heaven weekend." href="/tickets-passes" label="Compare ticket options" photo={festivalPhoto("music-ticket-callout")}/></Section>
  </>;
 }
