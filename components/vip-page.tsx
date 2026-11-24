@@ -106,8 +106,9 @@ function VIPGallery() {
       <div className="wf-vip-carousel" ref={region} role="region" aria-label="VIP photo gallery" aria-roledescription="carousel">
         <div className="wf-vip-carousel-viewport" ref={viewport}
           tabIndex={0} role="group"
-          aria-label="Browse VIP photos with the arrow keys"
-          aria-description={motionAllowed ? (paused ? "Press Space to resume the slideshow" : "Press Space to pause the slideshow") : undefined}
+          aria-label={motionAllowed
+            ? `Browse VIP photos with the arrow keys. Press Space to ${paused ? "resume" : "pause"} the slideshow.`
+            : "Browse VIP photos with the arrow keys"}
           onKeyDown={event => {
             if (event.target === event.currentTarget && event.key === " " && motionAllowed) {
               event.preventDefault();
