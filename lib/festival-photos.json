@@ -788,5 +788,35 @@
     "width": 1920,
     "height": 1514,
     "sha256": "16e17430f18b5d33eb315f8293c1a6341edf876284054ac3eecc7db461a828fe"
+  },
+  "vip-hero-dusk": {
+    "file": "library/vip-hero-dusk.webp",
+    "alt": "Fans watch the main stage from the VIP deck at dusk",
+    "id": "19X-qiJvv4XJC2oo_8Shs0HZ8FAq18S0s",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4187.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "d467e9a6f67ec987ec3043a7dd3f0e8ee26c66be7bce587fe774009e00cab2e0"
+  },
+  "vip-hero-lounge": {
+    "file": "library/vip-hero-lounge.webp",
+    "alt": "Friends smile together in the covered VIP lounge",
+    "id": "1DIuw4XnooR8_o3ekTU5k38Z-b5wnNtaH",
+    "filename": "VIP_Fans_Day2_Aly Goelzer_257A0766.jpg",
+    "folder": "FRIDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "1ca99f43e68b81c324dda930173e690ad3e6fff31bea02d50f67278b6c83ee37"
+  },
+  "vip-hero-concert": {
+    "file": "library/vip-hero-concert.webp",
+    "alt": "A packed audience watches the main stage from the VIP seating area",
+    "id": "12cEx2WctgsQ4lqUaTprpWs5Qd-iK-Bj8",
+    "filename": "VIP_View_Fans_Day1_Aly Goelzer_257A6912.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "67eb1ae125ffd1c9435cd47c868645b59e4c0925cdaeecedbf475af0baaa9667"
   }
 }

@@ -1,18 +1,17 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, ChevronLeft, ChevronRight, Play, X, ZoomIn } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Beer, ChevronLeft, ChevronRight, ConciergeBell, Martini, Pause, Play, TicketCheck, X } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
 import Link from "next/link";
 import { Tabs } from "radix-ui";
 import { FestivalImage } from "@/components/festival-image";
-import { Callout, FAQList, FeatureList, InfoCard, MapViewer, Note, PageNav, Section } from "@/components/inner-ui";
+import { FAQList, FeatureList, InfoCard, MapViewer, Note, PageNav, Section } from "@/components/inner-ui";
 import { FestivalButton } from "@/components/site-chrome";
 import { VenueMap } from "@/components/venue-map";
+import { VIPVideo, useMotionAllowed, usePhotoAdvance, vipSponsorLogo } from "@/components/vip-media";
 import { festivalPhoto } from "@/lib/festival-photos";
 import data from "@/lib/ticket-data.json";
-
-const vipVideoId = "xLawaxJf__g";
-const vipVideoUrl = `https://www.youtube.com/watch?v=${vipVideoId}`;
 
 const benefits = [
   {
@@ -45,34 +44,6 @@ const gallery = [
   festivalPhoto("vip-gallery-toast"),
 ];
 
-function VIPVideo() {
-  const [playing, setPlaying] = useState(false);
-
-  return (
-    <div className="wf-vip-video">
-      <div className="wf-vip-video-frame">
-        {playing ? (
-          <iframe
-            title="WE Fest – Inside the VIP Experience"
-            src={`https://www.youtube-nocookie.com/embed/${vipVideoId}?autoplay=1&playsinline=1&rel=0`}
-            allow="autoplay; encrypted-media; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          />
-        ) : (
-          <button type="button" className="wf-vip-play" aria-label="Play VIP video" onClick={() => setPlaying(true)}>
-            <FestivalImage photo={festivalPhoto("vip-life")} loading="lazy" />
-            <span><Play aria-hidden="true" /> Play VIP video</span>
-          </button>
-        )}
-      </div>
-      <a className="wf-text-link" href={vipVideoUrl} target="_blank" rel="noreferrer">
-        Watch on YouTube <ArrowUpRight aria-hidden="true" />
-      </a>
-    </div>
-  );
-}
-
 function VIPMaps() {
   const [activeMap, setActiveMap] = useState("seating");
 
@@ -103,7 +74,7 @@ function VIPMaps() {
         <Tabs.Trigger value="venue">Full Venue Map</Tabs.Trigger>
       </Tabs.List>
       <Tabs.Content value="seating" forceMount>
-        <MapViewer src="/assets/inner/map-vip.jpg" title="VIP seating chart" />
+        <MapViewer src="/assets/inner/map-vip.jpg" title="VIP seating chart" showHeading={false} />
       </Tabs.Content>
       <Tabs.Content value="venue" forceMount>
         <VenueMap />
@@ -113,7 +84,15 @@ function VIPMaps() {
 }
 
 function VIPGallery() {
+  const [viewport, carousel] = useEmblaCarousel({ loop: true, align: "start", slidesToScroll: 1 });
+  const region = useRef<HTMLDivElement>(null);
+  const [paused, setPaused] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
+  const motionAllowed = useMotionAllowed();
+  const advance = useCallback(() => carousel?.scrollNext(), [carousel]);
+  usePhotoAdvance(region, !!carousel && !paused && !hovered && !focused && selected === null, advance, 3000);
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const opener = useRef<HTMLButtonElement>(null);
@@ -124,20 +103,42 @@ function VIPGallery() {
 
   return (
     <>
-      <div className="wf-vip-mosaic">
-        {gallery.map((photo, index) => (
-          <button key={photo.src} type="button" aria-haspopup="dialog"
-            onClick={event => {
-              opener.current = event.currentTarget;
-              setSelected(index);
-              dialog.current?.showModal();
-              closeButton.current?.focus();
-            }}
-          >
-            <FestivalImage photo={photo} loading="lazy" />
-            <span className="wf-vip-gallery-zoom" aria-hidden="true"><ZoomIn /></span>
+      <div className="wf-vip-carousel" ref={region} role="region" aria-label="VIP photo gallery" aria-roledescription="carousel">
+        <div className="wf-vip-carousel-viewport" ref={viewport}
+          onPointerEnter={event => { if (event.pointerType === "mouse") setHovered(true); }}
+          onPointerLeave={() => setHovered(false)}
+          onFocus={() => setFocused(true)}
+          onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false); }}
+        >
+          <div className="wf-vip-carousel-track">
+            {gallery.map((photo, index) => (
+              <div className="wf-vip-carousel-slide" key={photo.src}>
+                <button type="button" aria-haspopup="dialog"
+                  onClick={event => {
+                    opener.current = event.currentTarget;
+                    setSelected(index);
+                    dialog.current?.showModal();
+                    closeButton.current?.focus();
+                  }}
+                >
+                  <FestivalImage photo={photo} loading="lazy" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="wf-vip-carousel-controls">
+          <button type="button" aria-label="Previous gallery photo" onClick={() => carousel?.scrollPrev(!motionAllowed)}>
+            <ChevronLeft aria-hidden="true" />
           </button>
-        ))}
+          {motionAllowed && <button type="button" aria-label={paused ? "Resume gallery slideshow" : "Pause gallery slideshow"}
+            onClick={() => setPaused(value => !value)}>
+            {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
+          </button>}
+          <button type="button" aria-label="Next gallery photo" onClick={() => carousel?.scrollNext(!motionAllowed)}>
+            <ChevronRight aria-hidden="true" />
+          </button>
+        </div>
       </div>
       <dialog
         ref={dialog}
@@ -223,6 +224,7 @@ export function VIPContent() {
       </Section>
       <Section id="vip-schedule" kicker="Meals and services" title="Live the VIP Life with COUNTRY Financial"
         description="VIP tickets include access to two exclusive bars serving complimentary alcoholic beverages, soda, and water. Head to the spacious East VIP Hospitality tent for catered dinner on Thursday and lunch and dinner on Friday and Saturday."
+        headingExtra={<FestivalImage className="wf-vip-meals-logo" photo={vipSponsorLogo} loading="lazy" />}
       >
         <div className="wf-card-grid two wf-vip-meal-times">
           <InfoCard title="Lunch">
@@ -237,15 +239,19 @@ export function VIPContent() {
         <h3 className="wf-vip-services-heading">Get ready to experience life as a VIP</h3>
         <div className="wf-card-grid two wf-vip-services">
           <InfoCard title="VIP West Bar">
+            <Beer className="wf-vip-service-icon" aria-hidden="true" />
             <p>Find the second VIP bar on the west side of the stage, just behind the Grandstand.</p>
           </InfoCard>
           <InfoCard title="VIP Cocktail Menu">
+            <Martini className="wf-vip-service-icon" aria-hidden="true" />
             <p>Order specialty cocktails for purchase alongside the complimentary drinks.</p>
           </InfoCard>
           <InfoCard title="VIP Concierge Gazebo">
+            <ConciergeBell className="wf-vip-service-icon" aria-hidden="true" />
             <p>Stop by with questions from 10 AM – 5 PM, Thursday through Saturday. The gazebo is between Sponsor Tailgate and VIP Camping.</p>
           </InfoCard>
           <InfoCard title="Fast Lane Access">
+            <TicketCheck className="wf-vip-service-icon" aria-hidden="true" />
             <p>Premium Platinum, Platinum, and Prancing Pony members get express entry at the East VIP Gate and easy access between East VIP Hospitality and venue seating.</p>
           </InfoCard>
         </div>
@@ -254,14 +260,12 @@ export function VIPContent() {
         </Note>
         <FAQList items={[
           { question: "Can we share a VIP wristband?", answer: "A VIP wristband stays with the same guest throughout the weekend." },
-          { question: "Do I need a separate camping pass?", answer: "Yes. Campsites and Camp Access wristbands are separate from VIP concert admission." },
+          { question: "Do I need a separate camping pass?", answer: <>Yes. Campsites and Camp Access wristbands are separate from VIP concert admission.{" "}<Link href="/camping">Find more camping information</Link>.</> },
           { question: "What do I need for Will Call?", answer: "Bring your government-issued photo ID when collecting tickets at Will Call." },
         ]} />
       </Section>
-      <Section id="vip-gallery" kicker="A taste of the good life" title="Wish you were here.">
+      <Section id="vip-gallery" title="Wish you were here.">
         <VIPGallery />
-        <Callout kicker="VIP Ready" title="Your seat is calling." text="Get closer to the music and make it a VIP weekend."
-          href={data.sourceUrls.vipVendor} label="Buy now" photo={festivalPhoto("vip-invitation")} />
       </Section>
     </>
   );
