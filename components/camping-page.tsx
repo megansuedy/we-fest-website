@@ -114,8 +114,9 @@ export function CampingContent() {
                 return <li key={feature}><Icon aria-hidden="true"/>{campgroundFeatures[feature]}</li>;
               })}
             </ul>
+            <p className="wf-camp-profile-summary">{camp.summary}</p>
             <details className="wf-camp-profile-details">
-              <summary>Full description <ChevronDown aria-hidden="true"/></summary>
+              <summary>View the Details <ChevronDown aria-hidden="true"/></summary>
               <p>{camp.description}</p>
               {camp.id === 'accessible' && <a className="wf-inline-link" href="/accessibility-information">Accessibility details</a>}
             </details>

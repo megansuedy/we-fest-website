@@ -20,12 +20,14 @@ type CampgroundProfile = {
   logo?: string;
   concerts: string;
   power: string;
+  summary: string;
   description: string;
   features: Feature[];
 };
 
 const profiles = {
   vip: {
+    summary: "Camp behind the Main Stage, a short walk from the concert bowl.",
     description: "Pitch your tent or park your camper right behind the stage, a short walk from the concert bowl. VIP camping fills quickly and has its own showers and bathrooms. Any WE Fest admission ticket qualifies you to purchase a VIP campsite. Everyone staying in the campground also needs a Campground Access Pass.",
     name: 'VIP', logo: 'VIP',
     concerts: 'Behind the Main Stage · easy walk',
@@ -33,6 +35,7 @@ const profiles = {
     features: ['vip', 'electric'],
   },
   sallie: {
+    summary: "All-ages lakeside camping with easy access to the music.",
     description: "One of the ranch’s most popular campgrounds welcomes all ages and pairs lake views with easy access to the music. Pick up a hot meal to go at the Wrap Shack near the showers. New sites with power are available in South Sallie. The remaining sites are standard camping without hookups.",
     name: 'Lake Sallie', logo: 'Lake-Sallie',
     concerts: 'Easy access to the concert bowl',
@@ -40,6 +43,7 @@ const profiles = {
     features: ['lake', 'electric', 'accessible'],
   },
   northwoods: {
+    summary: "A wooded, hilly campground with a neighborly feel, best for shorter rigs.",
     description: "This multigenerational campground has a friendly neighborhood feel. The wooded, hilly terrain works best for rigs 28 feet or shorter, and the campground’s maximum is 30 feet. Pack leveling blocks. A limited number of sites have hookups. The rest are standard camping without power.",
     name: 'Northwoods', logo: 'Northwoods',
     concerts: 'North of the Barn Stage',
@@ -47,6 +51,7 @@ const profiles = {
     features: ['quiet', 'electric', 'accessible'],
   },
   oatfield: {
+    summary: "Camp on the northeast side of the ranch, reached via the County Road 22 underpass.",
     description: "Find Oatfield on the northeast side of Soo Pass Ranch by taking the underpass at County Road 22. The campground accommodates all kinds of camping units and draws both younger and older campers.",
     name: 'Oatfield', logo: 'Oatfield',
     concerts: 'Northeast side · County Road 22 underpass',
@@ -54,6 +59,7 @@ const profiles = {
     features: ['mixed'],
   },
   blueox: {
+    summary: "A lively, mixed-age campground with daytime parties.",
     description: "One of the quickest campgrounds to sell out, Blue Ox attracts a mix of younger and older campers and stays lively with daytime parties. A limited number of sites have electric hookups. The others are standard sites without power.",
     name: 'Blue Ox', logo: 'Blue-Ox',
     concerts: 'South of the concert area',
@@ -61,6 +67,7 @@ const profiles = {
     features: ['social', 'electric'],
   },
   viking: {
+    summary: "Camp in Viking’s new 2027 location, just north near Oatfield.",
     description: "For 2027, Viking is moving north next to Oatfield, putting Viking campers closer to the festival action. The two neighbors are separate campgrounds, each with its own space and character.",
     name: 'Viking', logo: 'Viking',
     concerts: 'North near Oatfield for 2027',
@@ -68,6 +75,7 @@ const profiles = {
     features: ['relocated'],
   },
   accessible: {
+    summary: "Accessible campsites in Lake Sallie and Northwoods offer easy access to the concert bowl.",
     description: "Lake Sallie and Northwoods offer accessible campsites with straightforward access to the concert bowl. A disability parking placard or license plate is required. Contact Accessible Services at ada@wefest.com for help choosing a site.",
     name: 'Accessible',
     concerts: 'Easy concert bowl access from Lake Sallie and Northwoods',

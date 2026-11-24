@@ -428,6 +428,7 @@
 }
 .wf-camp-map-key svg { width: 30px; height: 30px; }
 
+.wf-camp-profile-summary { margin: 0 0 12px; }
 .wf-camp-profile-details { width: 100%; }
 .wf-camp-profile-details summary {
   display: flex;
