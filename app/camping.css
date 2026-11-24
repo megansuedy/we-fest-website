@@ -437,9 +437,6 @@
 .wf-camp-gallery-controls button {
   display: inline-grid;
   place-items: center;
-  position: static;
-  transform: none;
-  translate: none;
   width: 44px;
   height: 44px;
   border: 1px solid var(--ink);

@@ -1,9 +1,9 @@
 "use client";
 
 import {useEffect, useRef, useState} from 'react';
-import {Pause, Play} from 'lucide-react';
+import {ArrowLeft, ArrowRight, Pause, Play} from 'lucide-react';
 import {FestivalImage} from '@/components/festival-image';
-import {Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious, type CarouselApi} from '@/components/ui/carousel';
+import {Carousel, CarouselContent, CarouselItem, type CarouselApi} from '@/components/ui/carousel';
 import {festivalPhoto} from '@/lib/festival-photos';
 
 const photos = [
@@ -66,12 +66,12 @@ export function CampingGallery() {
         </CarouselItem>)}
       </CarouselContent>
       <div className="wf-camp-gallery-controls">
-        <CarouselPrevious aria-label="Previous camping photo"/>
+        <button type="button" disabled={!api} aria-label="Previous camping photo" onClick={() => api?.scrollPrev()}><ArrowLeft aria-hidden="true"/></button>
         {!reducedMotion && <button type="button" onClick={() => setPaused(!paused)}
           aria-label={paused ? 'Resume photo slideshow' : 'Pause photo slideshow'}>
           {paused ? <Play aria-hidden="true"/> : <Pause aria-hidden="true"/>}
         </button>}
-        <CarouselNext aria-label="Next camping photo"/>
+        <button type="button" disabled={!api} aria-label="Next camping photo" onClick={() => api?.scrollNext()}><ArrowRight aria-hidden="true"/></button>
       </div>
     </Carousel>
   </section>;
