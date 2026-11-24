@@ -135,7 +135,7 @@
 .wf-vip-video-controls {
   position: absolute;
   right: 12px;
-  bottom: 50px;
+  bottom: 80px;
   left: 12px;
   display: flex;
   justify-content: space-between;
@@ -292,7 +292,7 @@
   width: 100%;
   aspect-ratio: 1.3;
   border: 2px solid var(--ink);
-  border-radius: 17px;
+  border-radius: 17px !important;
   padding: 0;
   overflow: hidden;
   background: var(--blue);
