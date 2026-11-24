@@ -183,10 +183,11 @@ export function VIPVideo() {
   }
 
   return (
-    <div ref={wrapper} className="wf-vip-video-frame" aria-label="WE Fest VIP video">
+    <div ref={wrapper} className="wf-vip-video-frame">
       <div ref={host} className="wf-vip-video-player" />
       {(!ready || unavailable || (!motionAllowed && playPreference === null)) &&
         <FestivalImage className="wf-vip-video-poster" photo={festivalPhoto("vip-life")} loading="lazy" />}
+      <h2 className="wf-vip-video-title">Inside the VIP Experience</h2>
       <div className="wf-vip-video-controls">
         <button type="button" disabled={!ready || unavailable} onClick={toggleSound}>
           {sound ? <VolumeX aria-hidden="true" /> : <Volume2 aria-hidden="true" />}

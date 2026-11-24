@@ -156,13 +156,6 @@ export function VenueMap() {
 
   return (
     <section id="concert-venue-map" className="wf-seating-map wf-venue-map" aria-label={title}>
-      <div className="wf-seating-heading">
-        <div>
-          <p>Soo Pass Ranch · Detroit Lakes, MN</p>
-          <h3>{title}</h3>
-          <span>Hover over or tap a marked area for details.</span>
-        </div>
-      </div>
       <VenueCanvas onEnlarge={() => {
         setExpanded(true);
         dialog.current?.showModal();

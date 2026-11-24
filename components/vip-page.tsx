@@ -207,12 +207,14 @@ export function VIPContent() {
           is still required to enter the campgrounds.
         </Note>
       </Section>
-      <Section id="vip-life" tone="blue" className="wf-vip-life">
-        <div className="wf-vip-life-layout">
-          <VIPVideo />
-          <div className="wf-vip-life-copy">
+      <Section id="vip-life">
+        <VIPVideo />
+        <div className="wf-vip-life-copy">
+          <div>
             <p className="wf-eyebrow">Good company. Great seats.</p>
             <h2>Live it up in VIP.</h2>
+          </div>
+          <div>
             <FeatureList items={data.vip.verified2027Benefits} />
             <div className="wf-actions">
               <FestivalButton href={data.sourceUrls.vipVendor}>Buy now</FestivalButton>
