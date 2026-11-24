@@ -389,7 +389,7 @@
 
 .wf-vip-carousel-slide {
   min-width: 0;
-  flex: 0 0 clamp(248px, 18vw, 368px);
+  flex: 0 0 clamp(270px, 20vw, 400px);
   padding-inline-start: var(--vip-slide-gap);
 }
 
@@ -487,7 +487,7 @@
   }
 
   .wf-vip-carousel-slide {
-    flex-basis: clamp(205px, 76vw, 325px);
+    flex-basis: clamp(220px, 81vw, 350px);
   }
 }
 
