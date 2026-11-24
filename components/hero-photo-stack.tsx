@@ -3,9 +3,8 @@
 import {useEffect, useRef, useState} from 'react';
 import {Pause, Play} from 'lucide-react';
 import {FestivalImage} from '@/components/festival-image';
-import type {FestivalPhoto} from '@/lib/festival-photos';
+import {PHOTO_ADVANCE_INTERVAL_MS, type FestivalPhoto} from '@/lib/festival-photos';
 
-const shuffleInterval = 1800;
 export type HeroPhotos = readonly [FestivalPhoto, FestivalPhoto, FestivalPhoto];
 
 export function HeroPhotoStack({photos}: {photos: HeroPhotos}) {
@@ -30,7 +29,7 @@ export function HeroPhotoStack({photos}: {photos: HeroPhotos}) {
       const images = stack.current?.querySelectorAll('img');
       const next = (current + 1) % photos.length;
       if (images?.[next]?.complete && images[next].naturalWidth > 0) setTurn(turn + 1);
-    }, shuffleInterval);
+    }, PHOTO_ADVANCE_INTERVAL_MS);
 
     return () => window.clearInterval(timer);
   }, [current, inView, paused, photos.length, turn]);

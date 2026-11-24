@@ -3,7 +3,7 @@
 import {useEffect, useRef, useState} from 'react';
 import {FestivalImage} from '@/components/festival-image';
 import {Carousel, CarouselContent, CarouselItem, type CarouselApi} from '@/components/ui/carousel';
-import {festivalPhoto} from '@/lib/festival-photos';
+import {festivalPhoto, PHOTO_ADVANCE_INTERVAL_MS} from '@/lib/festival-photos';
 
 import {festivalGalleries} from '@/lib/festival-galleries';
 
@@ -37,7 +37,7 @@ function PhotoCarousel({slug, title, photos}: {
       window.clearInterval(timer);
       const hovering = canHover.matches && element?.matches(':hover');
       if (inView && !document.hidden && !reducedMotion.matches && !hovering && !element?.matches(':focus-within')) {
-        timer = window.setInterval(() => api?.scrollNext(), 3300);
+        timer = window.setInterval(() => api?.scrollNext(), PHOTO_ADVANCE_INTERVAL_MS);
       }
     }
 

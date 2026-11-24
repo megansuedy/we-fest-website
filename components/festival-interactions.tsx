@@ -1,5 +1,5 @@
 "use client";
-import {festivalPhoto} from '@/lib/festival-photos';
+import {festivalPhoto, PHOTO_ADVANCE_INTERVAL_MS} from '@/lib/festival-photos';
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { ArrowUpRight, Pause, Play, Volume2, VolumeX } from "lucide-react";
@@ -37,7 +37,7 @@ const partySets = [
 export function PartyPhotos(){
   const [index,setIndex]=useState(0),[visible,setVisible]=useState(false),[paused,setPaused]=useState(false),[reduced,setReduced]=useState(false);const ref=useRef<HTMLDivElement>(null);
   useEffect(()=>{const media=matchMedia('(prefers-reduced-motion: reduce)');const change=()=>setReduced(media.matches);change();media.addEventListener('change',change);const observer=new IntersectionObserver(entries=>setVisible(entries[0]?.isIntersecting??false),{threshold:.1});if(ref.current)observer.observe(ref.current);return()=>{observer.disconnect();media.removeEventListener('change',change)}},[]);
-  useEffect(()=>{if(!visible||paused||reduced)return;const id=setInterval(()=>{if(!document.hidden)setIndex(i=>(i+1)%4)},2000);return()=>clearInterval(id)},[visible,paused,reduced]);
+  useEffect(()=>{if(!visible||paused||reduced)return;const id=setInterval(()=>{if(!document.hidden)setIndex(i=>(i+1)%4)},PHOTO_ADVANCE_INTERVAL_MS);return()=>clearInterval(id)},[visible,paused,reduced]);
   return <div ref={ref} className="party-photos" aria-label="WE Fest photo slideshow">{partySets.map((photos,row)=><div key={row} className="party-photo-cell">{photos.map((photo,i)=><img key={photo.src} src={photo.src} style={{objectPosition:'50% 35%'}} alt={index===i?photo.alt:''} aria-hidden={index!==i} className={index===i?'active':''} loading="lazy" />)}</div>)}<Button className="photo-pause" variant="ghost" onClick={()=>setPaused(p=>!p)} aria-label={paused?'Play photo slideshow':'Pause photo slideshow'} aria-pressed={paused}>{paused?<Play />:<Pause />}</Button></div>
 }
 
