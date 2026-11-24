@@ -249,6 +249,10 @@
   margin: 46px 0 20px;
 }
 
+#vip-schedule {
+  padding-bottom: clamp(32px, 4vw, 48px);
+}
+
 #vip-schedule .wf-section-heading {
   max-width: 1020px;
   margin-inline: auto;
