@@ -16,7 +16,10 @@ export async function GET(request:Request){
 export async function POST(request:Request){
  const user=await getOwner();
  if(!user)return Response.json({error:'Only the site owner can update the tracker.'},{status:403});
- if(request.headers.get('origin')!==new URL(request.url).origin)return Response.json({error:'Invalid request origin.'},{status:403});
+ // Next.js can normalize the route URL to its internal hostname.
+ const host=request.headers.get('host');
+ const protocol=new URL(request.url).protocol;
+ if(!host||request.headers.get('origin')!==protocol+'//'+host)return Response.json({error:'Invalid request origin.'},{status:403});
  let data:Record<string, unknown>;try{const raw=await request.json();if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error();data=raw as Record<string,unknown>}catch{return Response.json({error:'Invalid update.'},{status:400})}
  if(!registry.some(p=>p.slug===data.slug)||!statuses.some(s=>s===data.status)||['contentNeeds','notes','owner'].some(k=>typeof data[k]!=='string'||data[k].length>5000))return Response.json({error:'Check the page status and text fields.'},{status:400});
  const row={slug:data.slug as string,status:data.status as string,contentNeeds:(data.contentNeeds as string).trim(),notes:(data.notes as string).trim(),owner:(data.owner as string).trim(),updatedAt:new Date().toISOString(),updatedBy:user.displayName};
