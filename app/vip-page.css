@@ -1,7 +1,7 @@
 .wf-hero-sponsor-logo {
   width: clamp(130px, 15vw, 185px);
   height: auto;
-  margin-top: 30px;
+  margin-bottom: 22px;
 }
 
 .wf-hero-vip-experience h1 {
@@ -97,9 +97,32 @@
   font-weight: 800;
 }
 
-.wf-tone-teal.wf-vip-life {
-  background-color: #275b64;
+.wf-vip-life-layout {
+  display: grid;
+  gap: clamp(30px, 4vw, 54px);
+  width: min(100%, 880px);
+  margin-inline: auto;
+}
+
+.wf-vip-life-copy {
+  width: min(100%, 630px);
+  margin-inline: auto;
+  text-align: center;
   color: #fff;
+}
+
+.wf-vip-life-copy h2 {
+  margin-bottom: 24px;
+}
+
+.wf-vip-life-copy .wf-feature-list {
+  width: fit-content;
+  margin-inline: auto;
+  text-align: left;
+}
+
+.wf-vip-life-copy .wf-actions {
+  justify-content: center;
 }
 
 .wf-vip-life .wf-vip-life-copy .wf-eyebrow,
@@ -263,6 +286,10 @@
   text-underline-offset: 3px;
 }
 
+#vip-gallery {
+  padding-top: 0;
+}
+
 #vip-gallery > .wf-container {
   width: calc(100% - clamp(32px, 4vw, 64px));
 }
@@ -278,13 +305,15 @@
 }
 
 .wf-vip-carousel-track {
+  --vip-slide-gap: clamp(14px, 1.1vw, 20px);
   display: flex;
-  gap: clamp(12px, 1vw, 18px);
+  margin-inline-start: calc(-1 * var(--vip-slide-gap));
 }
 
 .wf-vip-carousel-slide {
   min-width: 0;
-  flex: 0 0 clamp(210px, 15vw, 326px);
+  flex: 0 0 clamp(248px, 18vw, 368px);
+  padding-inline-start: var(--vip-slide-gap);
 }
 
 .wf-vip-carousel-slide button {
@@ -299,7 +328,9 @@
   cursor: zoom-in;
 }
 
+.wf-vip-carousel-viewport:focus-visible,
 .wf-vip-carousel-slide button:focus-visible {
+  outline: 3px solid var(--gold);
   outline-offset: -6px;
 }
 
@@ -307,30 +338,6 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-.wf-vip-carousel-controls {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 18px;
-}
-
-.wf-vip-carousel-controls button {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--blue);
-  border-radius: 50%;
-  padding: 0;
-  background: var(--cream);
-  color: var(--blue);
-}
-
-.wf-vip-carousel-controls button:hover {
-  background: var(--blue);
-  color: #fff;
 }
 
 .wf-vip-lightbox {
@@ -399,7 +406,7 @@
   }
 
   .wf-vip-carousel-slide {
-    flex-basis: clamp(185px, 68vw, 300px);
+    flex-basis: clamp(205px, 76vw, 325px);
   }
 }
 

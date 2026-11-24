@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Beer, ChevronLeft, ChevronRight, ConciergeBell, Martini, Pause, Play, TicketCheck, X } from "lucide-react";
+import { Beer, ChevronLeft, ChevronRight, ConciergeBell, Martini, TicketCheck, X } from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 import Link from "next/link";
 import { Tabs } from "radix-ui";
@@ -86,9 +86,9 @@ function VIPMaps() {
 function VIPGallery() {
   const [viewport, carousel] = useEmblaCarousel({ loop: true, align: "start", slidesToScroll: 1 });
   const region = useRef<HTMLDivElement>(null);
-  const [paused, setPaused] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
+  const [paused, setPaused] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const motionAllowed = useMotionAllowed();
   const advance = useCallback(() => carousel?.scrollNext(), [carousel]);
@@ -105,6 +105,19 @@ function VIPGallery() {
     <>
       <div className="wf-vip-carousel" ref={region} role="region" aria-label="VIP photo gallery" aria-roledescription="carousel">
         <div className="wf-vip-carousel-viewport" ref={viewport}
+          tabIndex={0} role="group"
+          aria-label="Browse VIP photos with the arrow keys"
+          aria-description={motionAllowed ? (paused ? "Press Space to resume the slideshow" : "Press Space to pause the slideshow") : undefined}
+          onKeyDown={event => {
+            if (event.target === event.currentTarget && event.key === " " && motionAllowed) {
+              event.preventDefault();
+              setPaused(value => !value);
+            } else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+              event.preventDefault();
+              if (event.key === "ArrowLeft") carousel?.scrollPrev(!motionAllowed);
+              else carousel?.scrollNext(!motionAllowed);
+            }
+          }}
           onPointerEnter={event => { if (event.pointerType === "mouse") setHovered(true); }}
           onPointerLeave={() => setHovered(false)}
           onFocus={() => setFocused(true)}
@@ -126,18 +139,6 @@ function VIPGallery() {
               </div>
             ))}
           </div>
-        </div>
-        <div className="wf-vip-carousel-controls">
-          <button type="button" aria-label="Previous gallery photo" onClick={() => carousel?.scrollPrev(!motionAllowed)}>
-            <ChevronLeft aria-hidden="true" />
-          </button>
-          {motionAllowed && <button type="button" aria-label={paused ? "Resume gallery slideshow" : "Pause gallery slideshow"}
-            onClick={() => setPaused(value => !value)}>
-            {paused ? <Play aria-hidden="true" /> : <Pause aria-hidden="true" />}
-          </button>}
-          <button type="button" aria-label="Next gallery photo" onClick={() => carousel?.scrollNext(!motionAllowed)}>
-            <ChevronRight aria-hidden="true" />
-          </button>
         </div>
       </div>
       <dialog
@@ -205,8 +206,8 @@ export function VIPContent() {
           is still required to enter the campgrounds.
         </Note>
       </Section>
-      <Section id="vip-life" tone="teal" className="wf-vip-life">
-        <div className="wf-split">
+      <Section id="vip-life" tone="blue" className="wf-vip-life">
+        <div className="wf-vip-life-layout">
           <VIPVideo />
           <div className="wf-vip-life-copy">
             <p className="wf-eyebrow">Good company. Great seats.</p>

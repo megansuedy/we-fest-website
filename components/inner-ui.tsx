@@ -41,13 +41,13 @@ export function InnerHero({
         </nav>
         <div className="wf-hero-grid">
           <div className="wf-hero-copy">
+            {sponsorLogo && <FestivalImage className="wf-hero-sponsor-logo" photo={sponsorLogo} />}
             <h1>{title}{" "}<em>{accent}</em></h1>
             <p className="wf-hero-description">{description}</p>
             <div className="wf-actions">
               {action && actionHref && <FestivalButton href={actionHref}>{action}</FestivalButton>}
               {secondaryHref && <a className="wf-text-link" href={secondaryHref}>{secondaryLabel ?? "Explore the details"}<ArrowDown /></a>}
             </div>
-            {sponsorLogo && <FestivalImage className="wf-hero-sponsor-logo" photo={sponsorLogo} />}
             {showLocation && <div className="wf-hero-location"><span>AUG 4–7, 2027</span><i />Soo Pass Ranch · Detroit Lakes, MN</div>}
           </div>
           <div className="wf-hero-art">
