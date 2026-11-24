@@ -37,7 +37,7 @@ function PhotoCarousel({slug, title, photos}: {
       window.clearInterval(timer);
       const hovering = canHover.matches && element?.matches(':hover');
       if (inView && !document.hidden && !reducedMotion.matches && !hovering && !element?.matches(':focus-within')) {
-        timer = window.setInterval(() => api?.scrollNext(), 4400);
+        timer = window.setInterval(() => api?.scrollNext(), 3300);
       }
     }
 
