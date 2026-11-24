@@ -261,6 +261,30 @@
 
 #vip-schedule {
   padding-bottom: clamp(32px, 4vw, 48px);
+  background: #de615b;
+  color: #111;
+}
+
+#vip-schedule::before {
+  opacity: .08;
+}
+
+#vip-schedule :is(.wf-info-card, .wf-note) {
+  background: var(--cream);
+}
+
+#vip-schedule :is(.wf-eyebrow, .wf-time, .wf-faq-list a, .wf-faq-list summary:hover) {
+  color: inherit;
+}
+
+#vip-schedule .wf-faq-list,
+#vip-schedule .wf-faq-list > details {
+  border-color: #1116;
+}
+
+#vip-schedule .wf-faq-list summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 #vip-schedule .wf-section-heading {
@@ -295,7 +319,6 @@
 }
 
 #vip-schedule .wf-faq-list a {
-  color: var(--rust);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
