@@ -1,0 +1,5 @@
+import { ArrowLeft, ArrowRight } from "lucide-react";
+
+export function FestivalDestination({title,description}:{title:string;description:string}){
+  return <div className="destination-page"><header className="destination-header"><a href="/" aria-label="WE Fest home"><img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest Country Music Festival" width={2000} height={451} /></a><a className="destination-tickets" href="/tickets-passes">Buy tickets <ArrowRight aria-hidden="true" /></a></header><main className="destination-main paper"><a className="destination-back" href="/"><ArrowLeft aria-hidden="true" /> Back to WE Fest</a><p className="eyebrow">August 4–7, 2027 · Detroit Lakes, Minnesota</p><h1>{title}</h1><div className="destination-details"><span>Details coming soon</span><p>{description}</p><p>Have a question while you plan your weekend?</p><a href="/contact-us">Contact WE Fest <ArrowRight aria-hidden="true" /></a></div></main><footer className="destination-footer"><a href="/">WE Fest · Soo Pass Ranch</a><a href="/privacy-policy">Privacy policy</a></footer></div>;
+}

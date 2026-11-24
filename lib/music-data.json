@@ -1,0 +1,1390 @@
+{
+  "checked_date": "2026-11-10",
+  "sources": [
+    {
+      "url": "https://wefest.com/2027-artists/",
+      "description": "Current 2027 artist listing"
+    },
+    {
+      "url": "https://wefest.com/we-fest-history/",
+      "description": "Official historical lineups; currently lists 1983–2024 with 2020 absent"
+    }
+  ],
+  "notes": [
+    "Current official listing contains Brooklyn Marie in addition to the first-draft homepage roster.",
+    "Do not infer dates or stages from artist ordering.",
+    "Official history currently ends at 2024. No 2025 or 2026 lineups should be fabricated.",
+    "Historical spellings and repeat entries are preserved as published by the official source."
+  ],
+  "artists": [
+    {
+      "name": "Tim McGraw",
+      "slug": "tim-mcgraw",
+      "official_url": "https://wefest.com/artists/tim-mcgraw/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Tim-McGraw.jpg",
+      "local_image": "/assets/inner/artist-tim-mcgraw.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 114448
+    },
+    {
+      "name": "The Red Clay Strays",
+      "slug": "the-red-clay-strays",
+      "official_url": "https://wefest.com/artists/the-red-clay-strays/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-The-Red-Clay-Strays.jpg",
+      "local_image": "/assets/inner/artist-the-red-clay-strays.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 212268
+    },
+    {
+      "name": "Riley Green",
+      "slug": "riley-green",
+      "official_url": "https://wefest.com/artists/riley-green/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Riley-Green.jpg",
+      "local_image": "/assets/inner/artist-riley-green.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 135934
+    },
+    {
+      "name": "Sam Barber",
+      "slug": "sam-barber",
+      "official_url": "https://wefest.com/artists/sam-barber/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Sam-Barber.jpg",
+      "local_image": "/assets/inner/artist-sam-barber.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 156759
+    },
+    {
+      "name": "Russell Dickerson",
+      "slug": "russell-dickerson",
+      "official_url": "https://wefest.com/artists/russell-dickerson/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Russell-Dickerson-27.jpg",
+      "local_image": "/assets/inner/artist-russell-dickerson.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 94663
+    },
+    {
+      "name": "Dustin Lynch",
+      "slug": "dustin-lynch",
+      "official_url": "https://wefest.com/artists/dustin-lynch/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Dustin-Lynch.jpg",
+      "local_image": "/assets/inner/artist-dustin-lynch.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 113465
+    },
+    {
+      "name": "Midland",
+      "slug": "midland",
+      "official_url": "https://wefest.com/artists/midland/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Midland.jpg",
+      "local_image": "/assets/inner/artist-midland.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 158703
+    },
+    {
+      "name": "Ole 60",
+      "slug": "ole-60",
+      "official_url": "https://wefest.com/artists/ole-60/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Ole-60.jpg",
+      "local_image": "/assets/inner/artist-ole-60.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 181772
+    },
+    {
+      "name": "Waylon Wyatt",
+      "slug": "waylon-wyatt",
+      "official_url": "https://wefest.com/artists/waylon-wyatt/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Waylon-Wyatt.jpg",
+      "local_image": "/assets/inner/artist-waylon-wyatt.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 214271
+    },
+    {
+      "name": "Braxton Keith",
+      "slug": "braxton-keith",
+      "official_url": "https://wefest.com/artists/braxton-keith/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Braxton-Keith.jpg",
+      "local_image": "/assets/inner/artist-braxton-keith.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 107199
+    },
+    {
+      "name": "George Birge",
+      "slug": "george-birge",
+      "official_url": "https://wefest.com/artists/george-birge/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-George-Birge.jpg",
+      "local_image": "/assets/inner/artist-george-birge.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 116068
+    },
+    {
+      "name": "Neal McCoy",
+      "slug": "neal-mccoy",
+      "official_url": "https://wefest.com/artists/neal-mccoy/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Neal-McCoy-27jpg.jpg",
+      "local_image": "/assets/inner/artist-neal-mccoy.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 106941
+    },
+    {
+      "name": "Tracy Byrd",
+      "slug": "tracy-byrd",
+      "official_url": "https://wefest.com/artists/tracy-byrd/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Tracy-Byrd.jpg",
+      "local_image": "/assets/inner/artist-tracy-byrd.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 126362
+    },
+    {
+      "name": "Kassi Ashton",
+      "slug": "kassi-ashton",
+      "official_url": "https://wefest.com/artists/kassi-ashton/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Kassi-Ashton.jpg",
+      "local_image": "/assets/inner/artist-kassi-ashton.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 115492
+    },
+    {
+      "name": "Tyce Delk",
+      "slug": "tyce-delk",
+      "official_url": "https://wefest.com/artists/tyce-delk/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Tyce-Delk.jpg",
+      "local_image": "/assets/inner/artist-tyce-delk.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 147868
+    },
+    {
+      "name": "Sela Campbell",
+      "slug": "sela-campbell",
+      "official_url": "https://wefest.com/artists/sela-campbell/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Sela-Campbell.jpg",
+      "local_image": "/assets/inner/artist-sela-campbell.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 118525
+    },
+    {
+      "name": "Colton Bowlin",
+      "slug": "colton-bowlin",
+      "official_url": "https://wefest.com/artists/colton-bowlin/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Colton-Bowlin.jpg",
+      "local_image": "/assets/inner/artist-colton-bowlin.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 116113
+    },
+    {
+      "name": "Just Jayne",
+      "slug": "just-jayne",
+      "official_url": "https://wefest.com/artists/just-jayne/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Just-Jayne.jpg",
+      "local_image": "/assets/inner/artist-just-jayne.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 138517
+    },
+    {
+      "name": "Landon Wilks",
+      "slug": "landon-wilks",
+      "official_url": "https://wefest.com/artists/landon-wilks/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Landon-Wilks.jpg",
+      "local_image": "/assets/inner/artist-landon-wilks.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 190706
+    },
+    {
+      "name": "Rob Langdon",
+      "slug": "rob-langdon",
+      "official_url": "https://wefest.com/artists/rob-langdon/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Rob-Langdon-27.jpg",
+      "local_image": "/assets/inner/artist-rob-langdon.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 172232
+    },
+    {
+      "name": "Chris Tungseth",
+      "slug": "chris-tungseth",
+      "official_url": "https://wefest.com/artists/chris-tungseth/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Chris-Tungseth.jpg",
+      "local_image": "/assets/inner/artist-chris-tungseth.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 88607
+    },
+    {
+      "name": "The Mighty Pines",
+      "slug": "the-mighty-pines",
+      "official_url": "https://wefest.com/artists/the-mighty-pines/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-The-Mighty-Pines.jpg",
+      "local_image": "/assets/inner/artist-the-mighty-pines.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 201488
+    },
+    {
+      "name": "Slamabama",
+      "slug": "slamabama",
+      "official_url": "https://wefest.com/artists/slamabama/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Slamabama.jpg",
+      "local_image": "/assets/inner/artist-slamabama.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 108947
+    },
+    {
+      "name": "Van & The Free Candies",
+      "slug": "van-the-free-candies",
+      "official_url": "https://wefest.com/artists/van-the-free-candies/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Van-and-the-Free-Candies.jpg",
+      "local_image": "/assets/inner/artist-van-the-free-candies.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 166362
+    },
+    {
+      "name": "The Woodland Spring",
+      "slug": "the-woodland-spring",
+      "official_url": "https://wefest.com/artists/the-woodland-spring/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-The-Woodland-Spring.jpg",
+      "local_image": "/assets/inner/artist-the-woodland-spring.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 107693
+    },
+    {
+      "name": "Jamie Hansen",
+      "slug": "jamie-hansen",
+      "official_url": "https://wefest.com/artists/jamie-hansen/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Jamie-Hansen.jpg",
+      "local_image": "/assets/inner/artist-jamie-hansen.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 124270
+    },
+    {
+      "name": "49th Parallel",
+      "slug": "49th-parallel",
+      "official_url": "https://wefest.com/artists/49th-parallel/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-49th-Parallel.jpg",
+      "local_image": "/assets/inner/artist-49th-parallel.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 131292
+    },
+    {
+      "name": "Brady Robertson",
+      "slug": "brady-robertson",
+      "official_url": "https://wefest.com/artists/brady-robertson/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Brady-Robertson.jpg",
+      "local_image": "/assets/inner/artist-brady-robertson.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 105845
+    },
+    {
+      "name": "Elija O’Sullivan",
+      "slug": "elija-osullivan",
+      "official_url": "https://wefest.com/artists/elija-osullivan/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Elija-O-Sullivan.jpg",
+      "local_image": "/assets/inner/artist-elija-osullivan.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 101287
+    },
+    {
+      "name": "Brooklyn Marie",
+      "slug": "brooklyn-marie",
+      "official_url": "https://wefest.com/artists/brooklyn-marie/",
+      "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Brooklyn-Marie.jpg",
+      "local_image": "/assets/inner/artist-brooklyn-marie.jpg",
+      "day": null,
+      "stage": null,
+      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
+      "downloaded_bytes": 134951
+    }
+  ],
+  "history": [
+    {
+      "year": 1983,
+      "artists": [
+        "Tammy Wynette",
+        "Alabama",
+        "Merle Haggard",
+        "Sons of the Pioneers",
+        "Freddy Fender",
+        "Quarterhorse Band",
+        "Sagebrush",
+        "Brower Brothers",
+        "Night Riders",
+        "Salt Creek",
+        "Lynn Anderson",
+        "The Bellamy Brothers",
+        "Tom T. Hall",
+        "Jerry Lee Lewis"
+      ]
+    },
+    {
+      "year": 1984,
+      "artists": [
+        "Merle Haggard",
+        "Johnny and June Carter Cash",
+        "Mickey Gilley",
+        "Tanya Tucker",
+        "The Charlie Daniels Band",
+        "John Anderson",
+        "Ricky Skaggs",
+        "The Brower Brothers",
+        "Lacy J. Dalton",
+        "Sons of the Pioneers",
+        "Ronnie Milsap"
+      ]
+    },
+    {
+      "year": 1985,
+      "artists": [
+        "Merle Haggard",
+        "Hank Williams Jr",
+        "Charley Pride",
+        "John Anderson",
+        "George Strait",
+        "The Nitty Gritty Dirt Band",
+        "Lee Greenwood",
+        "Nicolette Larson",
+        "Janie Fricke",
+        "The Forester Sisters",
+        "Sawyer Brown",
+        "Earl Thomas Conley"
+      ]
+    },
+    {
+      "year": 1986,
+      "artists": [
+        "Waylon Jennings",
+        "Conway Twitty",
+        "Ronnie Milsap",
+        "George Jones",
+        "Tom T. Hall",
+        "Loretta Lynn",
+        "Reba McEntire",
+        "The Kendalls",
+        "The Bellamy Brothers",
+        "Jessi Colter"
+      ]
+    },
+    {
+      "year": 1987,
+      "artists": [
+        "The Oak Ridge Boys",
+        "Roy Orbison",
+        "Crystal Gayle",
+        "Johnny & June Carter Cash",
+        "The Forester Sisters",
+        "The Nitty Gritty Dirt Band",
+        "The Whites",
+        "John Anderson",
+        "Girls Next Door",
+        "Mel McDaniel"
+      ]
+    },
+    {
+      "year": 1988,
+      "artists": [
+        "Willie Nelson",
+        "Waylon Jennings",
+        "Tammy Wynette",
+        "Roy Clark",
+        "Mel Tillis",
+        "Lee Greenwood",
+        "Ricky Van Shelton",
+        "Mel McDaniel",
+        "Juice Newton",
+        "Dan Seals",
+        "David Lynn Jones"
+      ]
+    },
+    {
+      "year": 1989,
+      "artists": [
+        "Tanya Tucker",
+        "Alabama",
+        "Ronnie Milsap",
+        "The Judds",
+        "Gary Morris",
+        "John Anderson",
+        "Exile",
+        "Asleep at the Wheel",
+        "The Desert Rose Band",
+        "Restless Heart"
+      ]
+    },
+    {
+      "year": 1990,
+      "artists": [
+        "Randy Travis",
+        "Barbara Mandrell",
+        "Dolly Parton",
+        "Southern Pacific",
+        "The Bellamy Brothers",
+        "Wild Rose",
+        "Steve Wariner",
+        "Glen Campbell",
+        "The McCarter Sisters",
+        "Eddy Raven"
+      ]
+    },
+    {
+      "year": 1991,
+      "artists": [
+        "Kenny Rogers",
+        "George Strait",
+        "Reba McEntire",
+        "Michelle Wright",
+        "Mel McDaniel",
+        "Hank Thompson",
+        "Carl Perkins",
+        "Roger Miller",
+        "Pirates of the Mississippi",
+        "Vince Gill"
+      ]
+    },
+    {
+      "year": 1992,
+      "artists": [
+        "Clint Black",
+        "Alabama",
+        "Kathy Mattea",
+        "Emmylou Harris",
+        "Mary-Chapin Carpenter",
+        "Travis Tritt",
+        "The Charlie Daniels Band",
+        "Suzy Bogguss",
+        "Marty Stuart",
+        "Restless Heart",
+        "Lorrie Morgan",
+        "Michael Jackson"
+      ]
+    },
+    {
+      "year": 1993,
+      "artists": [
+        "Vince Gill",
+        "Wynonna Judd",
+        "George Jones",
+        "Brooks & Dunn",
+        "Kathy Mattea",
+        "Sawyer Brown",
+        "Ricky Van Shelton",
+        "The Nitty Gritty Dirt Band",
+        "John Anderson",
+        "Paulette Carlson",
+        "Don Williams",
+        "Holly Dunn"
+      ]
+    },
+    {
+      "year": 1994,
+      "artists": [
+        "Brooks & Dunn",
+        "Tanya Tucker",
+        "Ray Charles",
+        "Merle Haggard",
+        "Trisha Yearwood",
+        "Roy Clark",
+        "Tammy Wynette",
+        "Patty Loveless",
+        "Diamond Rio",
+        "The Nitty Gritty Dirt Band",
+        "Steve Wariner",
+        "Carlene Carter",
+        "Aaron Tippin"
+      ]
+    },
+    {
+      "year": 1995,
+      "artists": [
+        "Vince Gill",
+        "Clint Black",
+        "John Michael Montgomery",
+        "Willie Nelson",
+        "John Anderson",
+        "Lorrie Morgan",
+        "Tim McGraw",
+        "John Denver",
+        "Sammy Kershaw",
+        "Little Texas",
+        "John Berry",
+        "McBride & The Ride",
+        "Shelby Lynne"
+      ]
+    },
+    {
+      "year": 1996,
+      "artists": [
+        "Alan Jackson",
+        "The Beach Boys",
+        "Travis Tritt & Marty Stuart",
+        "Mary Chapin Carpenter",
+        "Tim McGraw",
+        "Sawyer Brown",
+        "Pam Tillis",
+        "Faith Hill",
+        "BlackHawk",
+        "Joe Diffie",
+        "Terri Clark",
+        "Martina McBride"
+      ]
+    },
+    {
+      "year": 1997,
+      "artists": [
+        "Willie Nelson",
+        "John Michael Montgomery",
+        "Vince Gill",
+        "Randy Travis",
+        "Tanya Tucker",
+        "John Anderson",
+        "Lorrie Morgan",
+        "Trisha Yearwood",
+        "The Oak Ridge Boys",
+        "The Nitty Gritty Dirt Band",
+        "Little Texas",
+        "Suzy Bogguss",
+        "Bryan White",
+        "Deana Carter",
+        "Bayou Boys",
+        "Mindy McCready",
+        "Regina/Regina"
+      ]
+    },
+    {
+      "year": 1998,
+      "artists": [
+        "Alan Jackson",
+        "Vince Gill",
+        "Clint Black",
+        "Lee Ann Womack",
+        "BlackHawk",
+        "Billy Ray Cyrus",
+        "Martina McBride",
+        "Sherrie Austin",
+        "Neal McCoy",
+        "Patty Loveless",
+        "Ronnie Milsap",
+        "Mitch Malloy",
+        "The Mavericks",
+        "Mary Chapin Carpenter"
+      ]
+    },
+    {
+      "year": 1999,
+      "artists": [
+        "Sawyer Brown",
+        "Brooks & Dunn",
+        "Dwight Yoakam",
+        "Lonestar",
+        "Bryan White",
+        "Little Richard",
+        "Collin Raye",
+        "Dale Watson",
+        "Jo Dee Messina",
+        "Tracy Lawrence",
+        "Wynonna",
+        "The Derailers",
+        "The Kinleys",
+        "The Tractors",
+        "Buck Owens"
+      ]
+    },
+    {
+      "year": 2000,
+      "artists": [
+        "John Michael Montgomery",
+        "Reba McEntire",
+        "Kenny Rogers",
+        "Big House",
+        "Montgomery Gentry",
+        "Chris LeDoux",
+        "Toby Keith",
+        "The Clark Family Experience",
+        "Johnny Rivers",
+        "Kathy Mattea",
+        "Neal McCoy",
+        "Lila McCann",
+        "Berry, Bogguss & Dean",
+        "Martina McBride"
+      ]
+    },
+    {
+      "year": 2001,
+      "artists": [
+        "Lonestar",
+        "Sawyer Brown",
+        "Chris LeDoux",
+        "Jill Marie",
+        "The Roosters",
+        "Lee Roy Parnell",
+        "Phil Vassar",
+        "The Charlie Daniels Band",
+        "Diamond Rio",
+        "Bear Creek",
+        "Trick Pony",
+        "Tim Rushlow",
+        "John Anderson",
+        "Billy Ray Cyrus",
+        "God’s Country",
+        "Honky Tonk Tailgate Party",
+        "Mark Wills",
+        "Loretta Lynn",
+        "The Oak Ridge Boys"
+      ]
+    },
+    {
+      "year": 2002,
+      "artists": [
+        "Sawyer Brown",
+        "Alabama",
+        "Toby Keith",
+        "Brooks & Dunn",
+        "Starlight Express",
+        "Emerson Drive",
+        "BlackHawk",
+        "Chace Roberts",
+        "High Noon",
+        "Chris Cagle",
+        "The Doobie Brothers",
+        "Jo Dee Messina",
+        "The Roosters",
+        "Back Behind the Barn Boys",
+        "The Nitty Gritty Dirt Band",
+        "The Guess Who (Cancelled)",
+        "Martina McBride",
+        "Junior Brown",
+        "Gary Allen",
+        "Trisha Yearwood"
+      ]
+    },
+    {
+      "year": 2003,
+      "artists": [
+        "Neal McCoy",
+        "Wynonna",
+        "Jo Dee Messina",
+        "Ringo Starr & His All-Star Band",
+        "The Roosters",
+        "Shannon Brown",
+        "Rascal Flatts",
+        "Southern Uprising",
+        "Silverado",
+        "Tammy Cochran",
+        "Sara Evans",
+        "Montgomery Gentry",
+        "Chelsea Hartmann Band",
+        "Phil McGarrah & Runnin’ On Empty",
+        "Pinmonkey",
+        "Trick Pony",
+        "Keith Urban",
+        "Brad Paisley",
+        "Apostles Blues Band",
+        "Carolyn Dawn Johnson",
+        "Mark Wills",
+        "Lee Ann Womack"
+      ]
+    },
+    {
+      "year": 2004,
+      "artists": [
+        "Kenny Chesney",
+        "Tim McGraw",
+        "George Strait",
+        "Southern Uprising",
+        "Blake Shelton",
+        "Trace Adkins",
+        "Travis Tritt",
+        "32 Below",
+        "Darrin Rosha",
+        "Phil Vassar",
+        "The Nitty Gritty Dirt Band",
+        "Lorrie Morgan",
+        "Montgomery Gentry",
+        "Phil McGarrah & Runnin’ On Empty",
+        "Mason Proffit",
+        "BlackHawk",
+        "Suzy Bogguss",
+        "Tracy Byrd",
+        "Sawyer Brown"
+      ]
+    },
+    {
+      "year": 2005,
+      "artists": [
+        "Toby Keith",
+        "Alan Jackson",
+        "Tim McGraw",
+        "The Roosters",
+        "SheDAISY",
+        "The Charlie Daniels Band",
+        "Big & Rich",
+        "Hewitt Sisters",
+        "The Wrights",
+        "Emerson Drive",
+        "Joe Nichols",
+        "Sara Evans",
+        "Sawyer Brown",
+        "Wayne Renn",
+        "October Road",
+        "Shelly Fairchild",
+        "Trick Pony",
+        "Dierks Bentley",
+        "Gretchen Wilson"
+      ]
+    },
+    {
+      "year": 2006,
+      "artists": [
+        "Rascal Flatts",
+        "Brooks & Dunn w/ Cowboy Troy",
+        "Kenny Chesney",
+        "Great Guns",
+        "Terri Clark",
+        "Gary Allan",
+        "Martina McBride",
+        "October Road",
+        "Bryce Niemiller Project",
+        "Josh Gracin",
+        "Trick Pony",
+        "Big & Rich",
+        "Thomas Martinez & Wild Frontier",
+        "Trent Tomlinson",
+        "Trisha Yearwood",
+        "Keith Urban"
+      ]
+    },
+    {
+      "year": 2007,
+      "artists": [
+        "Alan Jackson",
+        "Keith Urban",
+        "Toby Keith",
+        "Carolina Rain",
+        "John Anderson",
+        "Josh Turner",
+        "Carrie Underwood",
+        "BoomTown",
+        "The Roosters",
+        "The Wreckers",
+        "Sawyer Brown",
+        "Sheryl Crow",
+        "Brittany Lee",
+        "32 Below",
+        "Heartland",
+        "Gary Allan",
+        "Trace Adkins"
+      ]
+    },
+    {
+      "year": 2008,
+      "artists": [
+        "Rascal Flatts",
+        "Kenny Chesney",
+        "Brad Paisley",
+        "32 Below",
+        "Neal McCoy",
+        "Taylor Swift",
+        "Jason Aldean",
+        "Jack Knife & The Sharps",
+        "Thunder Road",
+        "Little Big Town",
+        "Trace Byrd",
+        "Sugarland",
+        "The Roosters",
+        "Perri & Carey",
+        "Rhett Akins",
+        "Andy Griggs",
+        "Billy Ray Cyrus",
+        "Dierks Bentley",
+        "Wynonna"
+      ]
+    },
+    {
+      "year": 2009,
+      "artists": [
+        "Toby Keith",
+        "Brooks & Dunn w/ Cowboy Troy",
+        "Tim McGraw",
+        "Silverado",
+        "32 Below",
+        "Sawyer Brown",
+        "Trace Adkins",
+        "October Road",
+        "Jetty Road",
+        "Joey + Rory",
+        "Craig Morgan",
+        "Taylor Swift",
+        "BoomTown",
+        "Katie Armiger",
+        "Kellie Pickler",
+        "Clint Black",
+        "Big & Rich",
+        "Tim McGraw"
+      ]
+    },
+    {
+      "year": 2010,
+      "artists": [
+        "Keith Urban",
+        "Kid Rock",
+        "Kenny Chesney",
+        "32 Below",
+        "Gloriana",
+        "Randy Houser",
+        "Montgomery Gentry",
+        "Keith Urban",
+        "Troubadour",
+        "Eric Church",
+        "Blake Shelton",
+        "Jason Aldean",
+        "Hitchville",
+        "Joe Nichols",
+        "Gretchen Wilson",
+        "Dierks Bentley"
+      ]
+    },
+    {
+      "year": 2011,
+      "artists": [
+        "Brad Paisley",
+        "Sugarland",
+        "Rascal Flatts",
+        "October Road",
+        "Troubadour",
+        "Jerrod Niemann",
+        "The Charlie Daniels Band",
+        "Blake Shelton",
+        "Lost Highway",
+        "Hitchville",
+        "Sunny Sweeney",
+        "Willie Nelson",
+        "Lynyrd Skynyrd",
+        "Rocket Club",
+        "Easton Corbin",
+        "Darius Rucker",
+        "Miranda Lambert"
+      ]
+    },
+    {
+      "year": 2012,
+      "artists": [
+        "Jason Aldean",
+        "Alabama",
+        "Toby Keith",
+        "Levi Riggs",
+        "Boomtown",
+        "Colt Ford",
+        "Rocket Club",
+        "John Anderson",
+        "Luke Bryan",
+        "Hitchville",
+        "Miss Willie Brown",
+        "Brantley Gilbert",
+        "Steve Martin & The Steep Canyon Rangers",
+        "Florida Georgia Line",
+        "Little Big Town",
+        "Sawyer Brown",
+        "Eric Church"
+      ]
+    },
+    {
+      "year": 2013,
+      "artists": [
+        "Eric Church",
+        "Keith Urban",
+        "Carrie Underwood",
+        "Boomtown",
+        "Silverado",
+        "The Jason Paulson Band",
+        "Katie Armiger",
+        "Walker Hayes",
+        "Rodney Atkins",
+        "Big & Rich",
+        "Dustin Lynch",
+        "Little Big Town",
+        "Gary Allan",
+        "Hitchville",
+        "Kellie Pickler",
+        "Kenny Rogers",
+        "Darius Rucker"
+      ]
+    },
+    {
+      "year": 2014,
+      "artists": [
+        "Jason Aldean",
+        "Brad Paisley",
+        "Zac Brown Band",
+        "The Band Perry",
+        "Florida Georgia Line",
+        "Brantley Gilbert",
+        "Travis Tritt",
+        "Randy Houser",
+        "Thompson Square"
+      ]
+    },
+    {
+      "year": 2015,
+      "artists": [
+        "Rascal Flatts",
+        "Miranda Lambert",
+        "Blake Shelton",
+        "Maiden Dixie",
+        "Logan Mize",
+        "Big & Rich",
+        "Hank Williams Jr. & The Flatts",
+        "Randy Rogers Band",
+        "Eric Paslay",
+        "Tyler Farr",
+        "Dierks Bentley",
+        "Swon Brothers",
+        "Colt Ford",
+        "Eli Young Band",
+        "Jake Owen"
+      ]
+    },
+    {
+      "year": 2016,
+      "artists": [
+        "Eric Church",
+        "Kid Rock",
+        "Tim McGraw",
+        "Lee Brice",
+        "Joe Nichols",
+        "Locash",
+        "Amanda Watkins",
+        "Billy Currington",
+        "Montgomery Gentry",
+        "Granger Smith",
+        "William Michael Morgan",
+        "Steven Tyler with the Loving Mary Band",
+        "Gary Allan",
+        "Halfway to Hazard",
+        "High Valley"
+      ]
+    },
+    {
+      "year": 2017,
+      "artists": [
+        "Luke Bryan",
+        "Zac Brown Band",
+        "Lady Antebellum",
+        "Alan Jackson",
+        "Brett Eldredge",
+        "Darius Rucker",
+        "Randy Houser",
+        "Kelsea Ballerini",
+        "Kane Brown",
+        "Cody Johnson",
+        "Brett Young",
+        "Eli Young Band",
+        "Michael Ray",
+        "Raelynn",
+        "Logan Brill"
+      ]
+    },
+    {
+      "year": 2018,
+      "artists": [
+        "Carrie Underwood",
+        "Florida Georgia Line",
+        "Jason Aldean",
+        "Devin Dawson",
+        "Carly Pearce",
+        "Dan + Shay",
+        "Vince Gill",
+        "Rodney Atkins",
+        "Tyler Farr",
+        "Chris Janson",
+        "Justin Moore",
+        "Ashley McBryde",
+        "The Cadillac Three",
+        "Josh Turner",
+        "Chris Young"
+      ]
+    },
+    {
+      "year": 2019,
+      "artists": [
+        "Keith Urban",
+        "Brooks & Dunn",
+        "Chris Stapleton",
+        "Billy Currington",
+        "LeeAnn Rimes",
+        "Walker Hayes",
+        "Tyler Rich",
+        "Jake Owen",
+        "LANCO",
+        "Jimmie Allen",
+        "Kelleigh Bannen",
+        "Jamey Johnson",
+        "Big & Rich",
+        "Dylan Scott",
+        "Adam Doleac"
+      ]
+    },
+    {
+      "year": 2021,
+      "artists": [
+        "Florida Georgia Line",
+        "Dierks Bentley",
+        "Blake Shelton",
+        "Lanco",
+        "Russell Dickerson",
+        "Eli Young Band",
+        "The Cadillac Three",
+        "Lindsay Ell",
+        "Maddie & Tae",
+        "Ingrid Andress",
+        "High Valley",
+        "RaeLynn",
+        "Shy Carter",
+        "Kameron Marlowe",
+        "Shane Martin",
+        "Tripwire",
+        "Slamabama",
+        "32 Below",
+        "Erin Grand",
+        "Kellie Pickler (Emcee)"
+      ]
+    },
+    {
+      "year": 2022,
+      "artists": [
+        "Jason Aldean",
+        "Miranda Lambert",
+        "Luke Bryan",
+        "Riley Green",
+        "Lee Brice",
+        "Chris Janson",
+        "Blanco Brown",
+        "Tanya Tucker",
+        "Clay Walker",
+        "Ian Munsick",
+        "Elvie Shane",
+        "Priscilla Block",
+        "Hitchville",
+        "Ray Fulcher",
+        "Ella Langley",
+        "Joe Stamm Band",
+        "Mike Oregano",
+        "Casey Muessignmann",
+        "Brianna Helbling",
+        "Jake Nelson",
+        "Poppa Bear Norton",
+        "Cowboy Troy (Emcee)"
+      ]
+    },
+    {
+      "year": 2023,
+      "artists": [
+        "Morgan Wallen",
+        "Brad Paisley",
+        "Kane Brown",
+        "Chase Rice",
+        "Brothers Osborne",
+        "Gabby Barrett",
+        "Ernest",
+        "Travis Tritt",
+        "Blackberry Smoke",
+        "Bailey Zimmerman",
+        "Jo Dee Messina",
+        "Neal McCoy",
+        "Ashland Craft",
+        "Ben Burgess",
+        "Ashley Cooke",
+        "John Morgan",
+        "Casey Muessigmann",
+        "Few Miles South",
+        "DJ B-ROCK",
+        "Cowboy Troy (Emcee)"
+      ]
+    },
+    {
+      "year": 2024,
+      "artists": [
+        "Jelly Roll",
+        "Parker McCollum",
+        "Eric Church",
+        "Koe Wetzel",
+        "Carly Pearce",
+        "Elle King",
+        "Warren Zeiders",
+        "Trace Adkins",
+        "Paul Cauthen",
+        "The Bellamy Brothers",
+        "Lonestar",
+        "Jackson Dean",
+        "Lauren Watkins",
+        "Stephen Wilson Jr.",
+        "Tanner Adell",
+        "Corey Kent",
+        "Emma Zinck",
+        "Taylor Goyette",
+        "Patrick Murphy",
+        "Joe Stamm Band",
+        "Dakota Hale"
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Straight-Church-1024x384-1.jpeg",
+      "local_image": "/assets/inner/history-1.jpeg",
+      "downloaded_bytes": 61637
+    },
+    {
+      "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Live-Show-Lights-1024x384-1.jpeg",
+      "local_image": "/assets/inner/history-2.jpeg",
+      "downloaded_bytes": 89615
+    },
+    {
+      "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Live-Crowd-1024x384-1.jpeg",
+      "local_image": "/assets/inner/history-3.jpeg",
+      "downloaded_bytes": 101927
+    },
+    {
+      "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Tim-McGraw-Kid-Rock-1024x384-1.jpeg",
+      "local_image": "/assets/inner/history-4.jpeg",
+      "downloaded_bytes": 75227
+    }
+  ],
+  "artist_page_evidence": [
+    {
+      "name": "The Red Clay Strays",
+      "url": "https://wefest.com/artists/the-red-clay-strays/",
+      "schedule_mentions": [],
+      "text_excerpt": "HEADLINER Formed in Mobile, Alabama, The Red Clay Strays blend Southern rock, country, blues, rockabilly and gospel into a powerful live sound led by Brandon Coleman’s commanding vocal. Years of touring preceded the viral and chart breakthrough of ‘Wondering Why,’ now a multi-platinum hit that turned the group into one of roots music’s biggest recent success stories. The band signed with RCA, worked with producer Dave Cobb on Made by These Moments, and released Grateful in June 2026. Accolades include the 2024 Americana Honors & Awards Emerging Artist of the Year and 2025 ACM New Vocal Duo or Group of the Year. Signature songs: Wondering Why; Wanna Be Loved; I’m Still Fine; Drowning; People Hatin’; No One Else Like Me; Demons In Your Choir Follow: Instagram: @redclaystrays | Facebook: The Red Clay Strays | TikTok: @redclaystrays | YouTube: The Red Clay Strays ARTIST WEBSITE"
+    },
+    {
+      "name": "Riley Green",
+      "url": "https://wefest.com/artists/riley-green/",
+      "schedule_mentions": [],
+      "text_excerpt": "HEADLINER Alabama native Riley Green pairs contemporary country polish with Southern storytelling, outdoors culture and traditional-country influences. After breaking through with ‘There Was This Girl,’ he became an arena and amphitheater headliner and earned major attention for collaborations that feel both current and rooted in classic country. He won ACM New Male Artist of the Year in 2020. Studio albums include Different ‘Round Here, Ain’t My Last Rodeo (2023), and Don’t Mind If I Do (2024). Signature songs: There Was This Girl; I Wish Grandpas Never Died; Half of Me (with Thomas Rhett); Different ‘Round Here (with Luke Combs); You Look Like You Love Me (with Ella Langley); Worst Way Follow: Instagram: @rileyduckman | Facebook: Riley Green | TikTok: @rileygreenmusic | YouTube: Riley Green ARTIST WEBSITE"
+    },
+    {
+      "name": "Dustin Lynch",
+      "url": "https://wefest.com/artists/dustin-lynch/",
+      "schedule_mentions": [],
+      "text_excerpt": "COUNTRY RADIO HITMAKER Tennessee singer Dustin Lynch pairs contemporary country production with a catalog of upbeat radio hits and heartfelt ballads. His live show draws on more than a decade of touring and songs familiar to country audiences. He has earned 10 Country Airplay No. 1s and is a Grand Ole Opry member. Albums include Tullahoma, Blue in the Sky and Killed the Cowboy (2023). Seventh studio album Clean Slate is scheduled for October 30, 2026. Signature songs: Cowboys and Angels; Small Town Boy; Good Girl; Ridin’ Roads; Thinkin’ ’Bout You; Stars Like Confetti Follow: Instagram: /dustinlynch/ | Facebook:.facebook.com/dustinlynchmusic/ ARTIST WEBSITE"
+    },
+    {
+      "name": "Tim McGraw",
+      "url": "https://wefest.com/artists/tim-mcgraw/",
+      "schedule_mentions": [],
+      "text_excerpt": "HEADLINER One of modern country music’s defining stars, Tim McGraw has built a three-decade career around emotionally direct songs, arena-ready energy and a catalog that crosses generations. His recordings have produced dozens of major country hits, while his film and television work has made him recognizable well beyond country radio. Signature songs: Live Like You Were Dying; Humble and Kind; Something Like That; I Like It, I Love It; Where the Green Grass Grows; Don’t Take the Girl Follow: Instagram: @thetimmcgraw | Facebook: Tim McGraw | TikTok: @timmcgraw | YouTube: Tim McGraw ARTIST WEBSITE"
+    },
+    {
+      "name": "Ole 60",
+      "url": "https://wefest.com/artists/ole-60/",
+      "schedule_mentions": [],
+      "text_excerpt": "BREAKOUT KENTUCKY BAND | COUNTRY / SOUTHERN ROCK Hawesville, Kentucky’s Ole 60 arrived with a gritty mix of country storytelling, rock dynamics and Appalachian atmosphere. The independent band’s rapid rise has been fueled by streaming discovery of ‘Smoke & a Light’ and ‘Thoughts of You’ and an increasingly strong live following, making it one of the most closely watched young groups in the country-rock lane. Releases include the EPs Three Twenty Four (2023) and Songs About You (2024) and debut full-length Smokestack Town (2025). Signature songs: Smoke & a Light; Brother Joe; Dust 2 Dust; Next to You; Insane; Thoughts of You Follow: Instagram: @ole60music | Facebook: Ole 60 | TikTok: @ole60music | YouTube: Ole 60 ARTIST WEBSITE"
+    },
+    {
+      "name": "Russell Dickerson",
+      "url": "https://wefest.com/artists/russell-dickerson/",
+      "schedule_mentions": [],
+      "text_excerpt": "MULTI-PLATINUM COUNTRY HITMAKER Russell Dickerson brings high-energy pop-country production to personal songs about love, home, and celebration. His breakout ballad ‘Yours’ launched a run of radio No. 1s that now includes ‘Blue Tacoma,’ ‘Every Little Thing,’ ‘Love You Like I Used To,’ ‘God Gave Me a Girl’ and ‘Happen to Me.’ Fourth studio album Famous Back Home and his sold-out live show have made him a natural fit for festival audiences. Signature songs: Yours; Blue Tacoma; Every Little Thing; Love You Like I Used To; God Gave Me a Girl; She Likes It (with Jake Scott); Happen to Me Follow: Instagram: @russelled | Facebook: Russell Dickerson | TikTok: @russelldickerson | YouTube: Russell Dickerson ARTIST WEBSITE"
+    },
+    {
+      "name": "Sam Barber",
+      "url": "https://wefest.com/artists/sam-barber/",
+      "schedule_mentions": [],
+      "text_excerpt": "SINGER-SONGWRITER | AMERICANA / COUNTRY Missouri singer-songwriter Sam Barber broke through with a raw, gravel-edged voice and reflective writing that found a large audience online before reaching radio and major stages. His music sits between country, Americana and folk rock, with an intimate emotional quality that translates powerfully in a live setting. Debut album Restless Mind arrived in 2024; follow-up Broken View was released April 3, 2026. Signature songs: Straight and Narrow; Dancing in the Sky; Indigo (featuring Avery Anna); S.O.B.; Better Year; Man of the Year; Borrowed Time Follow: Instagram: @sambarber_music | Facebook: Sam Barber Music | TikTok: @sambarbermusic | YouTube: Sam Barber ARTIST WEBSITE"
+    },
+    {
+      "name": "Midland",
+      "url": "https://wefest.com/artists/midland/",
+      "schedule_mentions": [],
+      "text_excerpt": "GRAMMY-NOMINATED TRIO | MODERN HONKY-TONK Midland’s Mark Wystrach, Jess Carson, and Cameron Duddy deliver a polished revival of 1970s and ’80s country, complete with three-part harmony, twang, and a sharp visual style. The Texas-based trio broke through with the double-platinum favorite ‘Drinkin’ Problem’ and has become a dependable festival and touring draw. Catalog albums include On the Rocks, Let It Roll, The Last Resort: Greetings From, Barely Blue and 2026’s Stages. Signature songs: Drinkin’ Problem; Burn Out; Make a Little; Mr. Lonely; Cheatin’ Songs; Longneck Way to Go (with Jon Pardi) Follow: Instagram: @midlandofficial | Facebook: Midland | TikTok: @midlandofficial | YouTube: Midland Official ARTIST WEBSITE"
+    },
+    {
+      "name": "Waylon Wyatt",
+      "url": "https://wefest.com/artists/waylon-wyatt/",
+      "schedule_mentions": [],
+      "text_excerpt": "SINGER-SONGWRITER | FOLK-COUNTRY BREAKOUT Arkansas singer-songwriter Waylon Wyatt has earned rapid attention with a weathered voice and plainspoken songs that sound far beyond his years. His acoustic-forward mix of folk, country and Americana grew from social media into sold-out rooms and major support opportunities. Debut album Dustpiles was released July 17, 2026, following the EPs Til the Sun Goes Down and Out of the Blue. Signature songs: Arkansas Diamond; Everything Under the Sun; Jailbreak; Back to Then; Smoke & Embers; Sunday Supper Follow: Instagram: @waylonwyattmusic | Facebook: Waylon Wyatt | TikTok: @waylonwyattmusic | YouTube: Waylon Wyatt ARTIST WEBSITE"
+    },
+    {
+      "name": "Neal McCoy",
+      "url": "https://wefest.com/artists/neal-mccoy/",
+      "schedule_mentions": [],
+      "text_excerpt": "’90s COUNTRY FAVORITE | MASTER ENTERTAINER Neal McCoy is a charismatic Texas entertainer whose playful personality and crowd-first show helped make him one of the most memorable country performers of the 1990s. Beyond a run of platinum albums and chart-topping singles, he is known for relentless touring, patriotic engagement, and philanthropy through the East Texas Angel Network. Signature songs: No Doubt About It; Wink; The Shake; They’re Playin’ Our Song; For a Change; Billy’s Got His Beer Goggles On Follow: Instagram: @nealmccoy | Facebook: Neal McCoy | TikTok: @nealmccoy | YouTube: Neal McCoy Official ARTIST WEBSITE"
+    },
+    {
+      "name": "George Birge",
+      "url": "https://wefest.com/artists/george-birge/",
+      "schedule_mentions": [],
+      "text_excerpt": "COUNTRY RADIO BREAKTHROUGH | HIT SONGWRITER Texas-born George Birge spent years sharpening his craft as a performer and songwriter before his solo breakthrough. He reached Country radio No. 1 with his first released single, ‘Mind On You,’ then repeated the feat with ‘Cowboy Songs.’ Later singles include ‘It Won’t Be Long’ and ‘Ride, Ride, Ride’ featuring Luke Bryan. He remains an in-demand writer, with credits that include work connected to ‘Amy’s Back in Austin.’ Signature songs: Mind on You; Cowboy Songs; It Ain’t Austin; Amy’s Back in Austin (with The Chicks); Beer Beer, Truck Truck (as a songwriter) Follow: Instagram: @georgebirge | Facebook: George Birge | TikTok: @georgebirge | YouTube: George Birge ARTIST WEBSITE"
+    },
+    {
+      "name": "Tyce Delk",
+      "url": "https://wefest.com/artists/tyce-delk/",
+      "schedule_mentions": [],
+      "text_excerpt": "RISING COUNTRY ARTIST Tyce Delk is a fast-rising country artist and fourth-generation New Mexico rancher known for his soulful vocals and blues-infused guitar work. Driven by his viral breakout hit “Adaline” and acclaimed EPs, he delivers an authentic, roots-driven live show across the American West. ARTIST WEBSITE"
+    },
+    {
+      "name": "Braxton Keith",
+      "url": "https://wefest.com/artists/braxton-keith/",
+      "schedule_mentions": [],
+      "text_excerpt": "NEW TRADITIONALIST | TEXAS COUNTRY Texas singer Braxton Keith draws on the neotraditional sound of George Strait-era country while building a young, energetic audience. A baritone voice, dancehall-ready arrangements, and a road-tested band position him as a bridge between classic honky-tonk and today’s emerging country scene. Debut album Real Damn Deal is out; ‘Cozy’ is RIAA Gold. He made his Grand Ole Opry debut and logged 130-plus shows in 2025. Signature songs: Cozy; Fall This Way; A Little Bit Closer; Honky Tonk City; Blue; Let Me Love You More; I Own This Bar Follow: Instagram: @braxton.keith | Facebook: Braxton Keith | TikTok: @braxtonkeith | YouTube: Braxton Keith ARTIST WEBSITE"
+    },
+    {
+      "name": "Tracy Byrd",
+      "url": "https://wefest.com/artists/tracy-byrd/",
+      "schedule_mentions": [],
+      "text_excerpt": "’90s COUNTRY HITMAKER Texas singer Tracy Byrd became a country-radio mainstay in the 1990s with a rich baritone and songs ranging from heartfelt ballads to dance-floor favorites. His catalog remains a cornerstone of the current ’90s-country revival and is packed with instantly recognizable hooks. Signature songs: Watermelon Crawl; Keeper of the Stars; Ten Rounds with Jose Cuervo; I’m from the Country; Holdin’ Heaven; Don’t Take Her She’s All I Got Follow: Instagram: @tracybyrdmusic | Facebook: Tracy Byrd | YouTube: Tracy Byrd ARTIST WEBSITE"
+    },
+    {
+      "name": "Kassi Ashton",
+      "url": "https://wefest.com/artists/kassi-ashton/",
+      "schedule_mentions": [],
+      "text_excerpt": "POWERHOUSE VOCALIST | COUNTRY ORIGINAL Missouri-born Kassi Ashton combines a powerhouse voice, fearless personal style and songwriting that can move from vulnerable to rowdy in a single set. After years of industry buzz, her debut album Made from the Dirt showcased a distinctive artist whose country foundation leaves room for rock, soul and highly personal storytelling. Signature songs: Drive You Out of My Mind; Called Crazy; Dates in Pickup Trucks; Taxidermy; Pretty Shiny Things; Son of a Gun Follow: Instagram: @kassiashton | Facebook: Kassi Ashton | TikTok: @kassiashton | YouTube: Kassi Ashton ARTIST WEBSITE"
+    },
+    {
+      "name": "Colton Bowlin",
+      "url": "https://wefest.com/artists/colton-bowlin/",
+      "schedule_mentions": [],
+      "text_excerpt": "APPALACHIAN STORYTELLER | RISING COUNTRY ARTIST Albany, Kentucky native Colton Bowlin writes traditional-minded country music shaped by family, work, grief and Appalachian home life. His 2026 album Grandpa’s Mill, produced with David Ferguson, deepened a sound that connects honky-tonk, Red Dirt and singer-songwriter influences. Signature songs: Clinton County; Grandpa’s Mill; Time for Sale; Coal in Your Veins; Me and You; The Good Ol’ Days Follow: Instagram: @coltonbowlinmusic | Facebook: Colton Bowlin Music | TikTok: @coltonbowlinmusic | YouTube: Colton Bowlin ARTIST WEBSITE"
+    },
+    {
+      "name": "Just Jayne",
+      "url": "https://wefest.com/artists/just-jayne/",
+      "schedule_mentions": [],
+      "text_excerpt": "RISING COUNTRY ARTIST Just Jayne is a rapidly rising country-pop female trio composed of Nashville-based singer-songwriters Taylor Edwards, Jillian Steele, and Rachel Wiggins. Celebrated by Taste of Country as part of their RISERS: 2026 Artists to Watch for bringing gorgeous three-part harmonies back to the forefront of the genre, the group delivers a fresh blend of hooky melodies, feel-good beats, and deeply relatable, clever songwriting. ARTIST WEBSITE"
+    },
+    {
+      "name": "Sela Campbell",
+      "url": "https://wefest.com/artists/sela-campbell/",
+      "schedule_mentions": [],
+      "text_excerpt": "RISING COUNTRY ARTIST A fast-rising country singer-songwriter and American Idol Golden Ticket winner from Leesburg, Virginia, known for her gritty, instinctive sound that blends traditional country roots with modern style. Splitting her time between Virginia and Nashville, she has built a loyal, passionate fanbase through relentless touring alongside artists like Carly Pearce and Kashus Culpepper. Driven by her hit single “Blonde” and her debut EP Lovin’ Made Me Mean, her raw acoustic talent and authentic storytelling capture audiences across the Mid-Atlantic and beyond. ARTIST WEBSITE"
+    },
+    {
+      "name": "Rob Langdon",
+      "url": "https://wefest.com/artists/rob-langdon/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST A fast-rising country-rock singer-songwriter from West Palm Beach, Florida, known for a powerful sound that seamlessly blends the grit of rock and roll with the storytelling charm of traditional country. A former college baseball player, Langdon discovered his passion for guitar while attending Appalachian State University, cutting his teeth performing in the local bars of Boone, North Carolina. Now based in Nashville, he has built a massive independent following—racking up millions of streams on hit singles like “Shine,” “Tattoos,” and “Treading Water”. Fresh off a year-long run opening for Southern rock breakout group Ole 60 and releasing his highly anticipated 2026 EP, More of the Same, Langdon’s high-energy live show and therapeutic, honest songwriting have established him as a premier touring artist heavily influenced by the vibrant Texas country scene. ARTIST WEBSITE"
+    },
+    {
+      "name": "Landon Wilks",
+      "url": "https://wefest.com/artists/landon-wilks/",
+      "schedule_mentions": [],
+      "text_excerpt": "RISING COUNTRY ARTIST MISSISSIPPI SINGER-SONGWRITER Mississippi-born Landon Wilks is an emerging country singer-songwriter building his audience through new releases and social-first discovery. His material leans into direct, contemporary country storytelling with an independent, early-career energy that introduces fans to a new name. Signature songs: You Should See Me Now; Get Over You Follow: Instagram: @landonwilksmusic"
+    },
+    {
+      "name": "Chris Tungseth",
+      "url": "https://wefest.com/artists/chris-tungseth/",
+      "schedule_mentions": [],
+      "text_excerpt": "RISING COUNTRY ARTIST The breakout folk-country and Americana singer-songwriter and American Idol Season 24 Top 5 finalist from Fergus Falls, Minnesota. A former roofer and collegiate athlete with deep roots in a musical family, he captured national attention with his gravelly, soul-stirring vocals—often compared to Chris Stapleton—and tear-jerking original tributes to his late father. Driven by viral streaming success on singles like “Lonely Road” and highprofile regional tour dates across the Upper Midwest, Tungseth combines blue-collar grit with deeply moving, faith-forward storytelling. ARTIST WEBSITE"
+    },
+    {
+      "name": "Slamabama",
+      "url": "https://wefest.com/artists/slamabama/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST A powerhouse, high-energy country-rock and pop group based in Fargo, North Dakota, celebrated for throwing the ultimate nonstop, interactive party. Anchored by the dynamic husband-and-wife duo Rosanna and Jay Juliano, the band is renowned for its soaring three-part harmonies, intense performance stamina, and a massive dual-identity live show. ARTIST WEBSITE"
+    },
+    {
+      "name": "The Woodland Spring",
+      "url": "https://wefest.com/artists/the-woodland-spring/",
+      "schedule_mentions": [
+        "luding a silver spot in Volume One’s Best Bluegrass Band rankings. Whether commanding the main stage at regional festivals like Brews on the Chippewa, hosting their own rowdy afterparties, or deliveri"
+      ],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST A high-energy alt-bluegrass and folk-rock trio based out of Eau Claire, Wisconsin, celebrated for their footstomping, party-starting live sets. A premier fixture of the Upper Midwest bluegrass scene, they have earned critical acclaim, including a silver spot in Volume One’s Best Bluegrass Band rankings. Whether commanding the main stage at regional festivals like Brews on the Chippewa, hosting their own rowdy afterparties, or delivering intimate sets at hometown favorites like The Mousetrap Tavern, The Woodland Spring offers a captivating mix of heartfelt original songwriting and rock classics reimagined with a heavy bluegrass twist. ARTIST WEBSITE"
+    },
+    {
+      "name": "Jamie Hansen",
+      "url": "https://wefest.com/artists/jamie-hansen/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST Forging her own distinct brand of “backcountry pop”. A native of Wyoming and a part-time backcountry mountain guide, she effortlessly blends her rugged Western roots with a mainstream, commercial sound that seamlessly crosses the boundary between contemporary pop and country. Armed with powerful vocals and raw, gut-punch lyrics, Hansen has quickly built an impressive independent profile. Over the last few years, she has dropped more than a dozen singles alongside her live EP, Hearts Like Mine, earning a coveted “One to Watch” designation from the Nashville Songwriters Association. Her dual-identity lifestyle—spending her weeks guiding horse-packing trips deep in the wilderness and her weekends rocking the stage—fuels her authentic, storytelling performance style. Having opened for global pop superstar Natasha Bedingfield and country favorite Canaan Smith, Hansen’s explosive momentum continues with her highly anticipated latest studio album, The End. ARTIST WEBSITE"
+    },
+    {
+      "name": "49th Parallel",
+      "url": "https://wefest.com/artists/49th-parallel/",
+      "schedule_mentions": [
+        "festival and live circuit spanning North Dakota, Minnesota, and beyond. Whether rocking a main stage or setting a relaxed vibe in an intimate venue, 49th Parallel brings genuine musicianship and great"
+      ],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST A dynamic, versatile alt-rock and pop trio based out of Fargo, North Dakota, renowned for delivering tight, highenergy full-band performances as well as relaxed, down-to-earth acoustic duo sets blending infectious rhythms, rich vocal harmonies, and a rapidly expanding catalog of hook-laden original music alongside crowd-favorite cover hits, the group has become a favorite fixture across the regional festival and live circuit spanning North Dakota, Minnesota, and beyond. Whether rocking a main stage or setting a relaxed vibe in an intimate venue, 49th Parallel brings genuine musicianship and great energy to every performance. ARTIST WEBSITE"
+    },
+    {
+      "name": "The Mighty Pines",
+      "url": "https://wefest.com/artists/the-mighty-pines/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST A premier Americana and roots-rock quartet based in St. Louis, Missouri. Celebrated for their “grassedelica” sound, the band seamlessly weaves together elements of bluegrass, country-reggae, jazzgrass, and electric roots-rock, anchored by powerful three-part harmonies and virtuosic string shredding. ARTIST WEBSITE"
+    },
+    {
+      "name": "Brooklyn Marie",
+      "url": "https://wefest.com/artists/brooklyn-marie/",
+      "schedule_mentions": [],
+      "text_excerpt": "MINNESOTA’S STAR ON THE VOICE Fourteen-year-old singer-songwriter Brooklyn Marie has been captivating audiences since taking her first musical steps at age three. Known for her wide vocal range across genres and often compared to a young Dolly Parton or early Taylor Swift, she pairs seasoned storytelling with undeniable pop sensibility. In 2026, Brooklyn released her breakout original songs “i miss u” and “Tired,” and is currently making national headlines as a standout artist on Season 30 of NBC’s The Voice on Team Kelly. ARTIST WEBSITE"
+    },
+    {
+      "name": "Brady Robertson",
+      "url": "https://wefest.com/artists/brady-robertson/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST A talented, fast-rising Country and Americana/Alt-Country singer-songwriter hailing from Oklahoma and currently based out of Moorhead, Minnesota. Recognized for a vocal delivery that carries a signature warmth, emotional resonance, and a peaceful, honest spirit, Robertson has built a strong reputation across the regional live music and festival circuits. ARTIST WEBSITE"
+    },
+    {
+      "name": "Van & The Free Candies",
+      "url": "https://wefest.com/artists/van-the-free-candies/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST Van & The Free Candies is a beloved alternative folk and Americana band based in Ely, Minnesota, known for their signature up-north acoustic charm and roots-driven sound. Centered on the driving, rhythmic banjo work of Van Conrad, the tight-knit four-piece also features the acoustic interplay of Heidi Schiltz (guitar), Nick Allen (guitar/fiddle), and Ellen Root (bass). A premier live fixture across the Upper Midwest, the band has earned a dedicated following performing at regional hotspots like Tom’s Burned Down Cafe on Madeline Island and local residencies on the patio deck at Zaverl’s Bar. Boasting a rich, storytelling discography spanning original studio projects like their self-titled album and After Life, Van & The Free Candies deliver a captivating live show packed with spirited picking, soulful folk melodies, and foot-stomping rhythms. ARTIST WEBSITE"
+    },
+    {
+      "name": "Elija O’Sullivan",
+      "url": "https://wefest.com/artists/elija-osullivan/",
+      "schedule_mentions": [],
+      "text_excerpt": "REGIONAL COUNTRY ARTIST Acoustic singer-songwriter and regional champion based out of Fargo, North Dakota, known for his soul-stirring vocals, classical voice background, and honest, blue-collar storytelling. Balancing life as a devoted family man with his passion for original music, O’Sullivan gained widespread local acclaim after winning the 2026 Acoustic Fest at Sweet Shots in Fargo. His breakthrough independent single, “Restless Heart”, stems from real-life resilience and reflection, capturing an authentic connection with listeners across the Upper Midwest. Whether performing intimate rooftop patio sets or headlining regional stages, O’Sullivan delivers a grounded, deeply vulnerable acoustic experience. ARTIST WEBSITE"
+    }
+  ],
+  "download_errors": []
+}

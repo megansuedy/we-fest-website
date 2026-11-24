@@ -1,0 +1,316 @@
+{
+  "sponsors": [
+    {
+      "name": "Absolute Ice",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-absolute-ice.jpg"
+    },
+    {
+      "name": "Alpha News",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-alpha-news.jpg"
+    },
+    {
+      "name": "Angry Orchard",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-angry-orchard.jpg"
+    },
+    {
+      "name": "BeatBox",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-beatbox.jpg"
+    },
+    {
+      "name": "BLNCD",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-blncd.jpg"
+    },
+    {
+      "name": "BOB95FM",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-bob95fm.jpg"
+    },
+    {
+      "name": "BRENCO",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-brenco.jpg"
+    },
+    {
+      "name": "Coors Banquet",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-coors-banquet.jpg"
+    },
+    {
+      "name": "Coors Light",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-coors-light.jpeg"
+    },
+    {
+      "name": "Country Financial",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-country-financial.jpg"
+    },
+    {
+      "name": "Dermatology at the Lakes",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-dermatology-at-the-lakes.jpg"
+    },
+    {
+      "name": "Five Rocks Distilling Co",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-five-rocks-distilling-co.jpg"
+    },
+    {
+      "name": "Franklin Fence",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-franklin-fence.jpg"
+    },
+    {
+      "name": "Grand Portage Lodge Casino",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-grand-portage-lodge-casino.jpg"
+    },
+    {
+      "name": "iDigital Outdoor",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-idigital-outdoor.jpg"
+    },
+    {
+      "name": "Image Printing",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-image-printing.jpg"
+    },
+    {
+      "name": "Ingstad Radio",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-ingstad-radio.jpg"
+    },
+    {
+      "name": "K102",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-k102.jpg"
+    },
+    {
+      "name": "KARP",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-karp.jpg"
+    },
+    {
+      "name": "KAT98.9",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-kat98-9.jpg"
+    },
+    {
+      "name": "KRCQ",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-krcq.jpg"
+    },
+    {
+      "name": "Lakes Fit",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-lakes-fit.jpg"
+    },
+    {
+      "name": "Leech Lake Gaming",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-leech-lake-gaming.jpg"
+    },
+    {
+      "name": "Leighton Broadcasting",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-leighton-broadcasting.jpg"
+    },
+    {
+      "name": "Leisureland RV",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-leisureland-rv.jpg"
+    },
+    {
+      "name": "NDSU",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-ndsu.jpg"
+    },
+    {
+      "name": "Nicolet Law",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-nicolet-law.jpg"
+    },
+    {
+      "name": "Outlet Recreation",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-outlet-recreation.jpg"
+    },
+    {
+      "name": "Pro Print",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-pro-print.jpg"
+    },
+    {
+      "name": "Pryes Brewing Co",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-pryes-brewing-co.jpg"
+    },
+    {
+      "name": "Red Bull",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-red-bull.jpg"
+    },
+    {
+      "name": "Shooting Star Casino",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-shooting-star-casino.jpg"
+    },
+    {
+      "name": "Spotlight Media Fargo",
+      "category": "MEDIA PARTNERS",
+      "src": "/assets/inner/sponsor-spotlight-media-fargo.jpg"
+    },
+    {
+      "name": "Sun Cruiser",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-sun-cruiser.jpg"
+    },
+    {
+      "name": "Superior Grain Equipment",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-superior-grain-equipment.jpg"
+    },
+    {
+      "name": "Titan Machinery",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-titan-machinery.jpg"
+    },
+    {
+      "name": "Twisted Tea",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-twisted-tea.jpg"
+    },
+    {
+      "name": "U Motors",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-u-motors.jpg"
+    },
+    {
+      "name": "Viking Coke",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-viking-coke.jpg"
+    },
+    {
+      "name": "Visit Detroit Lakes",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-visit-detroit-lakes.jpg"
+    },
+    {
+      "name": "White Claw",
+      "category": "BEVERAGE PARTNERS",
+      "src": "/assets/inner/sponsor-white-claw.jpg"
+    },
+    {
+      "name": "Wolds RV Sales",
+      "category": "SPONSORS",
+      "src": "/assets/inner/sponsor-wolds-rv-sales.jpg"
+    }
+  ],
+  "volunteers": [
+    {
+      "name": "Boys & Girls Club of Detroit Lakes",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-boys-girls-club-of-detroit-lakes-logo.jpg"
+    },
+    {
+      "name": "Boys & Girls Club of Detroit Lakes",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-boys-girls-club-of-detroit-lakes-photo.jpg"
+    },
+    {
+      "name": "Combat Veterans Motorcycle Association / Fisher House",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-combat-veterans-motorcycle-association-fisher-house-logo.jpg"
+    },
+    {
+      "name": "Combat Veterans Motorcycle Association / Fisher House",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-combat-veterans-motorcycle-association-fisher-house-photo.jpg"
+    },
+    {
+      "name": "CornerStone",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-cornerstone-logo.jpg"
+    },
+    {
+      "name": "CornerStone",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-cornerstone-photo.jpg"
+    },
+    {
+      "name": "Friends of Tamarac",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-friends-of-tamarac-logo.jpg"
+    },
+    {
+      "name": "Friends of Tamarac",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-friends-of-tamarac-photo.jpg"
+    },
+    {
+      "name": "Health Resources",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-health-resources-logo.jpg"
+    },
+    {
+      "name": "Health Resources",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-health-resources-photo.jpg"
+    },
+    {
+      "name": "Lakes Figure Skating Club",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-lakes-figure-skating-club-logo.jpg"
+    },
+    {
+      "name": "Lakes Figure Skating Club",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-lakes-figure-skating-club-photo.jpg"
+    },
+    {
+      "name": "Propel DL",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-propel-dl-logo.jpg"
+    },
+    {
+      "name": "Propel DL",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-propel-dl-photo.jpg"
+    },
+    {
+      "name": "Sartell Archery",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-sartell-archery-logo.jpg"
+    },
+    {
+      "name": "Sartell Archery",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-sartell-archery-photo.jpg"
+    },
+    {
+      "name": "University of Jamestown Women’s Soccer",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-university-of-jamestown-women-s-soccer-logo.jpg"
+    },
+    {
+      "name": "University of Jamestown Women’s Soccer",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-university-of-jamestown-women-s-soccer-photo.jpg"
+    },
+    {
+      "name": "Vergas Lions Club",
+      "type": "volunteer-logo",
+      "src": "/assets/inner/volunteer-vergas-lions-club-logo.jpg"
+    },
+    {
+      "name": "Vergas Lions Club",
+      "type": "volunteer-photo",
+      "src": "/assets/inner/volunteer-vergas-lions-club-photo.jpg"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+[
+  {
+    "slug": "home",
+    "title": "Home",
+    "parent": null,
+    "group": "Main",
+    "description": "Festival overview and the path into the weekend.",
+    "photo": "stage.webp",
+    "sections": [
+      "Our Line up",
+      "Tickets · Camping · Experiences · Map",
+      "Countdown",
+      "Sponsorships",
+      "Sponsors",
+      "Socials"
+    ]
+  },
+  {
+    "slug": "tickets-passes",
+    "title": "Tickets & Passes",
+    "parent": "home",
+    "group": "Tickets",
+    "description": "Help visitors find the right admission and add-ons.",
+    "photo": "84-1165.webp",
+    "sections": [
+      "Find Your Ticket",
+      "Stage Map",
+      "List of categories",
+      "VIP",
+      "Reserved Seating",
+      "Grandstand Deck",
+      "Lower Grandstand",
+      "Reserved Lawn Chair",
+      "General Admission",
+      "General Admission +",
+      "Ticket Add Ons",
+      "Camping Passes",
+      "Camping Add ons",
+      "Parking Passes",
+      "Accessible Seats",
+      "Group Ticket Sales"
+    ]
+  },
+  {
+    "slug": "vip-experience",
+    "title": "VIP Experience",
+    "parent": "tickets-passes",
+    "group": "Tickets",
+    "description": "A closer look at the VIP weekend.",
+    "photo": "vip.webp",
+    "sections": [
+      "VIP Perks",
+      "Life as a VIP",
+      "Maps",
+      "Schedule",
+      "VIP Gallery",
+      "Get Your Tickets"
+    ]
+  },
+  {
+    "slug": "stay",
+    "title": "Stay",
+    "parent": "home",
+    "group": "Stay",
+    "description": "Navigation hub for staying at or near the festival.",
+    "photo": "69-755.webp",
+    "sections": [
+      "Choose Your Stay"
+    ]
+  },
+  {
+    "slug": "camping",
+    "title": "Camping",
+    "parent": "stay",
+    "group": "Stay",
+    "description": "Plan a campsite and get ready for festival life.",
+    "photo": "camp.webp",
+    "sections": [
+      "Camping",
+      "Standard or Electric",
+      "Camping map",
+      "What to expect",
+      "Policies",
+      "Checklist",
+      "Campsites",
+      "About Soo Pass Ranch"
+    ]
+  },
+  {
+    "slug": "off-site-lodging",
+    "title": "Off Site Lodging",
+    "parent": "stay",
+    "group": "Stay",
+    "description": "Find nearby places to stay.",
+    "photo": "82-1093.webp",
+    "sections": [
+      "Off Site Lodging"
+    ]
+  },
+  {
+    "slug": "getting-there",
+    "title": "Getting There",
+    "parent": "home",
+    "group": "Travel",
+    "description": "Navigation hub for arrival and transportation.",
+    "photo": "87-1215.webp",
+    "sections": [
+      "Plan Your Arrival"
+    ]
+  },
+  {
+    "slug": "map-parking",
+    "title": "Map & Parking",
+    "parent": "getting-there",
+    "group": "Travel",
+    "description": "Find your route, parking, and arrival options.",
+    "photo": "82-1093.webp",
+    "sections": [
+      "Plan Your Weekend",
+      "Directions",
+      "Search for something",
+      "Arrival Options",
+      "Parking",
+      "Shuttles"
+    ]
+  },
+  {
+    "slug": "music",
+    "title": "Music",
+    "parent": "home",
+    "group": "Music",
+    "description": "Discover the lineup and plan who to see.",
+    "photo": "performer.webp",
+    "sections": [
+      "Our Line up",
+      "Filter / sort artists",
+      "Don’t miss this lineup — Get your Tickets!"
+    ]
+  },
+  {
+    "slug": "festival-history",
+    "title": "Festival History",
+    "parent": "music",
+    "group": "Music",
+    "description": "Explore past festival years and the story of WE Fest.",
+    "photo": "stage.webp",
+    "sections": [
+      "Past Year Lineups",
+      "Filter / sort artists",
+      "About WE Fest"
+    ]
+  },
+  {
+    "slug": "experience",
+    "title": "Experience",
+    "parent": "home",
+    "group": "Experience",
+    "description": "Discover the activities beyond the stages.",
+    "photo": "dance.webp",
+    "sections": [
+      "More than music!",
+      "Search for something — Activities & Attractions",
+      "Baggo Tourney",
+      "The East Village",
+      "Daily Themes",
+      "Line Dancing Lessons",
+      "Vendors List"
+    ]
+  },
+  {
+    "slug": "festival-info",
+    "title": "Festival Info",
+    "parent": "home",
+    "group": "Info",
+    "description": "The essential information for your weekend.",
+    "photo": "87-1217.webp",
+    "sections": [
+      "General Info",
+      "Need to know",
+      "Hours",
+      "Allowed in Venue",
+      "Not Allowed in venue",
+      "Required Reading",
+      "Code of conduct",
+      "Alcohol policy",
+      "Health & Safety"
+    ]
+  },
+  {
+    "slug": "sponsors",
+    "title": "Sponsors",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Recognize the partners behind the festival.",
+    "photo": "stage.webp",
+    "sections": [
+      "Sponsors",
+      "Our Sponsors"
+    ]
+  },
+  {
+    "slug": "work-at-wefest",
+    "title": "Work at WEFest",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Find ways to join the festival team.",
+    "photo": "87-1215.webp",
+    "sections": [
+      "Work at WEFest",
+      "Roles",
+      "Sign up to work with us",
+      "Volunteering information"
+    ]
+  },
+  {
+    "slug": "volunteering",
+    "title": "Volunteering",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Learn about helping at the festival.",
+    "photo": "87-1217.webp",
+    "sections": [
+      "Work at WEFest",
+      "Sign up",
+      "Volunteering information"
+    ]
+  },
+  {
+    "slug": "accessibility-information",
+    "title": "Accessibility Information",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Find accessibility guidance and support.",
+    "photo": "82-1109.webp",
+    "sections": [
+      "Accessibility Info",
+      "Search faqs",
+      "Concert FAQs",
+      "Tickets and passes",
+      "Camping FAQs",
+      "VIP FAQs",
+      "General FAQs"
+    ]
+  },
+  {
+    "slug": "press-resources",
+    "title": "Press Resources",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "A resource center for media and press.",
+    "photo": "performer.webp",
+    "sections": [
+      "Press Resources",
+      "Press Releases",
+      "Graphics",
+      "Photos",
+      "Logos",
+      "Line Up Announcement"
+    ]
+  },
+  {
+    "slug": "festival-app",
+    "title": "Festival App",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Take the festival guide with you.",
+    "photo": "87-1219.webp",
+    "sections": [
+      "Festival App",
+      "Download our app"
+    ]
+  },
+  {
+    "slug": "faqs",
+    "title": "FAQs",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Quick answers for planning your festival.",
+    "photo": "87-1212.webp",
+    "sections": [
+      "FAQS",
+      "Search faqs",
+      "Concert FAQs",
+      "Tickets and passes",
+      "Camping FAQs",
+      "VIP FAQs",
+      "General FAQs"
+    ]
+  },
+  {
+    "slug": "wristband-activation",
+    "title": "Wristband Activation",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "A simple route to activate and use a wristband.",
+    "photo": "84-1165.webp",
+    "sections": [
+      "Wristband Activation",
+      "Steps for activation and FAQs"
+    ]
+  },
+  {
+    "slug": "contact-us",
+    "title": "Contact Us",
+    "parent": "festival-info",
+    "group": "Info",
+    "description": "Help visitors reach the right team.",
+    "photo": "87-1217.webp",
+    "sections": [
+      "Contact",
+      "Contact"
+    ]
+  },
+  {
+    "slug": "design-system",
+    "title": "The WE Fest Design System",
+    "parent": "home",
+    "group": "Design",
+    "description": "One country-heaven experience, from first click to festival weekend.",
+    "photo": "69-755.webp",
+    "sections": []
+  },
+  {
+    "slug": "privacy-policy",
+    "title": "Privacy Information",
+    "parent": "festival-info",
+    "group": "Legal",
+    "description": "Privacy information, official policy, and how to contact WE Fest about your information.",
+    "photo": "87-1217.webp",
+    "sections": [
+      "Privacy information",
+      "Your choices",
+      "Official policy"
+    ]
+  }
+]

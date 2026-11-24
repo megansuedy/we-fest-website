@@ -1,0 +1,24 @@
+import {getOwner} from '@/lib/owner-auth';
+import {getDb} from '@/db';
+import {pageProgress,pageHistory} from '@/db/schema';
+import {statuses} from '@/lib/page-tracker';
+import registry from '@/lib/page-registry.json';
+import {desc,eq} from 'drizzle-orm';
+export const dynamic = 'force-dynamic';
+export async function GET(request:Request){
+ const user=await getOwner();
+ if(!user)return Response.json({error:'Sign in with the site owner account to view the tracker.'},{status:403});
+ try{const db=getDb(); const slug=new URL(request.url).searchParams.get('slug');
+ if(slug)return Response.json({history:await db.select().from(pageHistory).where(eq(pageHistory.slug,slug)).orderBy(desc(pageHistory.id)).limit(50)},{headers:{'Cache-Control':'no-store'}});
+ return Response.json({pages:await db.select().from(pageProgress)},{headers:{'Cache-Control':'no-store'}});
+ }catch{return Response.json({error:'Unable to load the tracker. Please try again.'},{status:500})}
+}
+export async function POST(request:Request){
+ const user=await getOwner();
+ if(!user)return Response.json({error:'Only the site owner can update the tracker.'},{status:403});
+ if(request.headers.get('origin')!==new URL(request.url).origin)return Response.json({error:'Invalid request origin.'},{status:403});
+ let data:Record<string, unknown>;try{const raw=await request.json();if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error();data=raw as Record<string,unknown>}catch{return Response.json({error:'Invalid update.'},{status:400})}
+ if(!registry.some(p=>p.slug===data.slug)||!statuses.some(s=>s===data.status)||['contentNeeds','notes','owner'].some(k=>typeof data[k]!=='string'||data[k].length>5000))return Response.json({error:'Check the page status and text fields.'},{status:400});
+ const row={slug:data.slug as string,status:data.status as string,contentNeeds:(data.contentNeeds as string).trim(),notes:(data.notes as string).trim(),owner:(data.owner as string).trim(),updatedAt:new Date().toISOString(),updatedBy:user.displayName};
+ try{const db=getDb();await db.batch([db.insert(pageProgress).values(row).onConflictDoUpdate({target:pageProgress.slug,set:row}),db.insert(pageHistory).values(row)]);return Response.json({page:row})}catch{return Response.json({error:'Your changes could not be saved. Please try again.'},{status:500})}
+}

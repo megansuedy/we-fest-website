@@ -1,0 +1,504 @@
+{
+  "checkedAt": "2026-11-10",
+  "eventYear": 2027,
+  "eventDates": "August 4–7, 2027",
+  "currency": "USD",
+  "sourceUrls": {
+    "tickets": "https://wefest.com/tickets/",
+    "camping": "https://wefest.com/camping/",
+    "vip": "https://wefest.com/vip-experience/",
+    "travel": "https://wefest.com/maps-directions-parking/",
+    "wristbands": "https://wefest.com/wristband-activation/",
+    "gaVendor": "https://wefest.frontgatetickets.com/event/txphuoj78hcmcq6y",
+    "vipVendor": "https://wefest.frontgatetickets.com/event/aorfmiwex6ha8o6j",
+    "chamberShuttle": "https://visitdetroitlakes.com/event/we-fest-minnesota-country-music-festival/",
+    "chamberLodging": "https://visitdetroitlakes.com/plan-your-stay/lodging/"
+  },
+  "editorialNotes": [
+    "All ticket prices below are the amounts displayed on the official 2027 Tickets page as checked. General Admission was independently verified on the linked Front Gate page: $165.79 plus $23.21 fees = $189 total. Do not assume identical fee treatment or all-in totals for every other product without checking checkout.",
+    "Official Tickets page promises a payment plan with $50 down. Final payment plan terms are at Front Gate checkout.",
+    "All three-day concert tickets include the Wednesday Kickoff Concert at the Barn Stage. Campsite, campground access wristband, and concert admission are separate purchases.",
+    "Maps/travel page has Aug 5–7 one-way-road dates matching 2027. However its town-shuttle pricing/hours are also labeled explicitly as 2026 Information by the linked Chamber source. Display town/hotel shuttle 2027 details as to-be-confirmed; do not present the $20/$25/$30 or hotel $75/$30 rates as confirmed 2027.",
+    "The official Wristband Activation page currently links to a 2026 registration event. General registration steps remain useful but 2027 activation is not verified. Do not link a 2027 activation CTA straight to the 2026 event or present last-year cashless reimbursement times as 2027.",
+    "Camping page has specific 2027 dates. Its generic check-in hours are 10am–10pm, but the separate VIP Early Arrival ticket lists Tue Aug3 8am–10pm. Show that as product-specific exception rather than resolving both to a single time.",
+    "Northwoods is described as best suited for units 28ft or less, while official campsite requirements state strict 30ft maximum. Both can be retained with clear distinction.",
+    "No official dedicated Off Site Lodging page was found. WE Fest travel page directs visitors to Detroit Lakes Chamber; use that official referral rather than invent hotel rates, distances, or booked inventory."
+  ],
+  "tickets": [
+    {
+      "id": "vip",
+      "name": "3-Day VIP Reserved Seating",
+      "price": "$674–$1,610",
+      "minPrice": 674,
+      "maxPrice": 1610,
+      "href": "https://wefest.frontgatetickets.com/event/aorfmiwex6ha8o6j",
+      "features": [
+        "Assigned stadium-style seat",
+        "Catered meals in VIP hospitality",
+        "East and West VIP bars with included beverage selections",
+        "Wednesday kickoff included"
+      ],
+      "image": "https://wefest.com/wp-content/uploads/2024/09/WE-Fest-VIP-Seating-Icon-091924.jpg",
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-VIP-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "reserved",
+      "name": "3-Day Reserved Seating",
+      "price": "$381–$535",
+      "minPrice": 381,
+      "maxPrice": 535,
+      "href": "https://wefest.frontgatetickets.com/event/rgf1wb13a0cls66b",
+      "features": [
+        "Inner and outer reserved sections",
+        "Assigned stadium-style seat behind VIP",
+        "Ahead of general admission and lawn-chair areas",
+        "Wednesday kickoff included"
+      ],
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Reserved-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "grandstand-deck",
+      "name": "3-Day Grandstand Deck",
+      "price": "$375",
+      "minPrice": 375,
+      "href": "https://wefest.frontgatetickets.com/event/wnci7xf0n2ymgrzr",
+      "features": [
+        "Elevated Main Stage and Trading Post Stage views",
+        "Shared unreserved stadium seating and standing space",
+        "Partially shaded deck, cocktail tables, and private bar",
+        "Wednesday kickoff included"
+      ],
+      "accessibility": "Stairs only; no elevator or ramp.",
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Grandstand-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "lower-grandstand",
+      "name": "3-Day Lower Grandstand",
+      "price": "$389",
+      "minPrice": 389,
+      "href": "https://wefest.frontgatetickets.com/event/vgn5wb97xkpmjo3i",
+      "features": [
+        "Assigned stadium-style seat",
+        "Full shade",
+        "Elevated Main Stage view",
+        "Wednesday kickoff included"
+      ],
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Grandstand-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "reserved-lawn-chair",
+      "name": "3-Day Reserved Lawn Chair Seating",
+      "price": "$243–$365",
+      "minPrice": 243,
+      "maxPrice": 365,
+      "href": "https://wefest.frontgatetickets.com/event/pawbdha36rjuw7cd",
+      "features": [
+        "WE Fest sets up your assigned lawn chair",
+        "Same reserved location each day",
+        "Take the chair home after Saturday night",
+        "Wednesday kickoff included"
+      ],
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Reserved-Lawn-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "general-admission",
+      "name": "3-Day General Admission",
+      "price": "$189",
+      "priceLabel": "Tier One",
+      "minPrice": 189,
+      "href": "https://wefest.frontgatetickets.com/event/txphuoj78hcmcq6y",
+      "features": [
+        "Concert bowl access behind reserved seating",
+        "Main Stage, Trading Post Stage, vendors, East Village, and barn picnic area",
+        "Bring your own lawn chair",
+        "Wednesday kickoff included"
+      ],
+      "pricing": "Tiered pricing rises as tickets sell.",
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-General-Admission-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "ga-plus",
+      "name": "3-Day General Admission +",
+      "price": "$320",
+      "minPrice": 320,
+      "badge": "New in 2027",
+      "href": "https://wefest.frontgatetickets.com/event/isbccik3naoabyg2",
+      "features": [
+        "All General Admission inclusions",
+        "Exclusive area with shade, sunshine, and Main Stage views",
+        "Picnic tables, lawn chairs, full-service bars, and executive restroom trailer",
+        "GA+ Stage performances and included snack rack"
+      ],
+      "map": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-GA-plus-092226.jpg"
+    },
+    {
+      "id": "accessible-seats",
+      "name": "Accessible Seats",
+      "price": "$535–$674",
+      "minPrice": 535,
+      "maxPrice": 674,
+      "href": "https://wefest.frontgatetickets.com/event/p7czctjmgy5i431m",
+      "features": [
+        "VIP, Reserved, and Lawn Chair options",
+        "General Admission viewing platform",
+        "On-site Accessible Services support"
+      ],
+      "contact": "ticketing@wefest.com",
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Accessible-Seating-Chart-091825.jpg"
+    }
+  ],
+  "groupSales": {
+    "minimum": 10,
+    "eligible": "VIP and Reserved Seats",
+    "href": "https://forms.gle/5jMuLUpKAS3oV9zTA",
+    "features": [
+      "Payment plan options",
+      "Personalized seating assistance"
+    ]
+  },
+  "addOns": [
+    {
+      "id": "pit",
+      "name": "3-Day Nicolet Law Main Stage Pit Pass",
+      "price": "$460",
+      "href": "https://wefest.frontgatetickets.com/event/r5mmuyxos5ddy257",
+      "facts": [
+        "Limited-capacity standing area directly in front of Main Stage",
+        "Concert admission required separately",
+        "Not an accessible seating location; consult ticketing team for accessible options"
+      ],
+      "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Pit-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "camp-access",
+      "name": "Campground Access Wristband",
+      "price": "$65",
+      "href": "https://wefest.frontgatetickets.com/event/52tye9w91pfjpm2u",
+      "facts": [
+        "Required for each person entering any campground, including visitors",
+        "Sold separately from the campsite and admission"
+      ]
+    },
+    {
+      "id": "early-arrival",
+      "name": "Early Arrival — Tuesday, August 3",
+      "price": "$65",
+      "href": "https://wefest.frontgatetickets.com/event/52tye9w91pfjpm2u",
+      "facts": [
+        "Early arrival only",
+        "Concert admission, campsite, and camp access wristband also required"
+      ]
+    },
+    {
+      "id": "vip-early-arrival",
+      "name": "VIP Campground Early Arrival",
+      "price": "$109",
+      "href": "https://wefest.frontgatetickets.com/event/52tye9w91pfjpm2u",
+      "checkIn": [
+        {
+          "date": "2027-07-31",
+          "hours": "9 AM–6 PM",
+          "note": "Drop-off only; no camping"
+        },
+        {
+          "date": "2027-08-01",
+          "hours": "Noon–6 PM",
+          "note": "Drop-off only; no camping"
+        },
+        {
+          "date": "2027-08-03",
+          "hours": "8 AM–10 PM",
+          "note": "Open for camping"
+        }
+      ]
+    },
+    {
+      "id": "extra-vehicle",
+      "name": "Extra Vehicle Parking for Campers",
+      "price": "$65",
+      "href": "https://wefest.frontgatetickets.com/event/9n3cmdkuifpp2thc",
+      "facts": [
+        "Formerly Overflow Parking",
+        "One pass per extra vehicle",
+        "Vehicle stays parked for the weekend; no in-and-out",
+        "No camping in lot; security patrols"
+      ]
+    }
+  ],
+  "camping": {
+    "standard": {
+      "name": "Standard Campsite",
+      "price": "$137–$289",
+      "href": "https://wefest.frontgatetickets.com/event/jbn2erqfh7mai116",
+      "campgrounds": [
+        "VIP",
+        "Lake Sallie",
+        "Northwoods",
+        "Oatfield",
+        "Blue Ox",
+        "Viking"
+      ],
+      "facts": [
+        "No electrical hookup",
+        "Generators allowed, subject to quiet hours"
+      ]
+    },
+    "electric": {
+      "name": "Electrical Access Campsite",
+      "price": "$445–$725",
+      "href": "https://wefest.frontgatetickets.com/event/xgowf7or3876v1yb",
+      "campgrounds": [
+        "VIP",
+        "Lake Sallie",
+        "Northwoods",
+        "Blue Ox"
+      ],
+      "facts": [
+        "One 30-amp or 50-amp outlet, depending on purchased site",
+        "Bring an extension cord",
+        "More electrical sites available in 2027"
+      ]
+    },
+    "sharedFacts": [
+      "Free on-site showers, bathrooms, and water access",
+      "Sites assigned by staff upon arrival",
+      "Natural terrain; most sites approximately 1,000 sq ft",
+      "One steering mechanism and one sleeping unit per site; RV counts as both",
+      "All equipment must fit inside the site",
+      "Units over 40ft require two sites",
+      "Northwoods maximum unit length 30ft",
+      "Concert bowl walk approximately 5–30 minutes",
+      "Arrive together when camping near friends",
+      "Under-18 guests need a parent or legal guardian",
+      "Accessible camping requires a disability placard or license plate"
+    ],
+    "checkIn": [
+      {
+        "date": "July 31–August 1, 2027",
+        "description": "VIP early-access drop-off only; no overnight camping"
+      },
+      {
+        "date": "August 2, 2027",
+        "description": "No campground access"
+      },
+      {
+        "date": "August 3, 2027",
+        "hours": "10 AM–10 PM",
+        "description": "Early Access for all campgrounds; appropriate pass required"
+      },
+      {
+        "date": "August 4–7, 2027",
+        "hours": "10 AM–10 PM",
+        "description": "All campers welcome"
+      }
+    ],
+    "policies": [
+      "No check-in after 10 PM",
+      "Excessive noise prohibited, especially after 2 AM",
+      "Generators off at 2 AM unless an approved medical tag is held",
+      "Vehicle searches on entry and re-entry",
+      "Supplies sold at tollbooths daily 1–7 PM: ice, firewood, bottled water",
+      "Campfires only in rings or raised pits; follow Minnesota DNR restrictions",
+      "No off-site firewood",
+      "No glass, pets, weapons, fireworks, drones, kegs, unauthorized vending, or golf carts/ATVs/scooters/e-bikes/skateboards"
+    ],
+    "checklist": [
+      "Tent and rain fly",
+      "Tarp",
+      "Table and chairs",
+      "Food, ice, and coolers",
+      "Non-glass beverages",
+      "Extension cord for electric sites",
+      "Propane grill at least 12 inches off ground/vegetation",
+      "Sunscreen and bug spray",
+      "Towels and toilet paper",
+      "Small tent lock",
+      "Leveling blocks, especially Northwoods"
+    ],
+    "campgrounds": [
+      {
+        "name": "VIP",
+        "detail": "Behind the stage; easy concert walk, showers and bathrooms. A VIP concert ticket is not required for a VIP campsite."
+      },
+      {
+        "name": "Lake Sallie",
+        "detail": "All-ages lakeside campground. Wrap Shack near showers. South Sallie has additional electric sites; other sites are standard."
+      },
+      {
+        "name": "Northwoods",
+        "detail": "Hilly, wooded, multigenerational campground; best suited to units 28ft or shorter, with a strict 30ft maximum. Bring leveling blocks. Limited electric sites."
+      },
+      {
+        "name": "Oatfield",
+        "detail": "Northeast ranch area reached via a County Road 22 underpass; accommodates various camping units and age groups."
+      },
+      {
+        "name": "Blue Ox",
+        "detail": "Mixed-age campground with active daytime social scene. Limited electric sites; remaining sites are standard."
+      },
+      {
+        "name": "Viking",
+        "detail": "Moves north near Oatfield for 2027. Viking and Oatfield remain separate campgrounds."
+      },
+      {
+        "name": "Accessible",
+        "detail": "Lake Sallie and Northwoods accessible sites offer easy concert access; contact ada@wefest.com."
+      }
+    ]
+  },
+  "parking": [
+    {
+      "name": "3-Day Premium Parking",
+      "price": "$88",
+      "href": "https://wefest.frontgatetickets.com/event/9n3cmdkuifpp2thc",
+      "location": "County Highway 22 across from the East Gate",
+      "facts": [
+        "Formerly VIP Parking",
+        "Walk to East Gates",
+        "One entry per day",
+        "No overnight parking; exit by 2:30 AM"
+      ]
+    },
+    {
+      "name": "3-Day Hilltop Parking",
+      "price": "$55",
+      "href": "https://wefest.frontgatetickets.com/event/9n3cmdkuifpp2thc",
+      "location": "130th Street between County Highway 22 and 260th Avenue",
+      "facts": [
+        "Free shuttle to West Gate",
+        "One entry per day",
+        "Daily parking may be available on arrival",
+        "No overnight parking; exit by 2:30 AM"
+      ]
+    },
+    {
+      "name": "3-Day Accessible Parking",
+      "price": "$55",
+      "href": "https://wefest.frontgatetickets.com/event/9n3cmdkuifpp2thc",
+      "location": "Near East Entrance across County Highway 22, next to Premium/VIP Parking",
+      "facts": [
+        "Disability license plate, hangtag, or placard required",
+        "Additional daily accessible parking may be purchased on arrival at Hilltop",
+        "One entry per day",
+        "No overnight parking; exit by 2:30 AM"
+      ]
+    }
+  ],
+  "travel": {
+    "address": "25526 County Highway 22, Detroit Lakes, MN 56501",
+    "directionsUrl": "https://maps.google.com/?q=25526%20County%20Hwy%2022++Detroit%20Lakes+MN+56501",
+    "roadAlert": "County Highway 22 is one-way southbound Thursday–Saturday, August 5–7. Blue Ox arrivals Thursday or later should approach from the north.",
+    "trafficUrl": "https://511mn.org/",
+    "dropOff": "Use Hilltop Parking & Transit; free shuttle to West Gate.",
+    "hilltopHours": {
+      "attendants": "1–10 PM",
+      "shuttle": "1 PM–2 AM",
+      "exitDeadline": "2:30 AM"
+    },
+    "townShuttle": {
+      "status": "2027 details not yet confirmed by linked Chamber source",
+      "priorYear": 2026,
+      "priorRoute": "Becker County Fairgrounds, 1310 Rossman Ave, to WE Fest West Gate",
+      "priorHours": "Noon–2 AM, Thursday–Saturday, approximately every 20 minutes",
+      "priorPrices": {
+        "oneDay": 20,
+        "twoDays": 25,
+        "threeDays": 30
+      },
+      "priorCampingBenefit": "Campers rode free with campground wristband",
+      "contact": "218-847-9202"
+    },
+    "hotelShuttle": {
+      "status": "2027 details not confirmed",
+      "priorOperator": "Anderson Bus",
+      "priorHours": "1 PM–1:30 AM",
+      "contact": "Ask your hotel or Detroit Lakes Chamber"
+    }
+  },
+  "vip": {
+    "host": "COUNTRY Financial",
+    "verified2027Benefits": [
+      "Reserved stadium-style seat in sections 3–8",
+      "East VIP Hospitality and West VIP bar",
+      "Dinner Thursday, Friday, Saturday; lunch Friday and Saturday",
+      "Complimentary beer, seltzers, soda, and water; brands may change",
+      "Additional cash-bar selections",
+      "Shaded areas between shows",
+      "Same-seat renewal rights",
+      "Wednesday kickoff included"
+    ],
+    "publishedMealTimes": {
+      "lunch": "Noon–2 PM",
+      "dinner": "5–8 PM"
+    },
+    "concierge": {
+      "location": "Between Sponsor Tailgate and VIP Camping",
+      "publishedHours": "10 AM–5 PM Thursday–Saturday"
+    },
+    "fastLane": "Premium Platinum, Platinum, and Prancing Pony members: express East VIP Gate entry and access between East Hospitality and venue seating",
+    "notes": [
+      "VIP wristband stays with the same patron all weekend",
+      "Camp access wristband sold separately",
+      "Will Call pickup requires government-issued photo ID"
+    ]
+  },
+  "lodging": {
+    "source": "WE Fest travel page refers guests to Detroit Lakes Chamber",
+    "intro": "Book early and use the official Detroit Lakes lodging directory to compare local stays.",
+    "directory": "https://visitdetroitlakes.com/plan-your-stay/lodging/",
+    "planStay": "https://visitdetroitlakes.com/plan-your-stay/",
+    "phone": "218-847-9202",
+    "prices": "No lodging prices listed by WE Fest; check each provider.",
+    "categories": [
+      {
+        "name": "Hotels & Motels",
+        "href": "https://business.visitdetroitlakes.com/list/ql/lodging-travel-15?q=&c=534839&sa=False"
+      },
+      {
+        "name": "Resorts",
+        "href": "http://business.visitdetroitlakes.com/list/ql/lodging-travel-15?q=&c=1191&sa=False"
+      },
+      {
+        "name": "RV & Camping",
+        "href": "http://business.visitdetroitlakes.com/list/ql/lodging-travel-15?q=&c=1189&sa=False"
+      },
+      {
+        "name": "Vacation Rentals",
+        "href": "http://business.visitdetroitlakes.com/list/ql/lodging-travel-15?q=&c=384458&sa=False"
+      }
+    ]
+  },
+  "wristbands": {
+    "source": "https://wefest.com/wristband-activation/",
+    "status2027": "2027 activation link not announced/verified. Official page currently points to 2026 registration.",
+    "legacyRegistrationUrl": "https://registration.frontgatetickets.com/#/2026wefest/",
+    "generalSteps": [
+      "Find the 8-digit Item ID inside your wristband",
+      "Enter the Item ID in the official registration form",
+      "Follow the registration prompts",
+      "Cashless enrollment is offered after wristband registration"
+    ],
+    "tips": [
+      "Do not put the wristband on until leaving for the festival; it cannot be loosened after tightening",
+      "Wristband is the admission credential",
+      "Keep vehicle stickers unpeeled until arriving; they tear if removed",
+      "Official page lists a $25 lost/stolen/tampered wristband replacement fee and requires proof of ownership"
+    ],
+    "cashless": {
+      "status": "Source content may be previous season; do not promote event-specific payment URL as 2027",
+      "legacyUrl": "https://www.billfold.app/auth?redirect=/event/8256fb22-3270-4525-a6cd-ea6b83f5bc13",
+      "general": "Payment enrollment occurs through the official registration confirmation or on-site activation help. Never collect payment card details in rebuilt page."
+    }
+  },
+  "assets": {
+    "seatingOverview": "https://wefest.com/wp-content/uploads/2026/09/WF-SEATING-CHART-092226.jpg",
+    "ranchMap": "https://wefest.com/wp-content/uploads/2026/10/WE-Fest-Soo-Pass-Ranch-Map-100726.jpg",
+    "venueMap": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Map-Venue-092426.jpg",
+    "hilltopShuttleMap": "https://wefest.com/wp-content/uploads/2026/10/WE-Fest-Hilltop-Parking-Shuttle-Map-1026.jpg",
+    "vipMapOlder2024": "https://wefest.com/wp-content/uploads/2024/04/WE-Fest-VIP-map-041524.jpg",
+    "vipPhoto": "https://wefest.com/wp-content/uploads/2021/10/WE-Fest-VIP-image.jpg",
+    "vipHostLogo": "https://wefest.com/wp-content/uploads/2025/03/WE-Fest-Country-Financial-VIP-logo-032925.png",
+    "lodgingPhoto": "https://wefest.com/wp-content/uploads/2021/11/WE-Fest-Off-Site-Lodging-image-111321.jpg",
+    "ranchPhoto": "https://wefest.com/wp-content/uploads/2021/11/WE-Fest-Aerial-Sunset-111321.jpg"
+  }
+}

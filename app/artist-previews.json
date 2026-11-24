@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Tim McGraw",
+    "photo": "69-762.webp",
+    "style": "tim",
+    "song": "I Like It, I Love It",
+    "href": "/music#tim-mcgraw",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/5a/d8/5b5ad8ad-7561-744d-9ca9-966b5443fbff/mzaf_594026978643964752.plus.aac.p.m4a",
+    "musicUrl": "https://open.spotify.com/artist/6roFdX1y5BYSbp60OTJWMd"
+  },
+  {
+    "name": "The Red Clay Strays",
+    "photo": "redclay.webp",
+    "style": "clay",
+    "song": "Wondering Why",
+    "href": "/music#the-red-clay-strays",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/ba/c5/8fbac5bf-500d-9113-5aaf-7a729b17c97a/mzaf_11652079901143629201.plus.aac.p.m4a",
+    "musicUrl": "https://open.spotify.com/artist/6IKlXZEFOvk9itrP1s0knJ"
+  },
+  {
+    "name": "Riley Green",
+    "photo": "69-764.webp",
+    "style": "riley",
+    "song": "Worst Way",
+    "href": "/music#riley-green",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b3/92/c1b392f5-6498-4b20-5adb-ab8c28d2e06b/mzaf_15006075300477439725.plus.aac.p.m4a",
+    "musicUrl": "https://open.spotify.com/artist/2QMsj4XJ7ne2hojxt6v5eb"
+  }
+]

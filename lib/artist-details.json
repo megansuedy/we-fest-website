@@ -1,0 +1,1235 @@
+[
+  {
+    "slug": "tim-mcgraw",
+    "bio": "Tim McGraw brings a catalog built for a festival sing-along. His country career spans more than three decades, combining heartfelt storytelling with the scale and energy of an arena show. Alongside his music, film and television roles have introduced him to audiences beyond country radio. Start with favorites such as “Live Like You Were Dying,” “Something Like That,” and “I Like It, I Love It.”",
+    "tagline": "Country hits across generations",
+    "songs": [
+      "Live Like You Were Dying",
+      "Humble and Kind",
+      "Something Like That",
+      "I Like It, I Love It",
+      "Where the Green Grass Grows",
+      "Don’t Take the Girl"
+    ],
+    "website": "https://www.timmcgraw.com/",
+    "spotify": "https://open.spotify.com/embed/artist/6roFdX1y5BYSbp60OTJWMd?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "80604886",
+        "title": "I Like It, I Love It",
+        "artist": "Tim McGraw",
+        "artistId": "3496236",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/5a/d8/5b5ad8ad-7561-744d-9ca9-966b5443fbff/mzaf_594026978643964752.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/i-like-it-i-love-it/80605058?i=80604886&uo=4",
+        "album": "Greatest Hits",
+        "genre": "Country"
+      },
+      {
+        "id": "68875122",
+        "title": "Something Like That",
+        "artist": "Tim McGraw",
+        "artistId": "3496236",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/bd/a3/83bda329-22e9-5a3e-247a-9919ab1cfd93/mzaf_933257908824539400.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/something-like-that/68875720?i=68875122&uo=4",
+        "album": "A Place in the Sun",
+        "genre": "Country"
+      },
+      {
+        "id": "68891680",
+        "title": "Live Like You Were Dying",
+        "artist": "Tim McGraw",
+        "artistId": "3496236",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/e5/34/e0e534c4-be34-d963-bfb8-1a2ef1599d58/mzaf_7712777712440739010.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/live-like-you-were-dying/68892833?i=68891680&uo=4",
+        "album": "Live Like You Were Dying",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "the-red-clay-strays",
+    "bio": "Formed in Mobile, Alabama, The Red Clay Strays bring country, Southern rock, blues, gospel, and rockabilly into the same room. Brandon Coleman leads the band’s powerful vocal sound. Their breakthrough “Wondering Why” followed years on the road, while work with producer Dave Cobb helped shape the album Made by These Moments. Their music pairs roots influences with the intensity of a road-tested live band.",
+    "tagline": "Southern rock, country & soul",
+    "songs": [
+      "Wondering Why",
+      "Wanna Be Loved",
+      "I’m Still Fine",
+      "Drowning",
+      "People Hatin’",
+      "No One Else Like Me",
+      "Demons In Your Choir"
+    ],
+    "website": "https://www.redclaystrays.com/",
+    "spotify": "https://open.spotify.com/embed/artist/6IKlXZEFOvk9itrP1s0knJ?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1725170119",
+        "title": "Wondering Why",
+        "artist": "The Red Clay Strays",
+        "artistId": "1483812664",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/ba/c5/8fbac5bf-500d-9113-5aaf-7a729b17c97a/mzaf_11652079901143629201.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/wondering-why/1725169451?i=1725170119&uo=4",
+        "album": "Moment of Truth",
+        "genre": "Country"
+      },
+      {
+        "id": "1746991958",
+        "title": "Wanna Be Loved",
+        "artist": "The Red Clay Strays",
+        "artistId": "1483812664",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/7d/a9/a27da9b6-089f-9412-4ad2-04112846057b/mzaf_8158683457128740732.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/wanna-be-loved/1746991953?i=1746991958&uo=4",
+        "album": "Made by These Moments",
+        "genre": "Country"
+      },
+      {
+        "id": "1746992363",
+        "title": "I'm Still Fine",
+        "artist": "The Red Clay Strays",
+        "artistId": "1483812664",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/7b/18/5b7b1858-5d5b-d2a6-39a0-4aff24dd3d1e/mzaf_4110382446851230009.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/im-still-fine/1746991953?i=1746992363&uo=4",
+        "album": "Made by These Moments",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "riley-green",
+    "bio": "Riley Green draws on Alabama roots, traditional-country influences, and everyday Southern stories. His breakthrough “There Was This Girl” helped introduce a voice that balances contemporary production with a classic-country sensibility. His catalog includes the albums Different ’Round Here, Ain’t My Last Rodeo, and Don’t Mind If I Do, plus collaborations with country favorites including Thomas Rhett, Luke Combs, and Ella Langley.",
+    "tagline": "Southern stories, country roots",
+    "songs": [
+      "There Was This Girl",
+      "I Wish Grandpas Never Died",
+      "Half of Me (with Thomas Rhett)",
+      "Different ‘Round Here (with Luke Combs)",
+      "You Look Like You Love Me (with Ella Langley)",
+      "Worst Way"
+    ],
+    "website": "https://www.rileygreenmusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/2QMsj4XJ7ne2hojxt6v5eb?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1479127842",
+        "title": "There Was This Girl",
+        "artist": "Riley Green",
+        "artistId": "662432971",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/c0/3d/0dc03da7-9e1d-211b-4c21-2eb21bf7025e/mzaf_9173525962977508634.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/there-was-this-girl/1479127841?i=1479127842&uo=4",
+        "album": "Different 'Round Here",
+        "genre": "Country"
+      },
+      {
+        "id": "1479127851",
+        "title": "I Wish Grandpas Never Died",
+        "artist": "Riley Green",
+        "artistId": "662432971",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/6a/13/f06a1350-aa83-25ad-d4ac-2811ecddbd9f/mzaf_8961825594933587633.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/i-wish-grandpas-never-died/1479127841?i=1479127851&uo=4",
+        "album": "Different 'Round Here",
+        "genre": "Country"
+      },
+      {
+        "id": "1736951792",
+        "title": "Worst Way",
+        "artist": "Riley Green",
+        "artistId": "662432971",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b3/92/c1b392f5-6498-4b20-5adb-ab8c28d2e06b/mzaf_15006075300477439725.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/worst-way/1736951246?i=1736951792&uo=4",
+        "album": "Way Out Here",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "sam-barber",
+    "bio": "Missouri singer-songwriter Sam Barber built an audience around a rough-edged voice and reflective songs that first spread online. His sound moves between country, Americana, and folk rock while keeping an intimate, personal feel. His debut album Restless Mind arrived in 2024, followed by Broken View in 2026. Songs including “Straight and Narrow” and “Indigo” offer a starting point for discovering his music.",
+    "tagline": "Country, Americana & folk rock",
+    "songs": [
+      "Straight and Narrow",
+      "Dancing in the Sky",
+      "Indigo (featuring Avery Anna)",
+      "S.O.B.",
+      "Better Year",
+      "Man of the Year",
+      "Borrowed Time"
+    ],
+    "website": "https://sambarbermusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/08GfvCW09pv2QP4y9sle2a?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1772722911",
+        "title": "Indigo (feat. Avery Anna)",
+        "artist": "Sam Barber",
+        "artistId": "1584802114",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/84/f8/1184f866-f8a8-a986-d1d5-4c80d43ec0d8/mzaf_15358636890155328289.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/indigo-feat-avery-anna/1772722432?i=1772722911&uo=4",
+        "album": "Restless Mind",
+        "genre": "Country"
+      },
+      {
+        "id": "1704878831",
+        "title": "Straight and Narrow",
+        "artist": "Sam Barber",
+        "artistId": "1584802114",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/dd/fc/aeddfcd9-d127-961b-cdc0-24d8c7e341b4/mzaf_3007008790402887347.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/straight-and-narrow/1704878811?i=1704878831&uo=4",
+        "album": "Million Eyes",
+        "genre": "Country"
+      },
+      {
+        "id": "1772722442",
+        "title": "Restless Mind (feat. Avery Anna)",
+        "artist": "Sam Barber",
+        "artistId": "1584802114",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/50/72/6f507278-1b49-38e9-0e4d-578d0bcdce08/mzaf_6919703635175513651.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/restless-mind-feat-avery-anna/1772722432?i=1772722442&uo=4",
+        "album": "Restless Mind",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "russell-dickerson",
+    "bio": "Russell Dickerson combines pop-country energy with songs about relationships, home, and celebration. The breakthrough ballad “Yours” led to a catalog of radio favorites including “Blue Tacoma,” “Every Little Thing,” and “Love You Like I Used To.” His music also includes “Happen to Me” and the album Famous Back Home, bringing a mix of personal storytelling and upbeat festival-ready production.",
+    "tagline": "Big energy, personal songs",
+    "songs": [
+      "Yours",
+      "Blue Tacoma",
+      "Every Little Thing",
+      "Love You Like I Used To",
+      "God Gave Me a Girl",
+      "She Likes It (with Jake Scott)",
+      "Happen to Me"
+    ],
+    "website": "https://www.russelldickerson.com/",
+    "spotify": "https://open.spotify.com/embed/artist/1E2AEtxaFaJtH0lO7kgNKw?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1818419955",
+        "title": "Happen To Me",
+        "artist": "Russell Dickerson",
+        "artistId": "415673786",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/74/52/077452ab-1fdd-9332-11b0-f2a44a2116e5/mzaf_14602003189519799640.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/happen-to-me/1818419691?i=1818419955&uo=4",
+        "album": "Famous Back Home",
+        "genre": "Country"
+      },
+      {
+        "id": "1509800067",
+        "title": "Blue Tacoma",
+        "artist": "Russell Dickerson",
+        "artistId": "415673786",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/46/f2/6546f25b-6030-4e0d-11a2-3c02a50661f2/mzaf_3535739511734011009.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/blue-tacoma/1509799886?i=1509800067&uo=4",
+        "album": "Yours",
+        "genre": "Country"
+      },
+      {
+        "id": "1509800064",
+        "title": "Yours",
+        "artist": "Russell Dickerson",
+        "artistId": "415673786",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/05/2a/60052ab9-2a46-fdf6-575e-96fd8b0a36fc/mzaf_5043393867167317695.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/yours/1509799886?i=1509800064&uo=4",
+        "album": "Yours",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "dustin-lynch",
+    "bio": "Tennessee singer Dustin Lynch brings a mix of upbeat country radio songs and emotional ballads to his live show. His catalog includes “Cowboys and Angels,” “Small Town Boy,” “Good Girl,” and “Thinkin’ ’Bout You.” A Grand Ole Opry member with more than a decade of touring behind him, Lynch has released albums including Tullahoma, Blue in the Sky, and Killed the Cowboy.",
+    "tagline": "Radio favorites & country ballads",
+    "songs": [
+      "Cowboys and Angels",
+      "Small Town Boy",
+      "Good Girl",
+      "Ridin’ Roads",
+      "Thinkin’ ’Bout You",
+      "Stars Like Confetti"
+    ],
+    "website": "https://www.dustinlynchmusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/1dID9zgn0OV0Y8ud7Mh2tS?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1628889724",
+        "title": "Thinking 'Bout You (feat. MacKenzie Porter)",
+        "artist": "Dustin Lynch",
+        "artistId": "493220807",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/6d/da/016dda95-e521-e01d-72e0-78b6a1943110/mzaf_12674047822349212721.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/thinking-bout-you-feat-mackenzie-porter/1628889722?i=1628889724&uo=4",
+        "album": "Blue In the Sky",
+        "genre": "Country"
+      },
+      {
+        "id": "1675484294",
+        "title": "Small Town Boy",
+        "artist": "Dustin Lynch",
+        "artistId": "493220807",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/7a/e0/987ae0f0-992f-65a2-233a-e36e508fc62b/mzaf_3661645110981904146.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/small-town-boy/1675484290?i=1675484294&uo=4",
+        "album": "Current Mood",
+        "genre": "Country"
+      },
+      {
+        "id": "1436898147",
+        "title": "Cowboys and Angels",
+        "artist": "Dustin Lynch",
+        "artistId": "493220807",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/7b/b7/8a7bb7c9-2a8b-e345-5f26-fefd93476284/mzaf_4414980523382124412.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/cowboys-and-angels/1436898142?i=1436898147&uo=4",
+        "album": "Dustin Lynch",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "midland",
+    "bio": "Midland’s Mark Wystrach, Jess Carson, and Cameron Duddy draw on the sounds of 1970s and ’80s country, with three-part harmonies and plenty of twang. The Texas-based trio broke through with “Drinkin’ Problem” and built a catalog that includes “Burn Out” and “Mr. Lonely.” Their albums include On the Rocks, Let It Roll, The Last Resort: Greetings From, and Barely Blue.",
+    "tagline": "Harmony, twang & honky-tonk",
+    "songs": [
+      "Drinkin’ Problem",
+      "Burn Out",
+      "Make a Little",
+      "Mr. Lonely",
+      "Cheatin’ Songs",
+      "Longneck Way to Go (with Jon Pardi)"
+    ],
+    "website": "https://www.midlandofficial.com/",
+    "spotify": "https://open.spotify.com/embed/artist/1DTZRmlVZBxx2wRQBtx6yi?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1440925147",
+        "title": "Drinkin' Problem",
+        "artist": "Midland",
+        "artistId": "1171869852",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/3a/8c/cd3a8c74-3af4-9b77-d097-325926832a33/mzaf_5126268368614520192.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/drinkin-problem/1440925141?i=1440925147&uo=4",
+        "album": "On the Rocks",
+        "genre": "Country"
+      },
+      {
+        "id": "1440925349",
+        "title": "Burn Out",
+        "artist": "Midland",
+        "artistId": "1171869852",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/e8/02/d3e8027c-8ba8-656f-b059-7d6eac1c815b/mzaf_929854398546211294.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/burn-out/1440925141?i=1440925349&uo=4",
+        "album": "On the Rocks",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "ole-60",
+    "bio": "Ole 60 comes from Hawesville, Kentucky, with a sound shaped by country storytelling, rock dynamics, and Appalachian atmosphere. Streaming discovery around “Smoke & a Light” and “Thoughts of You” helped build the independent band’s following. Their releases include the EPs Three Twenty Four and Songs About You, followed by the full-length album Smokestack Town. The band’s live identity is gritty, rootsy, and energetic.",
+    "tagline": "Kentucky country meets rock",
+    "songs": [
+      "Smoke & a Light",
+      "Brother Joe",
+      "Dust 2 Dust",
+      "Next to You",
+      "Insane",
+      "Thoughts of You"
+    ],
+    "website": "https://www.ole60music.com/main",
+    "spotify": "https://open.spotify.com/embed/artist/3iXeAZ8862AyoZ5ZGg800O?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "6770669492",
+        "title": "Thoughts of You",
+        "artist": "Ole 60",
+        "artistId": "1703475240",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/36/32/d63632b0-686f-cb8c-0c4d-6a28133e3467/mzaf_12008507458812282125.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/thoughts-of-you/6770669358?i=6770669492&uo=4",
+        "album": "Songs About You - EP",
+        "genre": "Country"
+      },
+      {
+        "id": "6770669371",
+        "title": "Next to You",
+        "artist": "Ole 60",
+        "artistId": "1703475240",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/ea/07/d2ea078f-518d-84b3-1707-1be99e17d2ca/mzaf_18294898638795587625.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/next-to-you/6770669368?i=6770669371&uo=4",
+        "album": "Next to You - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "6770667611",
+        "title": "smoke & a light",
+        "artist": "Ole 60",
+        "artistId": "1703475240",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/f2/3a/c5f23a28-5144-d463-8d23-8f361f39c371/mzaf_2299472764916717521.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/smoke-a-light/6770667603?i=6770667611&uo=4",
+        "album": "three twenty four - EP",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "waylon-wyatt",
+    "bio": "Arkansas singer-songwriter Waylon Wyatt combines acoustic-led country with folk and Americana. His plainspoken writing and weathered vocal style reached an audience through social media before taking him into live rooms and touring opportunities. His releases include the EPs Til the Sun Goes Down and Out of the Blue, and the 2026 album Dustpiles. “Arkansas Diamond” and “Everything Under the Sun” introduce his sound.",
+    "tagline": "Acoustic stories from Arkansas",
+    "songs": [
+      "Arkansas Diamond",
+      "Everything Under the Sun",
+      "Jailbreak",
+      "Back to Then",
+      "Smoke & Embers",
+      "Sunday Supper"
+    ],
+    "website": "https://www.waylonwyattmusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/6Ff2omMMZOd8FWNqb980Ol?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1776738709",
+        "title": "Arkansas Diamond",
+        "artist": "Waylon Wyatt",
+        "artistId": "1713519329",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/19/32/3c19321b-26e4-5d59-0439-00a13c11ec39/mzaf_4458226144824607042.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/arkansas-diamond/1776738332?i=1776738709&uo=4",
+        "album": "Til The Sun Goes Down - EP",
+        "genre": "Country"
+      },
+      {
+        "id": "1776738720",
+        "title": "Everything Under The Sun",
+        "artist": "Waylon Wyatt",
+        "artistId": "1713519329",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/4e/1e/964e1e60-1885-0a19-c5ee-bcf13624b05b/mzaf_16054603859757118454.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/everything-under-the-sun/1776738332?i=1776738720&uo=4",
+        "album": "Til The Sun Goes Down - EP",
+        "genre": "Country"
+      },
+      {
+        "id": "1776738721",
+        "title": "O.D.",
+        "artist": "Waylon Wyatt",
+        "artistId": "1713519329",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/50/5f/46505fd6-c326-8060-338c-1884795ee548/mzaf_3162522628304098985.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/o-d/1776738332?i=1776738721&uo=4",
+        "album": "Til The Sun Goes Down - EP",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "braxton-keith",
+    "bio": "Braxton Keith brings a young audience to a traditional-minded Texas country sound. His baritone voice and dancehall arrangements draw on the neotraditional era associated with artists such as George Strait. A busy touring schedule and songs including “Cozy,” “Fall This Way,” and “A Little Bit Closer” have helped define his live identity. His debut album is Real Damn Deal.",
+    "tagline": "Texas country, dancehall spirit",
+    "songs": [
+      "Cozy",
+      "Fall This Way",
+      "A Little Bit Closer",
+      "Honky Tonk City",
+      "Blue",
+      "Let Me Love You More",
+      "I Own This Bar"
+    ],
+    "website": "https://www.braxtonkeith.com/",
+    "spotify": "https://open.spotify.com/embed/artist/5JHw4x1RYIlwNfCq6FNXxf?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1734908402",
+        "title": "Cozy",
+        "artist": "Braxton Keith",
+        "artistId": "1461689256",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/69/e4/3069e4cb-2c07-774d-f9e2-54cdb45756ba/mzaf_17901532795633762782.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/cozy/1734908388?i=1734908402&uo=4",
+        "album": "Cozy - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1740197499",
+        "title": "Under Them Neons",
+        "artist": "Braxton Keith",
+        "artistId": "1461689256",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/c5/ff/67c5ffc7-d029-6b34-ed35-a6afb0b3db04/mzaf_8826811052258593973.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/under-them-neons/1740197493?i=1740197499&uo=4",
+        "album": "Under Them Neons - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1776186575",
+        "title": "Giving Up On You",
+        "artist": "Braxton Keith",
+        "artistId": "1461689256",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/86/82/8e8682e4-7048-1df2-1401-8d08ff730252/mzaf_5036582619735957522.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/giving-up-on-you/1776186077?i=1776186575&uo=4",
+        "album": "Blue - EP",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "george-birge",
+    "bio": "George Birge developed his craft as both a songwriter and performer before his solo country-radio breakthrough. The Texas-born artist reached No. 1 with “Mind On You” and followed it with “Cowboy Songs.” His music includes “It Ain’t Austin” and collaborations such as “Ride, Ride, Ride” with Luke Bryan, pairing an experienced writer’s approach with an energetic contemporary-country sound.",
+    "tagline": "Texas songwriter, country voice",
+    "songs": [
+      "Mind on You",
+      "Cowboy Songs",
+      "It Ain’t Austin",
+      "Amy’s Back in Austin (with The Chicks)",
+      "Beer Beer, Truck Truck (as a songwriter)"
+    ],
+    "website": "https://www.georgebirge.com/",
+    "spotify": "https://open.spotify.com/embed/artist/27R1aBy7FfkYevfYen4sMp?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1607886830",
+        "title": "Mind On You",
+        "artist": "George Birge",
+        "artistId": "1012509146",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/28/98/bb289842-a22f-f5bc-70c3-21faee1e4a36/mzaf_12582517489100746452.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/mind-on-you/1607886828?i=1607886830&uo=4",
+        "album": "George Birge - EP",
+        "genre": "Country"
+      },
+      {
+        "id": "1731415853",
+        "title": "Cowboy Songs",
+        "artist": "George Birge",
+        "artistId": "1012509146",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/16/a4/6416a492-0873-e239-d461-85b82dbfe32b/mzaf_17516914905761198159.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/cowboy-songs/1731415690?i=1731415853&uo=4",
+        "album": "Cowboy Songs",
+        "genre": "Country"
+      },
+      {
+        "id": "1607886842",
+        "title": "Whiskey Side",
+        "artist": "George Birge",
+        "artistId": "1012509146",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/a0/98/71a098c2-6fd4-8e73-75bc-eddf25095e2c/mzaf_18185583420187155790.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/whiskey-side/1607886828?i=1607886842&uo=4",
+        "album": "George Birge - EP",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "neal-mccoy",
+    "bio": "Neal McCoy is a Texas entertainer known for a lively, audience-focused show and a run of country favorites from the 1990s onward. His catalog includes “No Doubt About It,” “Wink,” and “The Shake,” alongside platinum-selling albums. Beyond performing and touring, he has supported charitable work through the East Texas Angel Network. His festival style centers on personality, familiar songs, and connection with the crowd.",
+    "tagline": "Country classics & crowd-first energy",
+    "songs": [
+      "No Doubt About It",
+      "Wink",
+      "The Shake",
+      "They’re Playin’ Our Song",
+      "For a Change",
+      "Billy’s Got His Beer Goggles On"
+    ],
+    "website": "https://www.nealmccoy.com/",
+    "spotify": "https://open.spotify.com/embed/artist/69Etpls5a2aATUkB6NInTY?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "357887242",
+        "title": "Wink",
+        "artist": "Neal McCoy",
+        "artistId": "149821",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/48/75/0d487586-53c6-ba2e-1b84-e05ef7cebdc9/mzaf_13688205581153723872.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/wink/357887223?i=357887242&uo=4",
+        "album": "No Doubt About It",
+        "genre": "Country"
+      },
+      {
+        "id": "281752575",
+        "title": "The Shake",
+        "artist": "Neal McCoy",
+        "artistId": "149821",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/68/46/b768460b-968e-876d-0e7f-d46f73161571/mzaf_18312493885467271681.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/the-shake/281752521?i=281752575&uo=4",
+        "album": "The Very Best of Neal McCoy",
+        "genre": "Country"
+      },
+      {
+        "id": "281752541",
+        "title": "No Doubt About It",
+        "artist": "Neal McCoy",
+        "artistId": "149821",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/04/1e/96041ec4-5693-ecfc-509b-40e5d6feea05/mzaf_15472637744884303494.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/no-doubt-about-it/281752521?i=281752541&uo=4",
+        "album": "The Very Best of Neal McCoy",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "tracy-byrd",
+    "bio": "Texas singer Tracy Byrd became a familiar country-radio voice in the 1990s, bringing a rich baritone to both tender ballads and dance-floor songs. His catalog ranges from “Keeper of the Stars” to “Watermelon Crawl” and “Ten Rounds with Jose Cuervo.” With recognizable hooks and traditional-country character, his songs remain part of the wider revival of interest in ’90s country.",
+    "tagline": "A ’90s-country sing-along",
+    "songs": [
+      "Watermelon Crawl",
+      "Keeper of the Stars",
+      "Ten Rounds with Jose Cuervo",
+      "I’m from the Country",
+      "Holdin’ Heaven",
+      "Don’t Take Her She’s All I Got"
+    ],
+    "website": "https://www.tracybyrdmusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/0xxJO75NeIAF5jYruLYIDT?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1444030589",
+        "title": "Watermelon Crawl",
+        "artist": "Tracy Byrd",
+        "artistId": "71154",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c2/35/5dc23546-1d9a-bee5-f482-8ad8611e33aa/mzaf_17066524302535275029.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/watermelon-crawl/1444030571?i=1444030589&uo=4",
+        "album": "No Ordinary Man",
+        "genre": "Country"
+      },
+      {
+        "id": "298560692",
+        "title": "I'm from the Country",
+        "artist": "Tracy Byrd",
+        "artistId": "71154",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/96/56/8d965614-ec5b-c692-4154-e0db8f451e79/mzaf_4326127011407110890.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/im-from-the-country/298560657?i=298560692&uo=4",
+        "album": "Greatest Hits",
+        "genre": "Country"
+      },
+      {
+        "id": "1444030593",
+        "title": "The Keeper of the Stars",
+        "artist": "Tracy Byrd",
+        "artistId": "71154",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/90/84/4190848b-20f4-c840-cdc6-afd9b7fec991/mzaf_7192715788860267895.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/the-keeper-of-the-stars/1444030571?i=1444030593&uo=4",
+        "album": "No Ordinary Man",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "kassi-ashton",
+    "bio": "Missouri-born Kassi Ashton pairs powerful vocals with personal songwriting and an individual sense of style. Her music can shift from vulnerable to rowdy while drawing on country, rock, and soul. The debut album Made from the Dirt helped introduce that mix of influences. Songs including “Drive You Out of My Mind,” “Called Crazy,” and “Dates in Pickup Trucks” give listeners a way into her catalog.",
+    "tagline": "A bold country original",
+    "songs": [
+      "Drive You Out of My Mind",
+      "Called Crazy",
+      "Dates in Pickup Trucks",
+      "Taxidermy",
+      "Pretty Shiny Things",
+      "Son of a Gun"
+    ],
+    "website": "https://www.kassiashton.com/",
+    "spotify": "https://open.spotify.com/embed/artist/1LCsAfmP4l13EYtzDaLMAg?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1671060624",
+        "title": "Drive You Out Of My Mind",
+        "artist": "Kassi Ashton",
+        "artistId": "1260807519",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/03/aa/a303aa9e-558a-8d33-2ac1-ab914009f753/mzaf_17157369999287539993.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/drive-you-out-of-my-mind/1671060621?i=1671060624&uo=4",
+        "album": "Drive You Out Of My Mind - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1753147004",
+        "title": "Called Crazy",
+        "artist": "Kassi Ashton",
+        "artistId": "1260807519",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/4c/5a/8e4c5a6d-61cd-fec0-7cd6-e88eef9fef4c/mzaf_13436805605983914024.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/called-crazy/1753146999?i=1753147004&uo=4",
+        "album": "Made From The Dirt",
+        "genre": "Country"
+      },
+      {
+        "id": "1469305291",
+        "title": "Field Party",
+        "artist": "Kassi Ashton",
+        "artistId": "1260807519",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/ea/86/cdea8663-f278-d6ea-9e4e-615d21ee0529/mzaf_5099942836995639965.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/field-party/1469305148?i=1469305291&uo=4",
+        "album": "Field Party - Single",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "tyce-delk",
+    "bio": "Tyce Delk is a country artist whose background includes four generations of ranching in New Mexico. His music combines soulful singing with blues-influenced guitar, keeping a strong connection to a roots-driven sound. The breakout song “Adaline” and his EP releases have helped introduce him to new listeners. His live performances carry those country and blues influences into shows across the American West.",
+    "tagline": "Ranch roots, bluesy guitar",
+    "songs": [],
+    "website": "https://www.tycedelk.com/",
+    "spotify": "https://open.spotify.com/embed/artist/75jIXNJTz4SWN3gNpKGy6f?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1838798389",
+        "title": "Adaline",
+        "artist": "Tyce Delk",
+        "artistId": "1823698468",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/68/c9/3d68c97d-dafa-74be-100b-c6f40197aec7/mzaf_3321372113415395957.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/adaline/1838798388?i=1838798389&uo=4",
+        "album": "Adaline - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "6803213202",
+        "title": "Up There Down Here",
+        "artist": "Tyce Delk",
+        "artistId": "1823698468",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/29/07/9b290738-5ef4-1778-3dac-3481443dc537/mzaf_7601718328120650112.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/up-there-down-here/6803213201?i=6803213202&uo=4",
+        "album": "Up There Down Here - Single",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "sela-campbell",
+    "bio": "Sela Campbell is a country singer-songwriter from Leesburg, Virginia, splitting her musical life between Virginia and Nashville. Her sound combines traditional-country roots with contemporary style and a gritty vocal approach. She has toured alongside artists including Carly Pearce and Kashus Culpepper, and earned an American Idol Golden Ticket. Her releases include “Blonde” and the EP Lovin’ Made Me Mean.",
+    "tagline": "Gritty vocals, modern country",
+    "songs": [],
+    "website": "https://www.selacampbell.com/",
+    "spotify": "https://open.spotify.com/embed/artist/5tqd1r44qBaXl3goeaDt9D?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "6768699023",
+        "title": "Lovin’ Made Me Mean",
+        "artist": "Sela Campbell",
+        "artistId": "1731221365",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/b2/c6/b5b2c62c-3ff1-0a15-68ac-95e1edb2e0b7/mzaf_3605288458506096052.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/lovin-made-me-mean/6768698610?i=6768699023&uo=4",
+        "album": "Lovin' Made Me Mean - EP",
+        "genre": "Country"
+      },
+      {
+        "id": "6768698631",
+        "title": "Cowboy A Try",
+        "artist": "Sela Campbell",
+        "artistId": "1731221365",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/b9/1b/b9b91ba8-f54c-9f52-1141-e96c99cf898c/mzaf_11189574728600368076.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/cowboy-a-try/6768698610?i=6768698631&uo=4",
+        "album": "Lovin' Made Me Mean - EP",
+        "genre": "Country"
+      },
+      {
+        "id": "1891335384",
+        "title": "Diamond In Your Pocket",
+        "artist": "Sela Campbell",
+        "artistId": "1731221365",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/c3/93/0ec39300-06e0-7f55-73cb-4e57d5d161f3/mzaf_13041791147471475371.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/diamond-in-your-pocket/1891335382?i=1891335384&uo=4",
+        "album": "Diamond In Your Pocket - Single",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "colton-bowlin",
+    "bio": "Colton Bowlin writes country songs shaped by family, work, loss, and life in his Appalachian home region. From Albany, Kentucky, he connects traditional honky-tonk and Red Dirt influences with a singer-songwriter’s focus on stories. His 2026 album Grandpa’s Mill was produced with David Ferguson. Songs such as “Clinton County,” “Time for Sale,” and “Grandpa’s Mill” reflect the subjects at the heart of his music.",
+    "tagline": "Country stories from Appalachia",
+    "songs": [
+      "Clinton County",
+      "Grandpa’s Mill",
+      "Time for Sale",
+      "Coal in Your Veins",
+      "Me and You",
+      "The Good Ol’ Days"
+    ],
+    "website": "https://www.coltonbowlin.com/",
+    "spotify": "https://open.spotify.com/embed/artist/7nXlGfcD7lyEIeQTCYiS0C?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1853968167",
+        "title": "Time for Sale",
+        "artist": "Colton Bowlin",
+        "artistId": "1754003644",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/7c/b1/a27cb1d0-0fb7-f473-ba8d-fa583b3de688/mzaf_16132243032787429746.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/time-for-sale/1853967731?i=1853968167&uo=4",
+        "album": "Grandpa's Mill",
+        "genre": "Country"
+      },
+      {
+        "id": "1853967733",
+        "title": "Clinton County",
+        "artist": "Colton Bowlin",
+        "artistId": "1754003644",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/43/3d/ca433d39-4877-d2da-0364-c8d357dc9eea/mzaf_8965770271497837691.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/clinton-county/1853967731?i=1853967733&uo=4",
+        "album": "Grandpa's Mill",
+        "genre": "Country"
+      },
+      {
+        "id": "1853968176",
+        "title": "Dirty River",
+        "artist": "Colton Bowlin",
+        "artistId": "1754003644",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/3a/51/713a51cd-b776-05c2-ff60-07dc5bb8a0d4/mzaf_3803826641625610917.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/dirty-river/1853967731?i=1853968176&uo=4",
+        "album": "Grandpa's Mill",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "just-jayne",
+    "bio": "Just Jayne brings together Nashville singer-songwriters Taylor Edwards, Jillian Steele, and Rachel Wiggins. Their country-pop sound puts three-part vocal harmonies alongside hook-filled melodies, upbeat rhythms, and relatable writing. Taste of Country included the trio in its RISERS: 2026 Artists to Watch selection. The group’s identity centers on the interplay of its voices and a fresh, collaborative approach to contemporary country songs.",
+    "tagline": "Three voices, fresh country-pop",
+    "songs": [],
+    "website": "http://justjaynemusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/1ru5TgKifGAHTGB5mr4OxE?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "6771932214",
+        "title": "What's His Name?",
+        "artist": "Just Jayne",
+        "artistId": "1791853332",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/ae/7b/e1ae7b24-0f76-25bd-ae5c-96b3cef742aa/mzaf_6391157968691018120.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/whats-his-name/6771931965?i=6771932214&uo=4",
+        "album": "What's His Name? - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "6794170770",
+        "title": "White Picket Fence",
+        "artist": "Just Jayne",
+        "artistId": "1791853332",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/6d/f6/e56df62f-d215-ebc3-4952-52b6be732d91/mzaf_9491867300059954498.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/white-picket-fence/6794170767?i=6794170770&uo=4",
+        "album": "Jayne EP",
+        "genre": "Country"
+      },
+      {
+        "id": "1887701349",
+        "title": "Love A Loser",
+        "artist": "Just Jayne",
+        "artistId": "1791853332",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/a7/51/40a75102-27bd-43fc-fbfa-87f81342dc3e/mzaf_7361416275495204527.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/love-a-loser/1887701336?i=1887701349&uo=4",
+        "album": "Love A Loser - Single",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "landon-wilks",
+    "bio": "Landon Wilks is an emerging country singer-songwriter from Mississippi. His music focuses on direct, contemporary stories, while independent releases and social discovery have helped introduce him to listeners. The official WE Fest profile points to “You Should See Me Now” and “Get Over You” as starting places. His announced appearance brings an early-career artist’s perspective to the 2027 lineup.",
+    "tagline": "A new voice from Mississippi",
+    "songs": [
+      "You Should See Me Now",
+      "Get Over You"
+    ],
+    "website": "",
+    "spotify": "https://open.spotify.com/embed/artist/7xxu3GGGAWwH4MbrT12aMG?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "6768742592",
+        "title": "You Should See Me Now",
+        "artist": "Landon Wilks",
+        "artistId": "1828726420",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/12/af/3f12af6c-3f98-5c46-d61e-c1198c23ed21/mzaf_15234801765931795780.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/you-should-see-me-now/6768742282?i=6768742592&uo=4",
+        "album": "Young and Restless",
+        "genre": "Country"
+      },
+      {
+        "id": "6810762433",
+        "title": "Leave Me Be",
+        "artist": "Landon Wilks",
+        "artistId": "1828726420",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/c4/e5/e5c4e50c-993d-928e-3e97-70aea0fe42ff/mzaf_3325323048731033121.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/leave-me-be/6810762428?i=6810762433&uo=4",
+        "album": "Leave Me Be - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1877568008",
+        "title": "Flesh and Bone",
+        "artist": "Landon Wilks",
+        "artistId": "1828726420",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/c8/43/67c8432c-6f59-4a8b-5840-36e473c0fc94/mzaf_10070435982030856855.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/flesh-and-bone/1877567704?i=1877568008&uo=4",
+        "album": "Flesh and Bone - Single",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "rob-langdon",
+    "bio": "Rob Langdon combines country storytelling with a country-rock sound. Originally from West Palm Beach, Florida, he began performing around Boone, North Carolina, while attending Appalachian State University before moving to Nashville. His releases include “Shine,” “Tattoos,” and “Treading Water.” Touring with Ole 60 and releasing the 2026 EP More of the Same have helped build his independent live following.",
+    "tagline": "Country storytelling, rock-and-roll grit",
+    "songs": [],
+    "website": "http://roblangdonmusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/3ZzUliSP7uGqyljeW3Mfrw?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1733913339",
+        "title": "Shine",
+        "artist": "Rob Langdon",
+        "artistId": "1733570280",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/95/f9/2c95f98f-26ef-1ce6-26dd-fb7595c18c31/mzaf_3444012526196077165.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/shine/1733913336?i=1733913339&uo=4",
+        "album": "Shine - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1783323065",
+        "title": "Bed Bugs",
+        "artist": "Rob Langdon",
+        "artistId": "1733570280",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/5e/3f/375e3f9b-182c-277b-4142-77316121207f/mzaf_2440043525992622729.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/bed-bugs/1783323060?i=1783323065&uo=4",
+        "album": "Bed Bugs - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "6777666868",
+        "title": "Ask You Why",
+        "artist": "Rob Langdon",
+        "artistId": "1733570280",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/ba/1d/abba1d9f-8498-621e-74c5-6a80fee066da/mzaf_3301460412478739387.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/ask-you-why/6777666862?i=6777666868&uo=4",
+        "album": "More of the Same - EP",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "chris-tungseth",
+    "bio": "Chris Tungseth is a folk-country and Americana singer-songwriter from Fergus Falls, Minnesota. Coming from a musical family and a background that includes roofing and college athletics, he brings a rough-edged vocal style to personal songs. Original tributes to his late father and releases including “Lonely Road” reflect the emotional, faith-influenced storytelling at the center of his music.",
+    "tagline": "Folk-country with Minnesota roots",
+    "songs": [
+      "Lonely Road"
+    ],
+    "website": "https://www.facebook.com/ChrisTungseth/",
+    "spotify": "https://open.spotify.com/embed/artist/0vkLnixV7oztRYboSjasQs?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "6817412290",
+        "title": "Sophia",
+        "artist": "Chris Tungseth",
+        "artistId": "1885969205",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/43/22/ea43223a-43ed-3b84-4ee1-07d5fde5a452/mzaf_12713743808226883124.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/sophia/6817412280?i=6817412290&uo=4",
+        "album": "Sophia - Single",
+        "genre": "Pop"
+      },
+      {
+        "id": "6776456155",
+        "title": "Lonely Road",
+        "artist": "Chris Tungseth",
+        "artistId": "1885969205",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/73/8f/28738fa5-855c-d5c4-e4e9-db0d2719102b/mzaf_15287712507231331545.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/lonely-road/6776456144?i=6776456155&uo=4",
+        "album": "Lonely Road - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1889388047",
+        "title": "By Your Grace (from American Idol)",
+        "artist": "Chris Tungseth",
+        "artistId": "1885969205",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/1e/17/301e17ab-eb43-4b13-3ff2-8c14102d1546/mzaf_6153653455913246456.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/by-your-grace-from-american-idol/1889388040?i=1889388047&uo=4",
+        "album": "American Idol: Season 24 (Top 14)",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "the-mighty-pines",
+    "bio": "The Mighty Pines are a St. Louis quartet working across Americana and roots rock. Their sound mixes bluegrass, country-reggae, jazzgrass, and electric roots influences rather than staying inside a single genre. Three-part vocal harmonies and lively string playing are central to the band’s identity. That mix brings both acoustic roots and a broader electric-band energy to their live performances.",
+    "tagline": "Americana, roots rock & harmony",
+    "songs": [
+      "Juniper",
+      "Behind The Times",
+      "Ramble On Rose"
+    ],
+    "website": "http://themightypines.com/",
+    "spotify": "https://open.spotify.com/embed/artist/4O2zZAbFE7dh4OxrMqkx53?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "6791777989",
+        "title": "Good Luck, Nice To Meet You",
+        "artist": "The Mighty Pines",
+        "artistId": "1190734460",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/b3/54/9bb354a7-4a9b-6f46-90ce-c6d3002804bb/mzaf_5078326004033142168.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/good-luck-nice-to-meet-you/6791777988?i=6791777989&uo=4",
+        "album": "Good Luck, Nice to Meet You",
+        "genre": "Folk-Rock"
+      },
+      {
+        "id": "1499128559",
+        "title": "Shine on Me",
+        "artist": "The Mighty Pines",
+        "artistId": "1190734460",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/c1/37/f9c1372d-2c95-bff3-bb1f-a2d9af81a9c9/mzaf_7611761086838676170.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/shine-on-me/1499128332?i=1499128559&uo=4",
+        "album": "Late Last Night",
+        "genre": "Country"
+      },
+      {
+        "id": "1540342192",
+        "title": "Great Divide",
+        "artist": "The Mighty Pines",
+        "artistId": "1190734460",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/2f/26/db2f2694-f9d7-cbd5-ff08-b59ade2b4522/mzaf_4956227829187514457.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/great-divide/1540342186?i=1540342192&uo=4",
+        "album": "Lonesome Blues",
+        "genre": "Folk"
+      }
+    ]
+  },
+  {
+    "slug": "slamabama",
+    "bio": "Slamabama is a Fargo-based country-rock and pop group led by the husband-and-wife team of Rosanna and Jay Juliano. Their live identity centers on audience participation, big energy, and three-part vocal harmonies. The band is known for a broad, interactive show rather than a single narrow style, bringing a nonstop performance approach to regional stages and festival crowds.",
+    "tagline": "High-energy country-rock & pop",
+    "songs": [
+      "Front Door",
+      "Boys Break Things",
+      "Baker Montana"
+    ],
+    "website": "http://slamabama.com/",
+    "spotify": "https://open.spotify.com/embed/artist/1SiiQMsnjo8UvqCYpDs3VC?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1874302603",
+        "title": "Water Tower",
+        "artist": "Slamabama",
+        "artistId": "406361394",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/76/85/b2768595-43d5-9ccc-6d71-aa6e218af0a7/mzaf_12100092836197010174.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/water-tower/1874302600?i=1874302603&uo=4",
+        "album": "Water Tower - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1776686409",
+        "title": "Front Door",
+        "artist": "Slamabama",
+        "artistId": "406361394",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/b2/c8/b2b2c830-9732-b1bf-e491-6995164cdda0/mzaf_9699393042621971687.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/front-door/1776686408?i=1776686409&uo=4",
+        "album": "Front Door - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "902692938",
+        "title": "Boys Break Things",
+        "artist": "Slamabama",
+        "artistId": "406361394",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/d5/06/b7/d506b717-b3cb-58ea-112e-47568bb16d8d/mzaf_8511378215366217156.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/boys-break-things/902691376?i=902692938&uo=4",
+        "album": "Planting Flowers On the Moon",
+        "genre": "Country"
+      }
+    ]
+  },
+  {
+    "slug": "van-the-free-candies",
+    "bio": "Van & The Free Candies are an alternative-folk and Americana band based in Ely, Minnesota. Van Conrad’s rhythmic banjo sits alongside Heidi Schiltz on guitar, Nick Allen on guitar and fiddle, and Ellen Root on bass. Their original releases include a self-titled album and After Life. Across Upper Midwest live venues, the band brings acoustic interplay, folk melodies, and a roots-focused storytelling style.",
+    "tagline": "Up-north folk & Americana",
+    "songs": [
+      "Before You're Gone",
+      "Let It Roll",
+      "Winter of My Discount Tent"
+    ],
+    "website": "https://www.facebook.com/vanandthefreecandies/",
+    "spotify": "https://open.spotify.com/embed/artist/4QZZ5eFiR6qrsqHgImg84e?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1448720123",
+        "title": "Walkin' Down the Road",
+        "artist": "Van & the Free Candies",
+        "artistId": "1446977241",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/81/eb/84/81eb848f-10cb-0e61-4694-16c8275461df/mzaf_5811444189215515463.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/walkin-down-the-road/1448719476?i=1448720123&uo=4",
+        "album": "Van & the Free Candies",
+        "genre": "Alternative Folk"
+      },
+      {
+        "id": "1448720112",
+        "title": "Dust on the Bones",
+        "artist": "Van & the Free Candies",
+        "artistId": "1446977241",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9e/8b/3c/9e8b3c36-ebe1-4d72-3c08-a2622feaa05a/mzaf_5985790582175364668.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/dust-on-the-bones/1448719476?i=1448720112&uo=4",
+        "album": "Van & the Free Candies",
+        "genre": "Alternative Folk"
+      },
+      {
+        "id": "1448720111",
+        "title": "Good-Bye",
+        "artist": "Van & the Free Candies",
+        "artistId": "1446977241",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/dd/7f/dc/dd7fdc65-64ed-2533-7685-9affc3196ced/mzaf_8293520102046610253.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/good-bye/1448719476?i=1448720111&uo=4",
+        "album": "Van & the Free Candies",
+        "genre": "Alternative Folk"
+      }
+    ]
+  },
+  {
+    "slug": "the-woodland-spring",
+    "bio": "The Woodland Spring are an alt-bluegrass and folk-rock trio from Eau Claire, Wisconsin. Their lively sets blend original writing with rock songs reworked through a bluegrass lens. The group has performed at regional festivals and hometown venues, building a place in the Upper Midwest bluegrass scene. Their approach combines acoustic roots, a strong rhythmic drive, and a party-starting live style.",
+    "tagline": "Alt-bluegrass with a folk-rock kick",
+    "songs": [],
+    "website": "https://www.facebook.com/thewoodlandspring/",
+    "spotify": "",
+    "video": "",
+    "tracks": []
+  },
+  {
+    "slug": "jamie-hansen",
+    "bio": "Jamie Hansen calls her mix of country and mainstream pop “backcountry pop.” A Wyoming native and part-time mountain guide, she brings Western experience into her songwriting and performance style. Her releases include the live EP Hearts Like Mine and multiple independent singles. Her work has earned a Nashville Songwriters Association “One to Watch” designation, while live appearances have included opening for Natasha Bedingfield and Canaan Smith.",
+    "tagline": "Western roots, backcountry pop",
+    "songs": [
+      "The End",
+      "Haunt You",
+      "Moonshine Love - Duet Version"
+    ],
+    "website": "http://jamiehansenmusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/4TtfVgrAslVka3xh1EYwc5?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1880326510",
+        "title": "The End",
+        "artist": "Jamie Hansen",
+        "artistId": "1098402328",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/84/b8/ce84b819-285b-519f-e0c6-efcdea461e9c/mzaf_16450668899312060852.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/the-end/1880326509?i=1880326510&uo=4",
+        "album": "The End - Single",
+        "genre": "Pop"
+      },
+      {
+        "id": "1827043363",
+        "title": "Somewhere in Wyoming",
+        "artist": "Jamie Hansen",
+        "artistId": "1098402328",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/5e/1f/c25e1f07-5d8b-ab09-92bc-bc58df4c43b4/mzaf_6069048132327117921.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/somewhere-in-wyoming/1827043362?i=1827043363&uo=4",
+        "album": "Somewhere in Wyoming - Single",
+        "genre": "Country"
+      },
+      {
+        "id": "1825162020",
+        "title": "Expectations",
+        "artist": "Jamie Hansen",
+        "artistId": "1098402328",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/95/bb/a195bb29-b6b8-11f4-b874-7102b2801429/mzaf_6343034324720109133.plus.aac.p.m4a",
+        "url": "https://music.apple.com/us/album/expectations/1825162019?i=1825162020&uo=4",
+        "album": "Expectations - Single",
+        "genre": "Singer/Songwriter"
+      }
+    ]
+  },
+  {
+    "slug": "49th-parallel",
+    "bio": "49th Parallel is an alt-rock and pop trio based in Fargo, North Dakota. The group performs both full-band shows and smaller acoustic-duo sets, combining original songs with familiar covers. Rich vocal harmonies, hook-driven writing, and infectious rhythms are central to its sound. The band appears across the regional live-music circuit in North Dakota, Minnesota, and the surrounding area.",
+    "tagline": "Fargo alt-rock, pop & harmony",
+    "songs": [
+      "With You"
+    ],
+    "website": "http://49thparallelfargo.com/",
+    "spotify": "",
+    "video": "https://www.youtube.com/embed/rPZ8JAwfm8s?rel=0",
+    "tracks": []
+  },
+  {
+    "slug": "brady-robertson",
+    "bio": "Brady Robertson is a country, Americana, and alt-country singer-songwriter originally from Oklahoma and based in Moorhead, Minnesota. His music centers on a warm vocal delivery and emotionally direct writing. He has developed a reputation through regional live venues and festival appearances. The official WE Fest profile describes an honest, peaceful spirit behind his performance style, bringing another regional voice to the announced lineup.",
+    "tagline": "Warm-voiced country & Americana",
+    "songs": [],
+    "website": "http://bradyrobertsonlive.com/",
+    "spotify": "",
+    "video": "",
+    "tracks": []
+  },
+  {
+    "slug": "elija-osullivan",
+    "bio": "Elija O’Sullivan is a Fargo-based acoustic singer-songwriter with a background in classical voice. His music combines expressive vocals with grounded, personal storytelling about resilience and everyday life. His independent single “Restless Heart” reflects that approach. Alongside original releases and regional live performances, he won the 2026 Acoustic Fest at Sweet Shots in Fargo, helping introduce his work to a wider local audience.",
+    "tagline": "Acoustic stories from Fargo",
+    "songs": [
+      "Restless Heart"
+    ],
+    "website": "https://www.facebook.com/p/Elijah-OSullivan-Music-61558478756449/",
+    "spotify": "https://open.spotify.com/embed/artist/5pGbXS29P1oHDwUQSLAGhF?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "0hche3iKi1ZXJKYvvBIgqC",
+        "title": "Restless Heart",
+        "artist": "Elijah O'Sullivan",
+        "artistId": "",
+        "preview": "https://p.scdn.co/mp3-preview/ec09cf02054d7dcc5d276aeb6c3ef57495ae2718",
+        "url": "https://open.spotify.com/track/0hche3iKi1ZXJKYvvBIgqC",
+        "album": "",
+        "genre": ""
+      },
+      {
+        "id": "1LtFf5Jx2zuafmounSR6P3",
+        "title": "Working Man",
+        "artist": "Elijah O'Sullivan",
+        "artistId": "",
+        "preview": "https://p.scdn.co/mp3-preview/bf592f29a46a71bb71d21d4ebbb7345c4d294f37",
+        "url": "https://open.spotify.com/track/1LtFf5Jx2zuafmounSR6P3",
+        "album": "",
+        "genre": ""
+      }
+    ]
+  },
+  {
+    "slug": "brooklyn-marie",
+    "bio": "Brooklyn Marie is a Minnesota singer-songwriter who began performing as a young child. Her broad vocal range moves between country and pop, pairing original writing with a contemporary sensibility. The official WE Fest profile highlights her 2026 songs “i miss u” and “Tired,” along with her appearance on NBC’s The Voice. Her announced booking adds an emerging Minnesota artist to the festival.",
+    "tagline": "A Minnesota singer-songwriter",
+    "songs": [
+      "i miss u",
+      "Tired"
+    ],
+    "website": "https://www.brooklynmariemusic.com/",
+    "spotify": "https://open.spotify.com/embed/artist/7wHN2BlrQfig8dNMT0g2oP?utm_source=oembed",
+    "video": "",
+    "tracks": [
+      {
+        "id": "1fTxSW1SF4s2tFWj83X1jI",
+        "title": "Tired",
+        "artist": "Brooklyn Marie",
+        "artistId": "",
+        "preview": "https://p.scdn.co/mp3-preview/0836c650d47282f67cb3343e42d064fc54f3975d",
+        "url": "https://open.spotify.com/track/1fTxSW1SF4s2tFWj83X1jI",
+        "album": "",
+        "genre": ""
+      },
+      {
+        "id": "2eOx1ES1rjfG3CezB8PPRQ",
+        "title": "i miss u",
+        "artist": "Brooklyn Marie",
+        "artistId": "",
+        "preview": "https://p.scdn.co/mp3-preview/9b0cfc006ca6e9232190b7bfb9bc38139eb44926",
+        "url": "https://open.spotify.com/track/2eOx1ES1rjfG3CezB8PPRQ",
+        "album": "",
+        "genre": ""
+      }
+    ]
+  }
+]

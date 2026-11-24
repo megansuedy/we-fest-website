@@ -1,0 +1,872 @@
+{
+  "checkedDate": "2026-11-10",
+  "sourceOfTruth": "Official live wefest.com pages and destinations linked by those pages.",
+  "warning": "2027 is confirmed for festival dates, lineup and press materials. Several other live pages still contain 2026 dates, times, availability and activity details. Do not relabel those 2026 particulars as confirmed 2027 information.",
+  "sources": [
+    "https://wefest.com/",
+    "https://wefest.com/faqs/",
+    "https://wefest.com/accessibility-information/",
+    "https://wefest.com/sponsors/",
+    "https://wefest.com/sponsorships/",
+    "https://wefest.com/work-at-we-fest/",
+    "https://wefest.com/volunteer-spotlight/",
+    "https://wefest.com/press-resources/",
+    "https://wefest.com/contact-us/",
+    "https://wefest.com/good-times-guide/"
+  ],
+  "festival": {
+    "year": 2027,
+    "dates": "August 4–7, 2027",
+    "confirmedBy": "https://wefest.com/press-resources/",
+    "location": "Soo Pass Ranch, Detroit Lakes, Minnesota"
+  },
+  "pages": {
+    "festival-info": {
+      "sources": [
+        "https://wefest.com/faqs/",
+        "https://wefest.com/accessibility-information/"
+      ],
+      "intro": "Plan ahead for your visit to Soo Pass Ranch.",
+      "keyFacts": [
+        {
+          "title": "Bags",
+          "text": "Bags over 4.5 × 6.5 inches must be clear and single-compartment. Maximum bag size is 12 × 6 × 12 inches."
+        },
+        {
+          "title": "Seating",
+          "text": "Lawn chairs are allowed; bring yours home when you leave."
+        },
+        {
+          "title": "Pets",
+          "text": "Only service animals are permitted. Contact WE Fest before bringing a service animal."
+        },
+        {
+          "title": "Terrain",
+          "text": "The ranch has grass, dirt and gravel surfaces; plan for distance, heat and changing weather."
+        }
+      ],
+      "allowedItems": [
+        "Lawn chairs, blankets and towels",
+        "Hats and rain gear",
+        "Ear plugs",
+        "Sunscreen and bug spray",
+        "Empty or sealed plastic water bottles",
+        "Empty Camelbacks with no more than one pocket",
+        "Prescription medicine matching the holder’s government-issued ID",
+        "Small personal-use cameras without detachable lenses",
+        "Strollers for infants or toddlers",
+        "Binoculars and selfie sticks"
+      ],
+      "notAllowedItems": [
+        "Weapons, firearms and explosives",
+        "Glass containers",
+        "Outside alcohol, food and beverages",
+        "Drugs and drug paraphernalia",
+        "Bicycles, scooters, skateboards, ATVs and go-karts",
+        "Fireworks, drones and remote flying devices",
+        "Professional cameras and recording equipment",
+        "Coolers and metal containers",
+        "Tents, pets, wagons and wheeled carts",
+        "Umbrellas, flags, kites and large water guns",
+        "Laser pointers, air horns and noise makers",
+        "Unauthorized solicitation"
+      ],
+      "policyNotes": [
+        {
+          "title": "Conduct and security",
+          "text": "Follow festival rules and staff directions. Prohibited items may be confiscated; violations may lead to removal without refund."
+        },
+        {
+          "title": "Alcohol",
+          "text": "Outside alcohol is not allowed in the concert bowl. Do not invent additional age-verification or alcohol policies beyond approved source wording."
+        },
+        {
+          "title": "Health & safety",
+          "text": "Plan for hot weather and natural terrain. Bring sun protection and weather-appropriate clothing. Use designated medical tents for medical-waste disposal."
+        }
+      ],
+      "hoursStatus": "2027 venue, box-office, shuttle and activity hours not confirmed on the pages reviewed. Link to official updates rather than republishing old hours."
+    },
+    "faqs": {
+      "source": "https://wefest.com/faqs/",
+      "intro": "Find answers before you arrive.",
+      "faqs": [
+        {
+          "category": "Concert",
+          "question": "Can I bring a lawn chair?",
+          "answer": "Yes. Take it with you when you leave."
+        },
+        {
+          "category": "Concert",
+          "question": "What is the bag policy?",
+          "answer": "Larger bags must be clear and single-compartment; maximum size is 12 × 6 × 12 inches."
+        },
+        {
+          "category": "Tickets & passes",
+          "question": "Do concert tickets include camping?",
+          "answer": "No. Campsites and Camp Access Passes are sold separately."
+        },
+        {
+          "category": "Tickets & passes",
+          "question": "Does a Pit Pass replace admission?",
+          "answer": "No. A Pit Pass is an add-on; you also need a concert ticket."
+        },
+        {
+          "category": "Tickets & passes",
+          "question": "How do I ask about upgrades?",
+          "answer": "Email ticketing@wefest.com to check available upgrades."
+        },
+        {
+          "category": "Tickets & passes",
+          "question": "Can I give my tickets to someone else?",
+          "answer": "The ticket owner handles transfers. The recipient should register the wristband in their own name."
+        },
+        {
+          "category": "Camping",
+          "question": "Can I bring my pet?",
+          "answer": "Pets must stay home. Contact info@wefest.com about service animals."
+        },
+        {
+          "category": "Camping",
+          "question": "Can we camp beside friends?",
+          "answer": "Arrive together. Staff try to accommodate groups, but adjacent spaces cannot be guaranteed."
+        },
+        {
+          "category": "Camping",
+          "question": "Does a campsite include vehicle parking?",
+          "answer": "The published policy allows one driving unit and one sleeping unit per campsite."
+        },
+        {
+          "category": "Camping",
+          "question": "Are electric campsites available?",
+          "answer": "Some campgrounds offer limited electric hookups. Check current availability before booking."
+        },
+        {
+          "category": "VIP",
+          "question": "Do VIP guests need camping access?",
+          "answer": "Yes. A Camp Access Pass is required to enter the campgrounds."
+        },
+        {
+          "category": "General",
+          "question": "Is there a festival app?",
+          "answer": "Yes. Use the official download link for mobile stores or the desktop web version."
+        },
+        {
+          "category": "General",
+          "question": "Where can I ask about lost property?",
+          "answer": "Contact lostandfound@wefest.com."
+        },
+        {
+          "category": "General",
+          "question": "Is there a public beach at Lake Sallie campground?",
+          "answer": "No public beach is provided at the campground. Use an area public beach."
+        }
+      ],
+      "doNotReuseAs2027": [
+        "FAQ dates Aug 6–8 with kickoff Aug 5 refer to2026",
+        "Theme list Wednesday Stars & Stripes,Thursday Red,FridayWhite,SaturdayBlue is2026",
+        "Dance lesson2–4:30pm / competition5:30pm / finals7pm are old schedule",
+        "Taxi $6.50 and ranch tour $20 should not be presented as2027 pricing",
+        "Shuttle noon–2am and hotel1pm–1:30am are prior-year operating hours",
+        "Wristband replacement $25 is published but not confirmed for2027",
+        "Box-office dates Aug2–9 include even older dates; do not transfer"
+      ]
+    },
+    "accessibility-information": {
+      "source": "https://wefest.com/accessibility-information/",
+      "intro": "WE Fest welcomes music lovers with accessibility needs.",
+      "sections": [
+        {
+          "title": "Festival grounds",
+          "text": "Soo Pass Ranch includes grass, packed dirt and gravel. Rain may change conditions, and distances between areas can be significant."
+        },
+        {
+          "title": "Seating",
+          "text": "The official page describes reserved accessible seats, wheelchair-platform seating and an accessible General Admission area. Check current availability with the festival."
+        },
+        {
+          "title": "Parking",
+          "text": "Accessible areas are available near the concert bowl and at Hilltop Parking and Transit. A state-issued disability plate, placard or hang tag is required."
+        },
+        {
+          "title": "Camping",
+          "text": "Lake Sallie and Northwoods have accessible campsite options. Northwoods has accessible showers; Lake Sallie guests can use accessible transport to reach them."
+        },
+        {
+          "title": "Accessible transport",
+          "text": "The team provides transport between designated campground and concert-bowl pickup points. This is not a taxi service."
+        },
+        {
+          "title": "Mobility devices",
+          "text": "Motorized wheelchairs and three- or four-wheel scooters are allowed for guests with mobility disabilities. Personal golf carts,ATVs,two-wheel scooters and motorbikes are not permitted."
+        },
+        {
+          "title": "Medicine and dietary needs",
+          "text": "Prescription labels and matching photo ID are required. Contact the festival about refrigerated medicine and special medical dietary requirements."
+        },
+        {
+          "title": "Service animals",
+          "text": "Service animals must remain controlled and with their handler; pets and emotional-support animals do not qualify. Contact WE Fest in advance."
+        }
+      ],
+      "contact": [
+        {
+          "name": "Accessibility questions",
+          "email": "ada@wefest.com"
+        },
+        {
+          "name": "Arrangements and refrigerated medication",
+          "email": "info@wefest.com"
+        }
+      ],
+      "registration": {
+        "url": "https://wefest.com/accessibility-registration/",
+        "status": "Official link exists, but research web fetch returned503; do not guarantee availability."
+      },
+      "availabilityWarning": "Live accessibility page says reserved accessible seats sold out while using other prior-year language. Do not carry that availability claim into2027.",
+      "maps": [
+        {
+          "name": "Soo Pass Ranch map",
+          "url": "https://wefest.com/wp-content/uploads/2026/10/WE-Fest-Soo-Pass-Ranch-Map-100726.jpg"
+        },
+        {
+          "name": "Concert venue map",
+          "url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Map-Venue-092426.jpg"
+        }
+      ]
+    },
+    "work-at-wefest": {
+      "source": "https://wefest.com/work-at-we-fest/",
+      "intro": "Join the crew that brings WE Fest to life.",
+      "benefits": [
+        "Music wristband for time off the clock",
+        "Free employee parking and camping",
+        "Opportunities before, during and after the event",
+        "Request shifts with friends"
+      ],
+      "roles": [
+        "Campground crew",
+        "Customer and employment service",
+        "Parking attendant",
+        "Setup and teardown",
+        "Cleaning and post-festival cleanup"
+      ],
+      "pay": "The official page says pay starts at minimum wage and varies by role and experience; no exact current pay rate is published.",
+      "applyUrl": "https://jobs.appone.com/wefest",
+      "contactEmail": "employment@wefest.com",
+      "applicationNote": "Use the official jobs portal; do not build a fake employment submission form."
+    },
+    "volunteering": {
+      "source": "https://wefest.com/volunteer-spotlight/",
+      "intro": "Meet the community organizations behind the festival.",
+      "inquiryUrl": "https://wefest.com/contact-us/",
+      "inquiryTopic": "Volunteer Groups",
+      "signupStatus": "No general volunteer signup endpoint verified; route interest to the official contact form.",
+      "organizations": [
+        {
+          "name": "CornerStone",
+          "description": "Frazee community, youth and family resource center.",
+          "assetBase": "WE-Fest-Volunteer-Cornerstone",
+          "donate": "https://app.easytipping.com/tip-receiver-details/72021520"
+        },
+        {
+          "name": "Health Resources",
+          "description": "Local support for individuals and families.",
+          "assetBase": "WE-Fest-Volunteer-Health-Resources",
+          "donate": "https://app.easytipping.com/tip-receiver-details/45071520"
+        },
+        {
+          "name": "Propel DL",
+          "description": "Community partnerships supporting the Detroit Lakes region.",
+          "assetBase": "WE-Fest-Volunteer-Propel-DL",
+          "donate": "https://app.easytipping.com/tip-receiver-details/96476112"
+        },
+        {
+          "name": "Boys & Girls Club of Detroit Lakes",
+          "description": "Programs for youth and families.",
+          "assetBase": "WE-Fest-Volunteer-Boys-Girls-Club-DL",
+          "donate": "https://app.easytipping.com/tip-receiver-details/11074224"
+        },
+        {
+          "name": "Vergas Lions Club",
+          "description": "Community service for families and local needs.",
+          "assetBase": "WE-Fest-Volunteer-Vergas-Lions-Club",
+          "donate": "https://app.easytipping.com/tip-receiver-details/84964224"
+        },
+        {
+          "name": "Sartell Archery",
+          "description": "Student archery programs and equipment support.",
+          "assetBase": "WE-Fest-Volunteer-Sartell-Archery",
+          "donate": "https://app.easytipping.com/tip-receiver-details/15436928"
+        },
+        {
+          "name": "Combat Veterans Motorcycle Association / Fisher House",
+          "description": "Veterans helping veterans and local communities.",
+          "assetBase": "WE-Fest-Volunteer-Combat-Vets-Association",
+          "donate": "https://app.easytipping.com/tip-receiver-details/48606928"
+        },
+        {
+          "name": "Lakes Figure Skating Club",
+          "description": "Skating instruction and community programs.",
+          "assetBase": "WE-Fest-Volunteer-Lakes-Figure-Skating",
+          "donate": "https://app.easytipping.com/tip-receiver-details/86836928"
+        },
+        {
+          "name": "University of Jamestown Women’s Soccer",
+          "description": "Support for student-athlete equipment, training and travel.",
+          "assetBase": "WE-Fest-Volunteer-U-Jamestown-Womens-Soccer",
+          "donate": "https://app.easytipping.com/tip-receiver-details/65069632"
+        },
+        {
+          "name": "Friends of Tamarac",
+          "description": "Hands-on environmental education for local students.",
+          "assetBase": "WE-Fest-Volunteer-Friends-of-Tamarac",
+          "donate": "https://app.easytipping.com/tip-receiver-details/36819632"
+        }
+      ]
+    },
+    "press-resources": {
+      "source": "https://wefest.com/press-resources/",
+      "intro": "Official WE Fest2027 media materials.",
+      "mediaApplicationUrl": "https://wefest.com/press-resources/",
+      "mediaApplicationNote": "The official form accepts requests for WednesdayAug4 through SaturdayAug7,2027. Route media credential submissions to the existing official form.",
+      "resources": [
+        {
+          "title": "2027 Lineup Press Release",
+          "kind": "PDF",
+          "url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-2027-LINEUP_FOR-IMMEDIATE-RELEASE.pdf"
+        },
+        {
+          "title": "2027 Artist Information",
+          "kind": "PDF",
+          "url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-2027-Media-Resource-092926.pdf"
+        },
+        {
+          "title": "2027 Graphics",
+          "kind": "Google Drive folder",
+          "url": "https://drive.google.com/drive/folders/17Nn_uawzgrHXeo1Ww-YLNkyACbTW2Rld?usp=sharing"
+        },
+        {
+          "title": "2027 Approved Artist Images",
+          "kind": "Google Drive folder",
+          "url": "https://drive.google.com/drive/folders/1KasnT7TfVJ8xN_Eh6qOw7qKY95u2JcDJ?usp=sharing"
+        },
+        {
+          "title": "WE Fest Photography",
+          "kind": "Google Drive folder",
+          "url": "https://drive.google.com/drive/folders/1WUQsais0Ud_JXME5epC1z3dNNxgvkdw1?usp=sharing"
+        },
+        {
+          "title": "2027 Logos",
+          "kind": "Google Drive folder",
+          "url": "https://drive.google.com/drive/folders/1MBKa6g4VKZLymiEqPMEz4SLDov0L70iP?usp=sharing"
+        }
+      ]
+    },
+    "festival-app": {
+      "sources": [
+        "https://wefest.com/",
+        "https://wefest.com/faqs/"
+      ],
+      "intro": "Keep festival information close at hand.",
+      "officialLaunchUrl": "https://vma.to/WEFestApp",
+      "capabilitiesConfirmed": [
+        "Festival information and updates",
+        "Reminders",
+        "Mobile App Store or Google Play routing",
+        "Web version when opened on desktop"
+      ],
+      "doNotInvent": [
+        "Offline maps",
+        "Personal schedule builder",
+        "Cashless activation integrations",
+        "2027 event scavenger-hunt rules not yet confirmed"
+      ]
+    },
+    "contact-us": {
+      "source": "https://wefest.com/contact-us/",
+      "intro": "Find the right team for your question.",
+      "formUrl": "https://wefest.com/contact-us/",
+      "requiredFields": [
+        "Inquiry topic",
+        "Name",
+        "Email",
+        "Phone"
+      ],
+      "optionalFields": [
+        "Message"
+      ],
+      "topics": [
+        "Tickets",
+        "VIP",
+        "Accessible Services",
+        "General Festival Information",
+        "Press",
+        "Marketing",
+        "Employment",
+        "Vendors",
+        "Sponsorship",
+        "Volunteer Groups"
+      ],
+      "verifiedEmailContacts": [
+        {
+          "title": "General information",
+          "email": "info@wefest.com",
+          "source": "https://wefest.com/accessibility-information/"
+        },
+        {
+          "title": "Tickets and upgrades",
+          "email": "ticketing@wefest.com",
+          "source": "https://wefest.com/faqs/"
+        },
+        {
+          "title": "Employment",
+          "email": "employment@wefest.com",
+          "source": "https://wefest.com/work-at-we-fest/"
+        },
+        {
+          "title": "Accessibility",
+          "email": "ada@wefest.com",
+          "source": "https://wefest.com/accessibility-information/"
+        },
+        {
+          "title": "Lost and found",
+          "email": "lostandfound@wefest.com",
+          "source": "https://wefest.com/faqs/"
+        }
+      ],
+      "implementationNote": "Recommend departmental email links plus a button to the official inquiry form. No new sending endpoint has been verified; never show a fake success message."
+    },
+    "experience": {
+      "source": "https://wefest.com/good-times-guide/",
+      "intro": "Discover the fun beyond the main stage.",
+      "yearStatus": "Live guide is2026. Show activities as past festival favorites or general discovery; label2027 schedules,registration,themes and vendors as awaiting announcement.",
+      "activities": [
+        {
+          "title": "Baggo Tournament",
+          "category": "Games",
+          "description": "A fan-favorite tournament near the WE Bar.",
+          "status": "2026registrationclosed;2027registrationnotverified",
+          "image": "https://wefest.com/wp-content/uploads/2026/03/WE-FEST-BAGGO-Image-800-032026.jpg"
+        },
+        {
+          "title": "The East Village",
+          "category": "Explore",
+          "description": "Food, drinks and games outside the concert bowl near the eastside campground tunnel.",
+          "status": "Location is published;2027hoursnotconfirmed",
+          "image": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-East-Village-Featured-Image-071526.jpg"
+        },
+        {
+          "title": "Line Dancing Lessons",
+          "category": "Dancing",
+          "description": "Country dance lessons have included two-step, line dancing, dips and tricks.",
+          "status": "2026program;2027timesnotconfirmed",
+          "image": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Kickin-Country-Dance-Lessons-Poster-0726.jpg"
+        },
+        {
+          "title": "Daily Themes",
+          "category": "Festival life",
+          "description": "Past festivals have featured coordinated daily outfit themes.",
+          "status": "2027themesnotannounced",
+          "image": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Daily-Themes-2026-RWB-em660-v050826.jpg"
+        },
+        {
+          "title": "Karaoke",
+          "category": "Music",
+          "description": "The Neon Saloon has hosted karaoke and a festival karaoke contest.",
+          "status": "2026program;2027detailsnotconfirmed",
+          "image": "https://wefest.com/wp-content/uploads/2026/08/WE-Fest-Karaoke-Contest-080326.jpg"
+        },
+        {
+          "title": "Scavenger Hunt",
+          "category": "Games",
+          "description": "Past events have used the festival app for a scavenger hunt.",
+          "status": "2026rules/prizesnot2027confirmation",
+          "image": "https://wefest.com/wp-content/uploads/2023/07/WE-Fest-Scavenger-Hunt-071223.jpg"
+        }
+      ],
+      "vendorStatus": "2027vendorlistnotverified. The following directory is currently published in the2026guide and should be labeled accordingly.",
+      "vendors": [
+        {
+          "name": "American Food Express",
+          "food": "Chicken, burgers and strips",
+          "location": "NW Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "B&B Charcuterie",
+          "food": "Charcuterie to go",
+          "location": "VIP Hospitality",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "BBQ Cabin",
+          "food": "BBQ favorites",
+          "location": "NE Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Beach Bums Eatery",
+          "food": "Seafood, sushi and sandwiches",
+          "location": "NE Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Best Fry",
+          "food": "French fries",
+          "location": "Two bowl locations",
+          "glutenFree": false,
+          "year": 2026
+        },
+        {
+          "name": "Buzzy Bee Coffee",
+          "food": "Coffee, nitro tea and turbo tea",
+          "location": "Lake Sallie / roaming",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Coyote Grill",
+          "food": "Cheese curds and burgers",
+          "location": "West Bowl",
+          "glutenFree": false,
+          "year": 2026
+        },
+        {
+          "name": "Firehouse Foods",
+          "food": "Chicken and corn dogs",
+          "location": "East Mall",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Henry’s Gyros",
+          "food": "Gyros",
+          "location": "West Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Loaded Bites and Lemons",
+          "food": "Loaded potatoes and lemonade",
+          "location": "East Village",
+          "glutenFree": false,
+          "year": 2026
+        },
+        {
+          "name": "Midway Foods",
+          "food": "Corn dogs and quesadillas",
+          "location": "Multiple locations",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Mini Donuts by Denise",
+          "food": "Mini donuts",
+          "location": "Two bowl locations",
+          "glutenFree": false,
+          "year": 2026
+        },
+        {
+          "name": "Mother Goose & Beans",
+          "food": "Kettle corn",
+          "location": "East Gate",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Rock N Roll Tacos LLC",
+          "food": "Tacos and nachos",
+          "location": "West Mall",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Rubys Pinoy Foods",
+          "food": "Filipino dishes",
+          "location": "NW Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "TCDC Catering",
+          "food": "Gyros, wraps and breakfast",
+          "location": "VIP Hospitality",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "The Soda Shack",
+          "food": "Dirty sodas",
+          "location": "East Mall",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "TJ’s Ice Cream",
+          "food": "Ice cream",
+          "location": "NW Bowl",
+          "glutenFree": false,
+          "year": 2026
+        },
+        {
+          "name": "Top Dog",
+          "food": "Hot dogs",
+          "location": "West Mall",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Unbakeable",
+          "food": "Cookie dough",
+          "location": "SW Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Windsor Waffles",
+          "food": "Waffles and pretzels",
+          "location": "West Bowl",
+          "glutenFree": true,
+          "year": 2026
+        },
+        {
+          "name": "Wood Fire Pizza",
+          "food": "Pizza",
+          "location": "East Mall",
+          "glutenFree": false,
+          "year": 2026
+        },
+        {
+          "name": "Wrap Shack",
+          "food": "Wraps and breakfast",
+          "location": "NW Bowl",
+          "glutenFree": true,
+          "year": 2026
+        }
+      ]
+    },
+    "sponsors": {
+      "source": "https://wefest.com/sponsors/",
+      "intro": "Meet the partners who help bring WE Fest to life.",
+      "yearStatus": "These are partners currently displayed by the live official site; avoid claiming every partnership is2027-specific because many image filenames date2026or earlier.",
+      "sponsorshipUrl": "https://wefest.com/sponsorships/",
+      "sponsors": [
+        {
+          "name": "Coors Light",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-Sponsor-Coors-Light-450w.jpeg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Coors Banquet",
+          "url": "https://wefest.com/wp-content/uploads/2026/04/WE-Fest-Sponsor-Coors-Banquet-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Pryes Brewing Co",
+          "url": "https://wefest.com/wp-content/uploads/2026/02/WE-Fest-Sponsor-Pryes-Brewing-Co-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Twisted Tea",
+          "url": "https://wefest.com/wp-content/uploads/2026/04/WE-Fest-Sponsor-Twisted-Tea-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Red Bull",
+          "url": "https://wefest.com/wp-content/uploads/2022/04/WE-FEST-Sponsor-Red-Bull-logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Angry Orchard",
+          "url": "https://wefest.com/wp-content/uploads/2022/06/WE-FEST-Sponsor-Angry-Orchard-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Viking Coke",
+          "url": "https://wefest.com/wp-content/uploads/2023/03/WE-FEST-Sponsor-Viking-Coke-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "BeatBox",
+          "url": "https://wefest.com/wp-content/uploads/2025/03/WE-Fest-Sponsor-BeatBox-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Sun Cruiser",
+          "url": "https://wefest.com/wp-content/uploads/2025/07/WE-Fest-Sponsor-Sun-Cruiser-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "White Claw",
+          "url": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Sponsor-White-Claw-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Five Rocks Distilling Co",
+          "url": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Sponsor-Five-Rocks-Distilling-Co-Logo-450w.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "BLNCD",
+          "url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Sponsor-BLNCD-logo.jpg",
+          "category": "BEVERAGE PARTNERS"
+        },
+        {
+          "name": "Spotlight Media Fargo",
+          "url": "https://wefest.com/wp-content/uploads/2023/05/WE-FEST-Sponsor-Spotlight-Media-Fargo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "BOB95FM",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-Sponsor-BOB95FM-logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "K102",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-Sponsor-K102-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "KAT98.9",
+          "url": "https://wefest.com/wp-content/uploads/2023/03/WE-FEST-Sponsor-KAT98.9-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "KARP",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-KARP-logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "Image Printing",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-Sponsor-Image-Printing-logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "Ingstad Radio",
+          "url": "https://wefest.com/wp-content/uploads/2022/04/WE-FEST-Sponsor-Ingstad-Radio-logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "Leighton Broadcasting",
+          "url": "https://wefest.com/wp-content/uploads/2022/04/WE-FEST-Sponsor-Leighton-Broadcasting-logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "KRCQ",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-Sponsor-KRCQ-logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "Pro Print",
+          "url": "https://wefest.com/wp-content/uploads/2022/07/WE-FEST-Sponsor-Pro-Print-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "iDigital Outdoor",
+          "url": "https://wefest.com/wp-content/uploads/2024/02/WE-FEST-Sponsor-iDigital-Outdoor-450w-020624.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "Alpha News",
+          "url": "https://wefest.com/wp-content/uploads/2026/04/WE-Fest-Sponsor-Alpha-News-Logo-450w.jpg",
+          "category": "MEDIA PARTNERS"
+        },
+        {
+          "name": "Nicolet Law",
+          "url": "https://wefest.com/wp-content/uploads/2023/07/WE-FEST-Sponsor-Nicolet-Law-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Country Financial",
+          "url": "https://wefest.com/wp-content/uploads/2025/03/WE-Fest-Sponsor-Country-Financial-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Titan Machinery",
+          "url": "https://wefest.com/wp-content/uploads/2023/04/WE-FEST-Sponsor-Titan-Machinery-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Shooting Star Casino",
+          "url": "https://wefest.com/wp-content/uploads/2022/05/WE-FEST-Sponsor-Shooting-Star-Casino-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Grand Portage Lodge Casino",
+          "url": "https://wefest.com/wp-content/uploads/2026/06/WE-Fest-Sponsor-Grand-Portage-Lodge-Casino-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Leisureland RV",
+          "url": "https://wefest.com/wp-content/uploads/2022/04/WE-FEST-Sponsor-Leisureland-RV-logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "BRENCO",
+          "url": "https://wefest.com/wp-content/uploads/2022/04/WE-FEST-Sponsor-BRENCO-logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Leech Lake Gaming",
+          "url": "https://wefest.com/wp-content/uploads/2022/05/WE-FEST-Sponsor-Leech-Lake-Gaming-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "U Motors",
+          "url": "https://wefest.com/wp-content/uploads/2022/05/WE-FEST-Sponsor-U-Motors-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Outlet Recreation",
+          "url": "https://wefest.com/wp-content/uploads/2022/05/WE-FEST-Sponsor-Outlet-Recreation-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Wolds RV Sales",
+          "url": "https://wefest.com/wp-content/uploads/2026/08/WE-Fest-Sponsor-Wolds-RV-Sales-Logo-26-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Dermatology at the Lakes",
+          "url": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Sponsor-Dermatology-at-the-Lakes-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Lakes Fit",
+          "url": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Sponsor-Lakes-Fit-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "NDSU",
+          "url": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Sponsor-NDSU-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Absolute Ice",
+          "url": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Sponsor-Absolute-Ice-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Superior Grain Equipment",
+          "url": "https://wefest.com/wp-content/uploads/2026/08/WE-Fest-Sponsor-Superior-Grain-Equipment-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Franklin Fence",
+          "url": "https://wefest.com/wp-content/uploads/2026/08/WE-Fest-Sponsor-Franklin-Fence-Logo-450w.jpg",
+          "category": "SPONSORS"
+        },
+        {
+          "name": "Visit Detroit Lakes",
+          "url": "https://wefest.com/wp-content/uploads/2021/12/WE-FEST-Sponsor-Visit-Detroit-Lakes-logo-450w.jpg",
+          "category": "SPONSORS"
+        }
+      ]
+    }
+  }
+}
