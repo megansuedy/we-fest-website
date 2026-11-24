@@ -382,8 +382,11 @@
 }
 .wf-camp-diagram-bowl { fill: #b8d4d4; stroke: #37536570; stroke-width: 1.5; }
 .wf-camp-diagram-stage { fill: #375365; }
-.wf-camp-diagram-labels,
-.wf-camp-map-amenities { pointer-events: none; }
+.wf-camp-diagram-labels { pointer-events: none; }
+.wf-camp-map-marker { cursor: pointer; outline: none; }
+.wf-camp-map-marker .wf-camp-symbol { pointer-events: none; }
+.wf-camp-map-marker:is(:focus-visible, [aria-pressed="true"]) .wf-camp-map-marker-hit { stroke: var(--ink); stroke-width: 2; }
+.wf-camp-map-tooltip { z-index: 90; font-size: 17px; line-height: 1.15; }
 
 .wf-camp-diagram-labels text {
   fill: #233e4d;
@@ -420,10 +423,12 @@
   border: 1px solid #37536528;
   border-radius: 7px;
   background: #fff9ea;
-  font-weight: 800;
+  font-weight: 400;
+  line-height: 1.15;
 }
 .wf-camp-map-key svg { width: 30px; height: 30px; }
 
+.wf-camp-profile-summary { margin: 0 0 12px; }
 .wf-camp-profile-details { width: 100%; }
 .wf-camp-profile-details summary {
   display: flex;
@@ -441,24 +446,7 @@
 .wf-camp-profile-details p { margin: 10px 0 0; }
 .wf-camp-useful .wf-inline-link { display: inline-block; margin-top: 8px; }
 
-.wf-camp-gallery { scroll-margin-top: 68px; padding: 20px 0 clamp(36px, 6vw, 72px); text-align: center; }
-.wf-camp-gallery h1 { margin: 0 20px 24px; font-size: clamp(48px, 7vw, 94px); line-height: .94; }
-.wf-camp-gallery-track { margin-left: 0; touch-action: pan-y pinch-zoom; }
-.wf-camp-gallery-slide { flex-basis: 33.333%; padding: 0 5px; }
-.wf-camp-gallery-slide img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border: 2px solid #141414;
-  border-radius: 14px;
-  display: block;
-}
-.wf-camp-gallery [role="region"]:focus-visible { outline: 3px solid var(--rust); outline-offset: -4px; }
-
-@media (max-width: 900px) { .wf-camp-gallery-slide { flex-basis: 43%; } }
 @media (max-width: 600px) {
-  .wf-camp-gallery-slide { flex-basis: 88%; padding-inline: 4px; }
   .wf-camp-map-key { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wf-camp-map-foot { padding-inline: 12px; }
 }

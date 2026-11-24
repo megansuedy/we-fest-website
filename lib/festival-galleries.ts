@@ -1,0 +1,75 @@
+import type {festivalPhoto} from '@/lib/festival-photos';
+
+type PhotoPlacement = Parameters<typeof festivalPhoto>[0];
+type Gallery = {title: string; photos: readonly PhotoPlacement[]};
+
+const camping = [
+  'stay-camping', 'hero-camping', 'getting-there-ranch', 'home-story-camp-wide',
+  'stay-ranch', 'home-card-camping', 'home-story-camp-people',
+  'home-party-second-2', 'experience-lawn-games', 'experience-themes',
+] satisfies PhotoPlacement[];
+
+const music = [
+  'home-story-stage-wide', 'home-story-stage-artist', 'hero-press-resources',
+  'press-stage', 'hero-festival-history', 'home-story-ranch-wide', 'app-concert',
+] satisfies PhotoPlacement[];
+
+const tickets = [
+  'home-card-tickets', 'tickets-group', 'music-ticket-callout', 'hero-tickets-passes',
+  'hero-vip-experience', 'home-party-first-4', 'home-story-stage-wide',
+] satisfies PhotoPlacement[];
+
+const aroundTheRanch = [
+  'hero-getting-there', 'hero-map-parking', 'getting-there-ranch',
+  'home-card-parking', 'home-card-checklist', 'stay-lodging', 'stay-camping',
+] satisfies PhotoPlacement[];
+
+const people = [
+  'work-crew', 'work-community', 'volunteering-community',
+  'hero-work-at-wefest', 'hero-volunteering', 'hero-contact-us', 'home-card-checklist',
+] satisfies PhotoPlacement[];
+
+const festival = [
+  'home-story-ranch-people', 'home-story-stage-wide', 'hero-camping',
+  'experience-east-village', 'experience-dancing', 'home-story-vip-people',
+  'home-story-ranch-wide', 'home-party-first-3',
+] satisfies PhotoPlacement[];
+
+export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = {
+  home: {title: 'Good Times at the Ranch', photos: festival},
+  'tickets-passes': {title: 'Find Your Spot in the Crowd', photos: tickets},
+  stay: {title: 'Make Yourself at Home', photos: camping},
+  camping: {title: 'Camping, Where the Fun happens', photos: camping},
+  'off-site-lodging': {title: 'Settle In Near the Ranch', photos: aroundTheRanch},
+  'getting-there': {title: 'On the Road to the Ranch', photos: aroundTheRanch},
+  'map-parking': {title: 'Get Your Bearings', photos: aroundTheRanch},
+  music: {title: 'Live from WE Fest', photos: music},
+  'festival-history': {title: 'Memories from the Main Stage', photos: music},
+  experience: {
+    title: 'Around the Ranch',
+    photos: ['experience-dancing', 'experience-lawn-games', 'experience-karaoke',
+      'experience-explore', 'experience-themes', 'experience-east-village', 'experience-east-village-card'],
+  },
+  'festival-info': {title: 'A Look Around WE Fest', photos: festival},
+  sponsors: {
+    title: 'Out and About with Our Partners',
+    photos: ['hero-sponsors', 'sponsors-invitation', 'experience-east-village-card',
+      'experience-dancing-card', 'experience-explore', 'home-story-vip-wide'],
+  },
+  'work-at-wefest': {title: 'Meet the People Behind WE Fest', photos: people},
+  volunteering: {title: 'The People Who Pitch In', photos: people},
+  'accessibility-information': {
+    title: 'Around the Festival Grounds',
+    photos: ['hero-accessibility-information', 'hero-map-parking', 'home-card-parking',
+      'music-ticket-callout', 'faqs-contact', 'home-story-stage-wide'],
+  },
+  'press-resources': {title: 'Scenes from WE Fest', photos: music},
+  'festival-app': {title: 'Take the Weekend with You', photos: festival},
+  faqs: {title: 'See What the Weekend Looks Like', photos: festival},
+  'wristband-activation': {
+    title: 'From the Gate to the Main Stage',
+    photos: ['hero-wristband-activation', 'wristband-entry', 'home-card-checklist',
+      'hero-festival-info', 'home-card-tickets', 'home-story-stage-wide'],
+  },
+  'contact-us': {title: 'See You at the Ranch', photos: people},
+};

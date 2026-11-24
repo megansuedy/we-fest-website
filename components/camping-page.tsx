@@ -2,7 +2,6 @@
 
 import {useState} from 'react';
 import {Accessibility, Check, ChevronDown, Crown, Droplets, Headphones, MapPin, Plug, Tent, Users, Waves} from 'lucide-react';
-import {CampingGallery} from '@/components/camping-gallery';
 import {CampingVideo} from '@/components/camping-video';
 import {CampgroundMap} from '@/components/campground-map';
 import {FestivalImage} from '@/components/festival-image';
@@ -114,8 +113,9 @@ export function CampingContent() {
                 return <li key={feature}><Icon aria-hidden="true"/>{campgroundFeatures[feature]}</li>;
               })}
             </ul>
+            <p className="wf-camp-profile-summary">{camp.summary}</p>
             <details className="wf-camp-profile-details">
-              <summary>Full description <ChevronDown aria-hidden="true"/></summary>
+              <summary>View the Details <ChevronDown aria-hidden="true"/></summary>
               <p>{camp.description}</p>
               {camp.id === 'accessible' && <a className="wf-inline-link" href="/accessibility-information">Accessibility details</a>}
             </details>
@@ -188,6 +188,5 @@ export function CampingContent() {
         </details>
       </div>
     </Section>
-    <CampingGallery/>
   </>;
 }

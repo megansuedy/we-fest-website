@@ -2,6 +2,7 @@
 
 import {useRef, useState} from 'react';
 import {ArrowDown, X} from 'lucide-react';
+import {Tooltip, TooltipContent, TooltipProvider, TooltipTrigger} from '@/components/ui/tooltip';
 import {campgrounds, officialCampgroundMap} from '@/lib/camping-page';
 
 const areas: Record<string, {shape: string; x: number; y: number; fill: string}> = {
@@ -11,7 +12,6 @@ const areas: Record<string, {shape: string; x: number; y: number; fill: string}>
   oatfield: {shape: 'M605 106 667 96 729 106 745 140 715 178 652 184 594 160 579 130Z', x: 660, y: 139, fill: '#f3cf8e'},
   blueox: {shape: 'M443 317 502 302 547 326 562 362 536 390 480 394 439 375 419 343Z', x: 483, y: 349, fill: '#add3ed'},
   viking: {shape: 'M718 179 756 167 803 170 826 191 818 222 784 235 741 223 709 200Z', x: 770, y: 199, fill: '#e2b8cf'},
-  accessible: {shape: 'M334 91h25v25h-25z M165 171h25v25h-25z', x: 346, y: 103, fill: '#375365'},
 };
 
 // Coordinates use the cropped official ranch map as the reference. Venue restroom
@@ -52,6 +52,8 @@ function MapSymbol({kind}: {kind: SymbolKind}) {
       : <path d={pictograms[kind]} transform="translate(-9 -9) scale(.75)"/>}
   </g>;
 }
+
+const accessibleCampingPopup = {x: 346, fill: '#375365'};
 
 const amenities: Partial<Record<SymbolKind, readonly (readonly [number, number])[]>> = {
   shower: [[103,157], [278,155], [293,296], [317,449], [518,188]],
@@ -109,13 +111,58 @@ function RanchLabels() {
   </g>;
 }
 
-function MapAmenities() {
-  return <g className="wf-camp-map-amenities" aria-hidden="true">
+type MarkerProps = {
+  x: number;
+  y: number;
+  kind: SymbolKind;
+  label?: string;
+  pressed?: boolean;
+  onActivate?: (marker: SVGGElement) => void;
+};
+
+function AmenityMarker({x, y, kind, label = symbolStyles[kind].label, pressed, onActivate}: MarkerProps) {
+  const [open, setOpen] = useState(false);
+
+  function activate(marker: SVGGElement) {
+    setOpen(true);
+    onActivate?.(marker);
+  }
+
+  return <Tooltip open={open} onOpenChange={setOpen}>
+    <TooltipTrigger asChild>
+      <g className="wf-camp-map-marker" transform={`translate(${x} ${y})`} role="button"
+        tabIndex={0} aria-label={label} aria-pressed={pressed}
+        onClick={event => {
+          event.preventDefault();
+          activate(event.currentTarget);
+        }}
+        onKeyDown={event => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            activate(event.currentTarget);
+          }
+        }}>
+        <circle className="wf-camp-map-marker-hit" r="14.5" fill="transparent"/>
+        <MapSymbol kind={kind}/>
+      </g>
+    </TooltipTrigger>
+    <TooltipContent className="wf-camp-map-tooltip" sideOffset={6} collisionPadding={12}>{label}</TooltipContent>
+  </Tooltip>;
+}
+
+function MapAmenities({accessibleSelected, onAccessibleCamping}: {
+  accessibleSelected: boolean;
+  onAccessibleCamping: (element: SVGGElement) => void;
+}) {
+  return <g className="wf-camp-map-amenities" aria-label="Map amenities" role="group">
     {Object.entries(amenities).flatMap(([kind, points]) => points.map(([x, y]) =>
-      <g key={kind + x + '-' + y} transform={`translate(${mapX(x)} ${mapY(y)})`}>
-        <MapSymbol kind={kind as SymbolKind}/>
-      </g>,
+      <AmenityMarker key={kind + x + '-' + y} x={mapX(x)} y={mapY(y)} kind={kind as SymbolKind}
+        label={kind === 'accessible' ? 'Accessible parking' : undefined}/>,
     ))}
+    <AmenityMarker x={365} y={131} kind="accessible" label="Accessible camping near Northwoods"
+      pressed={accessibleSelected} onActivate={onAccessibleCamping}/>
+    <AmenityMarker x={195} y={220} kind="accessible" label="Accessible camping near Lake Sallie"
+      pressed={accessibleSelected} onActivate={onAccessibleCamping}/>
   </g>;
 }
 
@@ -124,6 +171,7 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
   const [selected, setSelected] = useState('');
   const [hovered, setHovered] = useState('');
   const camp = campgrounds.find(item => item.id === (selected || hovered));
+  const popupArea = camp && (camp.id === 'accessible' ? accessibleCampingPopup : areas[camp.id]);
 
   function choose(id: string) {
     setSelected(id);
@@ -148,7 +196,7 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
         <div className="wf-camp-map-scroll" role="region" aria-label="Scrollable campground diagram" tabIndex={0}>
           <svg className="wf-camp-diagram-svg" viewBox="0 0 930 690" role="group" aria-label="Soo Pass Ranch camping areas">
             <RanchDiagram/>
-            {campgrounds.map(item => {
+            {campgrounds.filter(item => item.id !== 'accessible').map(item => {
               const {shape, x, y, fill} = areas[item.id];
               return <g key={item.id} ref={element => {
                 if (element) markers.current.set(item.id, element);
@@ -169,21 +217,21 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
                   }
                 }}>
                 <path d={shape} transform="translate(18 18) scale(1 1.095)"/>
-                {item.logo
-                  ? <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
-                  : <g className="wf-camp-map-amenities">
-                    <g transform="translate(365 131)"><MapSymbol kind="accessible"/></g>
-                    <g transform="translate(195 220)"><MapSymbol kind="accessible"/></g>
-                  </g>}
+                <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
               </g>;
             })}
             <RanchLabels/>
-            <MapAmenities/>
+            <TooltipProvider delayDuration={100}>
+              <MapAmenities accessibleSelected={selected === 'accessible'} onAccessibleCamping={element => {
+                markers.current.set('accessible', element);
+                choose(selected === 'accessible' ? '' : 'accessible');
+              }}/>
+            </TooltipProvider>
           </svg>
         </div>
-        {camp && <div className={'wf-seat-popup wf-camp-popup ' + (areas[camp.id].x > 450 ? 'left' : 'right') + (selected ? ' pinned' : '')} aria-live="polite">
+        {camp && popupArea && <div className={'wf-seat-popup wf-camp-popup ' + (popupArea.x > 450 ? 'left' : 'right') + (selected ? ' pinned' : '')} aria-live="polite">
           {selected && <button className="wf-seat-popup-close" type="button" aria-label="Close campground details" onClick={dismiss}><X aria-hidden="true"/></button>}
-          <span className="wf-seat-popup-swatch" style={{background: areas[camp.id].fill}}/>
+          <span className="wf-seat-popup-swatch" style={{background: popupArea.fill}}/>
           <h4>{camp.name}</h4>
           <p>{camp.detail}</p>
           <p>{camp.concerts}. {camp.power}.</p>
@@ -196,7 +244,7 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
             <svg viewBox="-15 -15 30 30" aria-hidden="true"><MapSymbol kind={kind}/></svg>{symbolStyles[kind].label}
           </li>)}
         </ul>
-        <p>Tap or select a campground for details. Locations are approximate. Restrooms are available in every campground.</p>
+        <p>Hover over or tap a map icon for its name. Select a campground for details. Locations are approximate. Restrooms are available in every campground.</p>
         <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>
       </div>
     </div>
