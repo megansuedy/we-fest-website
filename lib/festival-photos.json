@@ -1648,5 +1648,925 @@
     "width": 1920,
     "height": 1536,
     "sha256": "7d0ac6dfc4da38576f498138cd63a6d892aa0798e9c54c9b2ef54892fdf2099e"
+  },
+  "accessibility-information-hero-photo-01": {
+    "file": "library/accessibility-information-hero-photo-01.webp",
+    "alt": "Two festival crew members sit in a golf cart under the trees",
+    "id": "103yvWfvQLxlqK9n6W-H3UxL6-Vbj2x3i",
+    "filename": "Staff_Day3_Aly Goelzer_257A1582.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1131,
+    "sha256": "97202403908df39203449291a39b6c1950bd350de4b56583b41d6fffc69158fa"
+  },
+  "tickets-passes-gallery-photo-01": {
+    "file": "library/tickets-passes-gallery-photo-01.webp",
+    "alt": "Fans gather behind the front barricade at night",
+    "id": "1tjRxBpKb07-xCOgo8Eoe3HYQ1TVjG5qr",
+    "filename": "Fans_Day3_Aly Goelzer_257A4798.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 800,
+    "sha256": "0107f8288529f63824c921201f14347dda5635ce7ee86b1c7f774629ac336126"
+  },
+  "accessibility-information-hero-photo-02": {
+    "file": "library/accessibility-information-hero-photo-02.webp",
+    "alt": "A view of the Concert Bowl and Main Stage from a raised deck",
+    "id": "1rW37vr9xa30aRYDtjW8k8HDPii462NFQ",
+    "filename": "VIP_View_Fans_Day1_Aly Goelzer_257A6932.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1440,
+    "height": 960,
+    "sha256": "432ce7db99c74ccbc3846e63e0516c0ded8b88ca2030bce69c4d57bcc08808bf"
+  },
+  "faqs-hero-photo-01": {
+    "file": "library/faqs-hero-photo-01.webp",
+    "alt": "Guests walk past festival food trucks under the trees",
+    "id": "1aB8Gn3UkxVO1SeiK6dE5dEedGU5A9Tyr",
+    "filename": "Vendors_preparty_Aly Goelzer_257A5848.jpg",
+    "folder": "WEDNESDAY/Staff/Vendors",
+    "width": 1440,
+    "height": 883,
+    "sha256": "37eaac73a2c0aaedfc00c850eb5e5298df0c0283bb76f6d27813d6b038a691bd"
+  },
+  "camping-hero-photo-01": {
+    "file": "library/camping-hero-photo-01.webp",
+    "alt": "Tents pitched in a wooded campground at Soo Pass Ranch",
+    "id": "1xoxSHvFQOYiNZadsnquGBj2dVuJF4fpH",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1580.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1440,
+    "height": 960,
+    "sha256": "9a612b4cd973b98f841b8177ca4e5ef03f3c774629cd2f6cbf872d098f5a9f76"
+  },
+  "camping-gallery-photo-01": {
+    "file": "library/camping-gallery-photo-01.webp",
+    "alt": "A campsite with flags flanking a painted walkway",
+    "id": "1qUycb8hhiqV880PC7FPR_F_qytocWiXy",
+    "filename": "Campground_Day2_Aly Goelzer_257A8413.jpg",
+    "folder": "FRIDAY/PHOTO/Campground Contest",
+    "width": 1200,
+    "height": 800,
+    "sha256": "833a5d313b5218b279db8897b52b00cba374a570b200e91b5b9d13954b8701b0"
+  },
+  "stay-content-photo-01": {
+    "file": "library/stay-content-photo-01.webp",
+    "alt": "Campers and RVs line a grassy campground lane",
+    "id": "1bxo9VDaCFmCYhGibb6JURinYz9Ze1ZIS",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1452.jpg",
+    "folder": "SATURDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "d77d91a573ec990c916c001de624c772b7723a0a9fcabda33b8c9804f4d8d174"
+  },
+  "camping-hero-photo-02": {
+    "file": "library/camping-hero-photo-02.webp",
+    "alt": "Campers gather outside their RV",
+    "id": "1bQn1pTOFn1pxzuEq7XyjDKA3FfOkjoEn",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1529.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1440,
+    "height": 977,
+    "sha256": "b6948045214a61f26476bc6611758fcdf32d32a4a43dd7be7bab563c4629577c"
+  },
+  "camping-gallery-photo-02": {
+    "file": "library/camping-gallery-photo-02.webp",
+    "alt": "The Lake Sallie Campground sign among the trees",
+    "id": "1G15IrA8fSNGjM_4_0q3L7p5t7zhFjmZs",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8442.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 832,
+    "sha256": "feac9d9838206f38f58316a02af36cad40df9bf409d51006a4a51ad9d66f2ec9"
+  },
+  "camping-gallery-photo-03": {
+    "file": "library/camping-gallery-photo-03.webp",
+    "alt": "Festival campers greet a small cow beside their RVs",
+    "id": "1JUcnrdmXnogtFxBz59dT4Cr0S1BNevOl",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8542.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 800,
+    "sha256": "d07948a2f254e9d476fd19ca00cea63b53171f12c783875c034e9ac3fc491979"
+  },
+  "faqs-gallery-photo-01": {
+    "file": "library/faqs-gallery-photo-01.webp",
+    "alt": "Festivalgoers walk through the grounds after dark",
+    "id": "1nVKK4Byn_qq4rKkGiVR6LE2SHb1qx-yu",
+    "filename": "Fans_Day2_Aly Goelzer_257A0698.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 800,
+    "sha256": "ca238cd8682bf977698f45d319fa7e2de04d0fa058c1de53637f1ddf0b67e4f5"
+  },
+  "stay-content-photo-02": {
+    "file": "library/stay-content-photo-02.webp",
+    "alt": "Campers gather around a picnic table beneath the trees",
+    "id": "1NCd1OLwHUlGOkgqtXF-dw6nl1sB4Jxmo",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8840.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 800,
+    "sha256": "de5f2277cc105248f55b13a95feb5de3f99be18c5edd6a7937e3c811a92f088c"
+  },
+  "stay-hero-photo-01": {
+    "file": "library/stay-hero-photo-01.webp",
+    "alt": "Red party decorations on a campsite table",
+    "id": "1dOb8-vNjdyf0wtFwVHPeWkd-OW-6PMkA",
+    "filename": "CampgroundContest_Day2_Aly Goelzer_257A8253.jpg",
+    "folder": "FRIDAY/PHOTO/Campground Contest",
+    "width": 1440,
+    "height": 1046,
+    "sha256": "95fb7440add6dd1fe2e9ab760e66129a135514ebb5d45b7e7293451c17e72c14"
+  },
+  "camping-gallery-photo-04": {
+    "file": "library/camping-gallery-photo-04.webp",
+    "alt": "Campers gather beside a decorated vehicle",
+    "id": "1ja-GGTNf7RL3xKN2o8APtGWbnaHRF1NL",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8473.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 789,
+    "sha256": "3e8fcea152c28c98e1381db201b58acf4768a943637a266fa43a8d4d57d944a1"
+  },
+  "off-site-lodging-gallery-photo-01": {
+    "file": "library/off-site-lodging-gallery-photo-01.webp",
+    "alt": "Two friends pose beside a truck on the festival grounds",
+    "id": "1zvgna-R3ZDY-HVoRKH9zwfYwVCYwke88",
+    "filename": "Campgrounds_Fans_Day2_Aly Goelzer_257A9292.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 813,
+    "sha256": "b221a53804735355b76ac7439f424e6e549a0317d3a8fa536fb0c35596c50ae7"
+  },
+  "camping-gallery-photo-05": {
+    "file": "library/camping-gallery-photo-05.webp",
+    "alt": "Friends pose together beneath a campsite canopy",
+    "id": "1-FsfXNKKb9GqYwAqCF1NqWIjRRG1LYqc",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A9162.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 843,
+    "sha256": "0fe3b4de61c7600c1f51090e636a64d7c66a7de0a46362606af627e13fa574e0"
+  },
+  "off-site-lodging-gallery-photo-02": {
+    "file": "library/off-site-lodging-gallery-photo-02.webp",
+    "alt": "A group walks along a route through the campgrounds",
+    "id": "1AJWNt3g_GX06H-0mzeSTJXzstQ-Yk0WJ",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1448.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1200,
+    "height": 800,
+    "sha256": "f0f529e98c44d6f53ed5b8ce2a582345d53005cccb79e50dfb9b5b74453fa3e3"
+  },
+  "camping-gallery-photo-06": {
+    "file": "library/camping-gallery-photo-06.webp",
+    "alt": "Campers pose in a blue pool beside an RV",
+    "id": "1PB3jorq2XTVEdtU4J3ztrLuMkfAzlGWl",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1665.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1200,
+    "height": 800,
+    "sha256": "d825b7f7690cfd54c1965bc48900afb2099a38ec02fef81a7a6ad725c9046864"
+  },
+  "camping-gallery-photo-07": {
+    "file": "library/camping-gallery-photo-07.webp",
+    "alt": "Campers gather beside a Pabst Blue Ribbon campsite display",
+    "id": "1N6hdSwJuGHyK-t_x9t6iaATScb7CFcW9",
+    "filename": "Campground_Day2_Aly Goelzer_257A8295.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 778,
+    "sha256": "23945535e04ca724e668075da90309d05edc2e9e91b0af1897cbf368520d39ae"
+  },
+  "camping-gallery-photo-08": {
+    "file": "library/camping-gallery-photo-08.webp",
+    "alt": "Friends relax in camping chairs under a canopy",
+    "id": "1UETq23_oSmpIlUNxMUmadVyXo0fZc723",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1720.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1200,
+    "height": 800,
+    "sha256": "7c4d08eb8363a85bfd2400a64d4b99a646f3af90e549807c847e1a44bc43f9a2"
+  },
+  "camping-gallery-photo-09": {
+    "file": "library/camping-gallery-photo-09.webp",
+    "alt": "A camper tosses a ball above an open field of RVs",
+    "id": "1wlLydjyp_pB9pLXrstPxaMxkv7mELPMT",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A9241.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 802,
+    "sha256": "78cf4b944d9ab0ff677ebe0ca71ef1ece635bd04f9a864c2a2f151a558e91cb3"
+  },
+  "work-at-wefest-hero-photo-01": {
+    "file": "library/work-at-wefest-hero-photo-01.webp",
+    "alt": "Two festival crew members talk beside rows of seats",
+    "id": "1DcQNLWG-hNa0q_ObvLvloyd-ZAcx3RSP",
+    "filename": "Staff_Day3_Aly Goelzer_A58I2802.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "bd10c9ab9721613e388ab48f0f552b2b113cf69b7ee86305bbcebb9c905b06e5"
+  },
+  "contact-us-gallery-photo-01": {
+    "file": "library/contact-us-gallery-photo-01.webp",
+    "alt": "Four WE Fest crew members stand together under a tent",
+    "id": "17psPH7Qaz-ApVzipmUXKp1M6jiTLqO61",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3914.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 796,
+    "sha256": "a3bbe6ffd10be6b9c09776304434027928d09282d5c9b4504240fefb09e69600"
+  },
+  "volunteering-hero-photo-01": {
+    "file": "library/volunteering-hero-photo-01.webp",
+    "alt": "A staff member pours a drink for a festival guest",
+    "id": "1GKolPD9vtQFl7-o5uIECMV9lvvUwgSho",
+    "filename": "Staff_preparty_Aly Goelzer_257A5771.jpg",
+    "folder": "WEDNESDAY/Staff/Vendors",
+    "width": 1440,
+    "height": 918,
+    "sha256": "39a1a9bc2b2441ae7390b203c7af3d593c84cf9f5e949e54cffb4cbe741b4024"
+  },
+  "work-at-wefest-hero-photo-02": {
+    "file": "library/work-at-wefest-hero-photo-02.webp",
+    "alt": "A festival staff member helps a guest at a concession register",
+    "id": "13dUOj6CMVr0M72_Rrd6YJx1AMuK_iBr-",
+    "filename": "Staff_Day2_Aly Goelzer_257A0602.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 987,
+    "sha256": "459245ee2d0306c69eb1e777a71ea51b0d417d898dc117cff1230fd1863f1752"
+  },
+  "contact-us-gallery-photo-02": {
+    "file": "library/contact-us-gallery-photo-02.webp",
+    "alt": "A festival staff member helps a guest at a counter",
+    "id": "1hfvch37dt1f8mhA8krBY9KvGIuVQ9mOS",
+    "filename": "Staff_Day1_Aly Goelzer_257A7102.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 1006,
+    "sha256": "ca4d64cf4544781cde67ef0537cd0c417e51528e71bf35d5f463e28438c4d831"
+  },
+  "contact-us-gallery-photo-03": {
+    "file": "library/contact-us-gallery-photo-03.webp",
+    "alt": "A security staff member in a red vest stands by the concert grounds",
+    "id": "1tlsHVzfquKlrX6YZbtD2TCZDcUDIbtEU",
+    "filename": "Staff_Day3_Aly Goelzer_257A3350.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 917,
+    "sha256": "c178c22deaa8391523e110e54264ec17d9e9712ee7272d9d59c149cf6395f4ca"
+  },
+  "contact-us-gallery-photo-04": {
+    "file": "library/contact-us-gallery-photo-04.webp",
+    "alt": "Two staff members work behind sound equipment",
+    "id": "1-hhRHwmOPAAZE83wj9r2_OZ5At-KQn45",
+    "filename": "DJ_WEBAR_Day2_Aly Goelzer_257A0572.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 800,
+    "sha256": "dba9468597fc7b2c58206aedd54eebb043fca07f16dbbde04296ae1bfa6bc0c9"
+  },
+  "contact-us-gallery-photo-05": {
+    "file": "library/contact-us-gallery-photo-05.webp",
+    "alt": "A festival crew member adjusts equipment beside the stage",
+    "id": "17EbrN8YE2Vvd8E8qKNmBxxMI_7hrN5jN",
+    "filename": "EmCee_Day1_Aly Goelzer_A58I8331.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 748,
+    "sha256": "0d2735fa6c3b2a8c6d54cd0c16a7a7e5d5c42ecd4a3cc4d59ac569059648b4ea"
+  },
+  "stay-gallery-photo-01": {
+    "file": "library/stay-gallery-photo-01.webp",
+    "alt": "Friends wave from a shaded campground",
+    "id": "1VQCuuPJ7WNE3D9uS1MVabjtDqSHOk9io",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1600.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1200,
+    "height": 821,
+    "sha256": "b202cb425707d35ba6909543dd4c070ba2c9136b3f0ee1a9b46083f85f60bb6d"
+  },
+  "privacy-policy-hero-photo-01": {
+    "file": "library/privacy-policy-hero-photo-01.webp",
+    "alt": "Visitors line up at a festival concession building",
+    "id": "1WhmqAbA92_CzSnFxT7unBkSskQDi5saJ",
+    "filename": "Bowl LOCATIONS_Day1_Aly Goelzer_257A7098.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "16e17ca8d209fee1b241ddaec8ec59fddb8df55bb584de876b2b70eddde327da"
+  },
+  "contact-us-gallery-photo-06": {
+    "file": "library/contact-us-gallery-photo-06.webp",
+    "alt": "Several members of the festival crew pose at a concession tent",
+    "id": "11yOKhTqotrwgVmV5Q7jl4uUeLW_zc36S",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3284.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 824,
+    "sha256": "8d97475c617c5b079e076b26756c723de54283a947ed62cc5650eba388214d45"
+  },
+  "festival-info-hero-photo-01": {
+    "file": "library/festival-info-hero-photo-01.webp",
+    "alt": "Fans pass the WE Bar on a wide walkway",
+    "id": "1-Yz-ZEnWw14Wqwgghdgl0tNf8ayWY35W",
+    "filename": "Places_Vendors_Day1_Aly Goelzer_257A7160.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "5c8c7f707bbaf110a84d983cdcfca62f341353d73782ad8be434f08e6c31b746"
+  },
+  "wristband-activation-hero-photo-01": {
+    "file": "library/wristband-activation-hero-photo-01.webp",
+    "alt": "A crew member drives a service truck on the festival grounds",
+    "id": "1QTkZha0dDCQSDlwv0VVIWLzQ6LdhV9KR",
+    "filename": "Staff_Day3_Aly Goelzer_257A1917.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "ef0da0cc3f918000def266a458248b8b8836593831dbc3289b1ee1ba78b10d88"
+  },
+  "contact-us-gallery-photo-07": {
+    "file": "library/contact-us-gallery-photo-07.webp",
+    "alt": "A staff member smiles behind the Neon Saloon counter",
+    "id": "1yng1hnLZjqBsEaHeyctsDA4INTWacqHK",
+    "filename": "NeonSaloon_STAFF_Day1_Aly Goelzer_257A6453.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 786,
+    "sha256": "7f367ce7db3d9555ea64d3d8fe82a9704e781967603e8a2c4b4348c3a7115eaf"
+  },
+  "off-site-lodging-gallery-photo-03": {
+    "file": "library/off-site-lodging-gallery-photo-03.webp",
+    "alt": "A festival shop displays hats and other clothing",
+    "id": "1Z95RceVFaOPspZ_T94FfuARsYSnKwJO4",
+    "filename": "Bowl LOCATIONS_Day1_Aly Goelzer_257A7093.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "f4a8052a897eab0c5b2029839c9cc2fdc887124e4837db1788458cc6b48a806e"
+  },
+  "wristband-activation-gallery-photo-01": {
+    "file": "library/wristband-activation-gallery-photo-01.webp",
+    "alt": "A fan takes a selfie with a festival crew member near the stage",
+    "id": "1d-HCWPMHNO7ZXu3eo1kaDZZp2jge-j5b",
+    "filename": "Staff_Day3_Aly Goelzer_257A3095.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 770,
+    "sha256": "d2ac2266aaafafae37eb08ac9807f43653bdfbd3ea442cd384aee58c6a786a9d"
+  },
+  "privacy-policy-hero-photo-02": {
+    "file": "library/privacy-policy-hero-photo-02.webp",
+    "alt": "A festival tent displays tables and signs",
+    "id": "1tx2R2RV-cWj70RF8O8OJvoQVyg7rEiH_",
+    "filename": "Bowl LOCATIONS_Day1_Aly Goelzer_257A7469.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 861,
+    "sha256": "c89597aa7542fc3becbf7117fbc36ab2c0005ba68b7b29fa710070726fc36c69"
+  },
+  "map-parking-gallery-photo-01": {
+    "file": "library/map-parking-gallery-photo-01.webp",
+    "alt": "People approach the marked West Gate entrance",
+    "id": "12WUpF0HTP1IAi0yqGbVSGLt8AG9Lj3rf",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6349.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "28e973be6c9e490ed042486786645beaa6d6099142b7f17d1050836c38204ee2"
+  },
+  "design-system-hero-photo-01": {
+    "file": "library/design-system-hero-photo-01.webp",
+    "alt": "Two festival booths glow in the evening",
+    "id": "1WNzAPXLNEDrTmG5jXtlZO3ruBSRzYNHY",
+    "filename": "Bowl LOCATIONS_Day1_Aly Goelzer_257A7536.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "8cd919639d08710dd6b6f1b0a0a69ff81c2064d2b4b0a4f214a58e03607f6ef5"
+  },
+  "festival-info-hero-photo-02": {
+    "file": "library/festival-info-hero-photo-02.webp",
+    "alt": "Festivalgoers walk past a wooden gathering space",
+    "id": "12nmZS-Y3yAxto50BWahUBYtkHNivFpXu",
+    "filename": "Bowl LOCATIONS_Day1_Aly Goelzer_257A7319.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 887,
+    "sha256": "a6739c08bbd3af9a5935a1fdf13d81e0f71807a6a95f0fc02212c6683132896a"
+  },
+  "stay-gallery-photo-02": {
+    "file": "library/stay-gallery-photo-02.webp",
+    "alt": "Festival visitors gather at long tables under a roof",
+    "id": "15mcN4Au7PX3cyntFkjdaL-EqdNlzl8nU",
+    "filename": "NeonSaloon_Karaoke_Fans_Day1_Aly Goelzer_257A6459.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 948,
+    "sha256": "8a79882bcd6da782af8c470ec79dd82550e25baf9b05c3b8696111693dac79f6"
+  },
+  "faqs-gallery-photo-02": {
+    "file": "library/faqs-gallery-photo-02.webp",
+    "alt": "A group of fans waves near the front of the crowd",
+    "id": "1wCXbiBPHS3WTOBgQv6Ns8MXD3A04X8f0",
+    "filename": "Fans_Day1_Aly Goelzer_257A7799.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 768,
+    "sha256": "cd5f73db1ba5afd0c388d5faf519e3236fb76282efd6ca5b505bdf7002ab1a5b"
+  },
+  "faqs-gallery-photo-03": {
+    "file": "library/faqs-gallery-photo-03.webp",
+    "alt": "Two people high-five at the Neon Saloon",
+    "id": "1nW43Q-gp0mjXJuKmZ9ue1Zt8e5mGVyIb",
+    "filename": "Karaoke_Day1_Aly Goelzer_A58I8279.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 910,
+    "sha256": "ab380c028610050d1cf759c02cb1d67b898f3812500af2c04f29b7d2c4a643f9"
+  },
+  "music-hero-photo-01": {
+    "file": "library/music-hero-photo-01.webp",
+    "alt": "A singer performs under purple stage lights",
+    "id": "1mEnfyNi0DlyEgSGd4VVgESzoT3LvVQM0",
+    "filename": "AD4I2315.jpg",
+    "folder": "FRIDAY/PHOTO/Thomas Rhett",
+    "width": 1440,
+    "height": 1152,
+    "sha256": "3d50b8404bd13429462df77b0394092cea61e29aa81560076fe8af7d60b3c786"
+  },
+  "press-resources-hero-photo-01": {
+    "file": "library/press-resources-hero-photo-01.webp",
+    "alt": "A guitarist walks along the runway past the crowd at night",
+    "id": "1siM5L4EXa6S46nnbOjqOdEWRPmDcxzty",
+    "filename": "A58I0067.jpeg",
+    "folder": "THURSDAY/PHOTO/Lainey Wilson/APPROVED",
+    "width": 1440,
+    "height": 960,
+    "sha256": "a398f028985f4b844f6dbad400fbba296590596bc6986d1c2bc7f76665d66be0"
+  },
+  "faqs-gallery-photo-04": {
+    "file": "library/faqs-gallery-photo-04.webp",
+    "alt": "A crowd gathers among the trees at Soo Pass Ranch",
+    "id": "1rATsXBsbJ2B9g_nHKjALprKChlF_mXfg",
+    "filename": "Fans_preparty_Aly Goelzer_257A5431.jpg",
+    "folder": "WEDNESDAY/Fans/Crowds",
+    "width": 1200,
+    "height": 750,
+    "sha256": "a530d6f64258ec55096273704c052356e99c7e22ce7ba6dfd62dd1c4b608ae85"
+  },
+  "map-parking-gallery-photo-02": {
+    "file": "library/map-parking-gallery-photo-02.webp",
+    "alt": "An open patio overlooks the Main Stage",
+    "id": "1pem-2VAqROX8j5gWDyTwsd05ls9qi0aI",
+    "filename": "Fans_CountryClub_VIP_Day3_Aly Goelzer_257A3996.jpg",
+    "folder": "SATURDAY/PHOTO/Premium Areas/Country Club",
+    "width": 1200,
+    "height": 800,
+    "sha256": "bab38e58217f24dcc65d744ed6848c802c17ca88963d0201e4e0faefe0840689"
+  },
+  "press-resources-gallery-photo-01": {
+    "file": "library/press-resources-gallery-photo-01.webp",
+    "alt": "A performer raises her arms in front of a large stage screen",
+    "id": "1jqUM_pGZpLS1x2FrV_YGMnk2IkQI_k-C",
+    "filename": "MaggieAntone_Day1_Aly Goelzer_A58I8227.jpg",
+    "folder": "THURSDAY/PHOTO/Maggie Antone (2)",
+    "width": 1200,
+    "height": 800,
+    "sha256": "3ac39df4b24e5f419bb86b0ce1d05a9c547e0520220bd6ff57a5e216d45aee26"
+  },
+  "stay-gallery-photo-03": {
+    "file": "library/stay-gallery-photo-03.webp",
+    "alt": "A crowd gathers at a campground foam party",
+    "id": "1QROYrBnMRHG7Un1Mv_TFcIEy6zNXcc3c",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8771.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 758,
+    "sha256": "dc617ed0c2cb69094fb8f6f2ac0fab3d76bce084b610b3ec3bc04b8d83ef98bc"
+  },
+  "tickets-passes-gallery-photo-02": {
+    "file": "library/tickets-passes-gallery-photo-02.webp",
+    "alt": "A guitar player performs under red stage lighting",
+    "id": "1wek-BZWQXCIFYJSXGb_A-r20kd9awbQC",
+    "filename": "AD4I3586.jpg",
+    "folder": "SATURDAY/PHOTO/Brooks & Dunn",
+    "width": 1200,
+    "height": 960,
+    "sha256": "3709f550562e4e8280a4dfefa2a3cd1f68eb4b0379ee275c34a05e325332bc5b"
+  },
+  "wristband-activation-gallery-photo-02": {
+    "file": "library/wristband-activation-gallery-photo-02.webp",
+    "alt": "A musician sings into a microphone while playing guitar",
+    "id": "1t3GL2PcPkYo-ngQYxh10_62oT1gXH6Up",
+    "filename": "The Kruse Brothers WeFest 2026 (4 of 1).jpg",
+    "folder": "WEDNESDAY/Kruse Brothers",
+    "width": 1200,
+    "height": 800,
+    "sha256": "9b5dc26d42e691a390affef45a438fe76e9fc681281927562af8bfc6ad96b2ff"
+  },
+  "map-parking-gallery-photo-03": {
+    "file": "library/map-parking-gallery-photo-03.webp",
+    "alt": "Festivalgoers gather outside the WE Bar",
+    "id": "1_HApfn0LY1XGpJEXkdHddcR-1ksL3UXX",
+    "filename": "Places_WEBAR_Day1_Aly Goelzer_257A7481.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "f9e9706f1fe944e4d1438b4f4316f797ded1157a3f8be15dce952b69400cfbc1"
+  },
+  "faqs-gallery-photo-05": {
+    "file": "library/faqs-gallery-photo-05.webp",
+    "alt": "Fans relax together in a festival lounge",
+    "id": "13Is28C9JWhcUkOX74NBdnyQDez4vlK4G",
+    "filename": "AD4I3284.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 800,
+    "sha256": "1eb8b9e2b7e77d48249c948628bc6a4fc52562b5b17999894e198511ef008044"
+  },
+  "faqs-gallery-photo-06": {
+    "file": "library/faqs-gallery-photo-06.webp",
+    "alt": "A clothing stall beneath a white tent",
+    "id": "1owvUljDKfdcRG7CuV0rMa50e7rgd_BS1",
+    "filename": "Bowl LOCATIONS_Day1_Aly Goelzer_257A7517.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "ea9e287297f14177db7ef0b3c492b199f5448ad35c1448f3dd601e5e844c8ea0"
+  },
+  "map-parking-gallery-photo-04": {
+    "file": "library/map-parking-gallery-photo-04.webp",
+    "alt": "Guests pass the WE Bar on a sunny afternoon",
+    "id": "1Eb4K3pB8VKRU6sydRuc_66PEJ2SD8puU",
+    "filename": "Places_WEBAR_Day1_Aly Goelzer_257A7503.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "3f87bdbab89ba891e37d29380ae2d0201c195b3ee185451da9a3655f1b7693b6"
+  },
+  "press-resources-gallery-photo-02": {
+    "file": "library/press-resources-gallery-photo-02.webp",
+    "alt": "A guitarist plays on a dark stage",
+    "id": "1puFqg5jeTLNv9lyMiqKI8F_3TVMVKs2Q",
+    "filename": "AD4I3629.jpg",
+    "folder": "SATURDAY/PHOTO/Brooks & Dunn",
+    "width": 1200,
+    "height": 960,
+    "sha256": "9c7e1bfde5117795cafca62ed007826409d2cd016dc82e7d874abf4de8f059dd"
+  },
+  "faqs-gallery-photo-07": {
+    "file": "library/faqs-gallery-photo-07.webp",
+    "alt": "Friends cheer together at a campsite",
+    "id": "1gQxSUaIiAXE10RkIZ1y1WhayO7vmunIE",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A2069.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1200,
+    "height": 800,
+    "sha256": "6a4df0853dc4a986377e96b777c659073babca60fb4ad0564bdc32d4df233c16"
+  },
+  "stay-gallery-photo-04": {
+    "file": "library/stay-gallery-photo-04.webp",
+    "alt": "Friends pose under a campsite canopy",
+    "id": "1FLFhtbAca7YL2WUgEujbXWUPUlOhprCw",
+    "filename": "Campgrounds_Day2_Aly Goelzer_257A8600.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 804,
+    "sha256": "aeebf4bbba00a5cfdd110380c6ad8f6e3ff7184f2c4b902b072cb52bcf8e7653"
+  },
+  "festival-app-hero-photo-01": {
+    "file": "library/festival-app-hero-photo-01.webp",
+    "alt": "A guitarist performs under warm Main Stage lights",
+    "id": "1KwbAW7m_uJQo_jRkCCHHVx_Gj9y4aMCA",
+    "filename": "FlatlandCavalry_Day1_Aly Goelzer_A58I9349.jpg",
+    "folder": "THURSDAY/PHOTO/Flatland Cavalry",
+    "width": 1440,
+    "height": 960,
+    "sha256": "054d9b3ca017a73f28dc3de1b201ac2c61ac70b360c9737bf155cca8a0f526c2"
+  },
+  "press-resources-gallery-photo-03": {
+    "file": "library/press-resources-gallery-photo-03.webp",
+    "alt": "The Main Stage glows with a yellow backdrop",
+    "id": "1APdHU_GFMbC9tOc9CS6HTfAHbeOjBjRw",
+    "filename": "FlatlandCavalry_Day1_Aly Goelzer_257A7660.jpg",
+    "folder": "THURSDAY/PHOTO/Flatland Cavalry",
+    "width": 1200,
+    "height": 764,
+    "sha256": "a452debadf9fa328dfbebdbd12f721429bdef63a84c2fbf94e6d03cde0be94cf"
+  },
+  "festival-app-hero-photo-02": {
+    "file": "library/festival-app-hero-photo-02.webp",
+    "alt": "Two friends smile at the barricade during a show",
+    "id": "1M4NxXpb5UlY3XeFwc0KN2NVgYb50vAGQ",
+    "filename": "Fans_Day2_Aly Goelzer_257A0922.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1440,
+    "height": 1018,
+    "sha256": "f0a716517d53fae467bf402be664f15419d383f6934748b65ea64710933247db"
+  },
+  "tickets-passes-gallery-photo-03": {
+    "file": "library/tickets-passes-gallery-photo-03.webp",
+    "alt": "A fan holds a cowboy hat in the air during a show",
+    "id": "19U2QzqGF0RpT_GeFxyxIEqNUlwkIlx4v",
+    "filename": "Fans_Day3_Aly Goelzer_A58I1985.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 543,
+    "sha256": "37319fee3c2ea6a5c6677a46fbe3e8f0f368403aab818e204c83f99dbf084366"
+  },
+  "wristband-activation-gallery-photo-03": {
+    "file": "library/wristband-activation-gallery-photo-03.webp",
+    "alt": "A festival concession stand along a grassy walkway",
+    "id": "1Ri5Zpw6ZMujIMxagg_fLJcP6lpjJ-Ilk",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7935.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "a475f6b8f0d81b18be017a892eea46d0029def84505b5245c703f979babc16b2"
+  },
+  "stay-gallery-photo-05": {
+    "file": "library/stay-gallery-photo-05.webp",
+    "alt": "Red, white, and blue decorations fill a campsite tent",
+    "id": "15mdZ7I7Gw3X1HWt6nRVx-VB57glBN86b",
+    "filename": "CampgroundContest_Day2_Aly Goelzer_257A8264.jpg",
+    "folder": "FRIDAY/PHOTO/Campground Contest",
+    "width": 1200,
+    "height": 800,
+    "sha256": "2b2f55cbcd80eabb81c0861b0f19d7397e03060233da3a702b06f5b7f8fdfb53"
+  },
+  "stay-gallery-photo-06": {
+    "file": "library/stay-gallery-photo-06.webp",
+    "alt": "Campers display their decorated campsite table",
+    "id": "1yf8S1OiIryCl9b9R8dMmxJivukvnhI8u",
+    "filename": "Fans_Campground_Day3_Aly Goelzer_257A1479.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1200,
+    "height": 745,
+    "sha256": "9e6631e1d4ea18c193ab23ae98eb1edd9e56322dd828cfb27489514e60a16cad"
+  },
+  "tickets-passes-hero-photo-01": {
+    "file": "library/tickets-passes-hero-photo-01.webp",
+    "alt": "Concertgoers cheer near the front of the crowd",
+    "id": "1vJsH6bUjhw7VA4SuMCIcjqeDaWNTo9OX",
+    "filename": "Fans_Day3_Aly Goelzer_A58I2668.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1440,
+    "height": 960,
+    "sha256": "ca60303205e589407d22d6f8256a74436686551ad721107025df3d2a2d8796ee"
+  },
+  "tickets-passes-gallery-photo-04": {
+    "file": "library/tickets-passes-gallery-photo-04.webp",
+    "alt": "A performer sings on a runway beside the crowd",
+    "id": "1QyAS5IvobJvNLYdZm1eASW4c8ruQQMb9",
+    "filename": "AD4I0143.jpg",
+    "folder": "THURSDAY/PHOTO/Maggie Antone (2)",
+    "width": 1200,
+    "height": 960,
+    "sha256": "5df21405897a4842c817f4ae5904996548ad97f0458ec1f6ffa2f38c565aeac8"
+  },
+  "wristband-activation-gallery-photo-04": {
+    "file": "library/wristband-activation-gallery-photo-04.webp",
+    "alt": "A group of fans waves from the Concert Bowl",
+    "id": "1O1dxtdYNZxK6RWMck4vyL6itgP8m-EqC",
+    "filename": "Fans_Day3_Aly Goelzer_257A4614.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 845,
+    "sha256": "da12108ed3cf73a1e45caa844019d6d53b4698dae266443a5197df7ba6f914a6"
+  },
+  "off-site-lodging-gallery-photo-04": {
+    "file": "library/off-site-lodging-gallery-photo-04.webp",
+    "alt": "Guests walk between festival tents and service buildings",
+    "id": "1wQi5Xwth35QhijV-_ct0HRIUN06e5Pvt",
+    "filename": "Staff_Day2_Aly Goelzer_257A0170.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1200,
+    "height": 800,
+    "sha256": "dd618eda2361fc4feead3df1fe69efb88652280327acebc38c51c37b12515e96"
+  },
+  "music-hero-photo-02": {
+    "file": "library/music-hero-photo-02.webp",
+    "alt": "A fiddle player performs under stage lights",
+    "id": "1gES-lgSnRKrRMxUtfPF7xFvsSGXqAXv-",
+    "filename": "Shenandoah WeFest 2026 (2 of 1).jpg",
+    "folder": "SATURDAY/PHOTO/Shenandoah",
+    "width": 1440,
+    "height": 960,
+    "sha256": "fc0327660dd5cd6775c27046af6059c314343fa6d2db4a25692150679b3e84e0"
+  },
+  "press-resources-gallery-photo-04": {
+    "file": "library/press-resources-gallery-photo-04.webp",
+    "alt": "A guitarist in a tan hat performs on the Main Stage",
+    "id": "1awTF-NpBWBUra5PCHJIYHEYVQqJ3QnuO",
+    "filename": "AD4I0327.jpg",
+    "folder": "THURSDAY/PHOTO/Randy Houser",
+    "width": 1200,
+    "height": 960,
+    "sha256": "2a4c56b17965f0f1bb3a0a0d789c54aee6434d4b99a4a7990a5bd309b41b3045"
+  },
+  "map-parking-hero-photo-01": {
+    "file": "library/map-parking-hero-photo-01.webp",
+    "alt": "A wide view of the Concert Bowl and the Main Stage",
+    "id": "1LVA29sGjG--gxusM1Pg-FrdcNEurMKwD",
+    "filename": "VIP_View_Fans_Day1_Aly Goelzer_257A6915.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1440,
+    "height": 960,
+    "sha256": "54f106d8a19c322231831d4b75f909f00453735b1019aaf54f044371926d647a"
+  },
+  "map-parking-hero-photo-02": {
+    "file": "library/map-parking-hero-photo-02.webp",
+    "alt": "A band plays under blue stage lights",
+    "id": "1If_yCe56Lzgk0Jq1Nvl7ZBtIHlBj30gq",
+    "filename": "Fans_Day3_Aly Goelzer_257A4400.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1440,
+    "height": 960,
+    "sha256": "bf864a9be563c08e46b7459b344bb322d1e21585397fdb25ef1c18583a012315"
+  },
+  "press-resources-gallery-photo-05": {
+    "file": "library/press-resources-gallery-photo-05.webp",
+    "alt": "Two guitarists perform together",
+    "id": "1_EqaJBfpNGtp-hxiPu2UubXgFnmpI6Jw",
+    "filename": "FlatlandCavalry_Day1_Aly Goelzer_A58I9142.jpg",
+    "folder": "THURSDAY/PHOTO/Flatland Cavalry",
+    "width": 1200,
+    "height": 800,
+    "sha256": "c1e41ec000a308c8ad3ca03d13883220fe0deafe88a888ba61cd7e4d873f3981"
+  },
+  "map-parking-gallery-photo-05": {
+    "file": "library/map-parking-gallery-photo-05.webp",
+    "alt": "An unpaved campground entrance at Soo Pass Ranch",
+    "id": "1igD3DU0bbsDK2B_SlcF5N0ED3vMhYhAy",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1760.jpg",
+    "folder": "SATURDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 780,
+    "sha256": "a5ab5a32ad55d55894bda597fa2908d7c8ed6c0163061ca74c76ec91ae77516a"
+  },
+  "press-resources-gallery-photo-06": {
+    "file": "library/press-resources-gallery-photo-06.webp",
+    "alt": "A band plays in front of a colorful stage screen",
+    "id": "1WcTiScEZHzefzI4Wddt9w1A4X8HsKPD9",
+    "filename": "Brooks and Dunn WeFest 2026 (13 of 1).jpg",
+    "folder": "SATURDAY/PHOTO/Brooks & Dunn",
+    "width": 1200,
+    "height": 800,
+    "sha256": "7f93102ef1388b6ba7438711dc058ff4d66b33ed17c5be370ed406f5cb3f5edf"
+  },
+  "map-parking-gallery-photo-06": {
+    "file": "library/map-parking-gallery-photo-06.webp",
+    "alt": "The front of a festival building with an upper deck",
+    "id": "19Xh7J4HqdeoPo7XYV7aEoBtjoYizd4hr",
+    "filename": "PrancingPony_VIP_Fans_Day2_Aly Goelzer_257A9717.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 813,
+    "sha256": "ee50e0f77d95b76319b78913f96168d0990006b5675f380c6d7d200a41674dc5"
+  },
+  "off-site-lodging-hero-photo-01": {
+    "file": "library/off-site-lodging-hero-photo-01.webp",
+    "alt": "Guests gather at tables in a covered festival room",
+    "id": "1qWynzD0U0y_9k4A_HjBJBJsBfvTDKjvM",
+    "filename": "NeonSaloon_Karaoke_Fans_Day1_Aly Goelzer_257A6545.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 886,
+    "sha256": "ddc9fe540889400074be0d56066cafd6ba38dc3cc4f23a212631c1069e83b389"
+  },
+  "stay-hero-photo-02": {
+    "file": "library/stay-hero-photo-02.webp",
+    "alt": "Festival guests gather in a lit hospitality tent at night",
+    "id": "1YaOGHPqs-BdsuJROteelJbEouRktsB6Y",
+    "filename": "VIP_Places_Day1_Aly Goelzer_257A8086.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1440,
+    "height": 960,
+    "sha256": "49edc460d78f12391d28a3d4fe2d1129ddcae4e96caceb8bc4f5edc3d839abfc"
+  },
+  "off-site-lodging-gallery-photo-05": {
+    "file": "library/off-site-lodging-gallery-photo-05.webp",
+    "alt": "The Oatfield Campground sign beside a ranch road",
+    "id": "1kPNwyOrI4ygfJEVdVpyt8SNr2S9gYIwi",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1652.jpg",
+    "folder": "SATURDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "cc6aa5c2b5b430a7442ae36d4b15bed29b8d85a32e6f0d85092511e545cd2fb0"
+  },
+  "off-site-lodging-hero-photo-02": {
+    "file": "library/off-site-lodging-hero-photo-02.webp",
+    "alt": "Festival food trucks beneath an evening sky",
+    "id": "1uOgqw8RcriyuuSJRskS8SDpRf2XTG8Cu",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7919.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 1068,
+    "sha256": "01da4a134c00c6dcd0fa22e78aa01fc02e4121e4a77cfbe686bcb2a87d6b7730"
+  },
+  "press-resources-gallery-photo-07": {
+    "file": "library/press-resources-gallery-photo-07.webp",
+    "alt": "A singer stands beneath white spotlights",
+    "id": "1OhDm4nV7eI3LGd7vYK432pZyJEL7uO-p",
+    "filename": "AD4I2596.jpg",
+    "folder": "FRIDAY/PHOTO/Thomas Rhett",
+    "width": 1200,
+    "height": 960,
+    "sha256": "06f94e425fe2c13c3f09f6a351fa94a934a13f95bf3e25ea964aa55552617ffa"
+  },
+  "sponsors-hero-photo-01": {
+    "file": "library/sponsors-hero-photo-01.webp",
+    "alt": "Two booth staff members stand behind a display of bottles",
+    "id": "1ljyuO_8rq1Ei3VBcC_TPHrkeDprbt_99",
+    "filename": "Vendor_FiveRocks_Day2_Aly Goelzer_257A9439.jpg",
+    "folder": "FRIDAY/PHOTO/Sponsorship",
+    "width": 1440,
+    "height": 960,
+    "sha256": "6a0e909a9a5a201825af3555486bdd451ab41605de1b8777fc6d8133991b6e98"
+  },
+  "stay-gallery-photo-07": {
+    "file": "library/stay-gallery-photo-07.webp",
+    "alt": "Friends pose by their RV under a canopy",
+    "id": "1cJEN6NlCWQljS_FZzMXfOc6LafpC21H0",
+    "filename": "Campgrounds_Fans_Day2_Aly Goelzer_257A9221.jpg",
+    "folder": "FRIDAY/PHOTO/Campground",
+    "width": 1200,
+    "height": 798,
+    "sha256": "d624c7ec41a8cd197c9af46c3a92a87825ead582398b743cb020503bc9039944"
+  },
+  "tickets-passes-gallery-photo-05": {
+    "file": "library/tickets-passes-gallery-photo-05.webp",
+    "alt": "A musician plays to a crowd lined along the stage",
+    "id": "1X8A_aDmCgTuScTRI1D4H3RkIq7C6EFXz",
+    "filename": "AD4I9577.jpg",
+    "folder": "WEDNESDAY/Kruse Brothers",
+    "width": 1200,
+    "height": 960,
+    "sha256": "b58cb202310c0178a1d27699904567e46e0a5163ca1829b79d223c2e3f7bcdd6"
+  },
+  "tickets-passes-hero-photo-02": {
+    "file": "library/tickets-passes-hero-photo-02.webp",
+    "alt": "Concertgoers watch from the covered seating area",
+    "id": "1lI9Dd0dN4m9FhiwJMmEldSrwgE-mf5iu",
+    "filename": "Fans_VIP_Day3_Aly Goelzer_257A4196.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1440,
+    "height": 960,
+    "sha256": "1abdffb84e302461d24f3ed2510d46893c5b6c95aacf367ec6a66b4cd87e2b87"
+  },
+  "tickets-passes-gallery-photo-06": {
+    "file": "library/tickets-passes-gallery-photo-06.webp",
+    "alt": "Four friends pose together on the festival grounds at night",
+    "id": "1ro6_Z647N10IazX95xRKiSccxQEBAond",
+    "filename": "Fans_Day3_Aly Goelzer_257A4331.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1200,
+    "height": 800,
+    "sha256": "1ed1c1c560858242b9baea81679d975757e75f6f95011f6faf6eb21510e41f11"
+  },
+  "tickets-passes-gallery-photo-07": {
+    "file": "library/tickets-passes-gallery-photo-07.webp",
+    "alt": "Two festivalgoers look toward the Main Stage from a deck",
+    "id": "1LCZDhM6fIaOxMg9OKSdjK1VNFE93opig",
+    "filename": "VIP_View_Fans_Day1_Aly Goelzer_257A6920.jpg",
+    "folder": "THURSDAY/PHOTO/Premium Areas/VIP",
+    "width": 1200,
+    "height": 800,
+    "sha256": "c3c771898c0ea50caf74f3c4cdbc65d1f28b1e14f6aff8c913c75de9d4f813bb"
+  },
+  "wristband-activation-gallery-photo-05": {
+    "file": "library/wristband-activation-gallery-photo-05.webp",
+    "alt": "Two festivalgoers show their Pit Pass wristbands",
+    "id": "1EEHAYTjrNPIHVr4piGZbwJGuADgXq0L0",
+    "filename": "NicolettLaw_Day1_Aly Goelzer.jpg",
+    "folder": "THURSDAY/PHOTO/Sponsorship",
+    "width": 1200,
+    "height": 767,
+    "sha256": "462ea9340c073a782e692c79bf03c229aaddac1175a1328310a473d0e2f39ac0"
+  },
+  "wristband-activation-hero-photo-02": {
+    "file": "library/wristband-activation-hero-photo-02.webp",
+    "alt": "Crew members stand in the Concert Bowl during a show",
+    "id": "1tCOUxP161_y0E3aO1YHQrG0xQZesnhUn",
+    "filename": "Fans_Day3_Aly Goelzer_A58I2621.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "f110f88055e274887b5dca798ff8a815ac7f354d697ac288335110e944689c17"
+  },
+  "wristband-activation-gallery-photo-06": {
+    "file": "library/wristband-activation-gallery-photo-06.webp",
+    "alt": "Guests gather outside a festival concession building",
+    "id": "1EC8n8DIB8vtgc3exrWqMcnoBiwzajsnx",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7913.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1200,
+    "height": 800,
+    "sha256": "b7293f2814e5b0845be42a5aebd94ab4baa2f81665c20d19496b738f8b6ccab7"
   }
 }

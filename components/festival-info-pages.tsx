@@ -262,7 +262,7 @@ export function WristbandContent() {
 
     <Section id="wristband-payments" kicker="2026 payment policy for reference" title="Pay with your wristband.">
       <div className="wf-wristband-cash">
-        <h3>Cash will not be accepted at any vendors this year.</h3>
+        <h3>Vendors don’t accept cash.</h3>
         <p>Under the published 2026 policy, RFID cashiers inside the Concert Bowl could load cash onto your wristband and refund unused cash during the festival.</p>
         <p>For a refund, return to the tent where you loaded your wristband before 11 p.m. The final refund window listed in the guide was Sunday from 9 a.m. to noon at the Ranch House. Check with WE Fest for 2027 refund hours and locations.</p>
       </div>

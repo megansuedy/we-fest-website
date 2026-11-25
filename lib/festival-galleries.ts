@@ -4,30 +4,30 @@ type PhotoPlacement = Parameters<typeof festivalPhoto>[0];
 type Gallery = {title: string; photos: readonly PhotoPlacement[]};
 
 const camping = [
-  'stay-camping', 'hero-camping', 'getting-there-ranch', 'home-story-camp-wide',
-  'stay-ranch', 'home-card-camping', 'home-story-camp-people',
-  'home-party-second-2', 'experience-lawn-games', 'experience-themes',
+  'camping-gallery-photo-04', 'camping-gallery-photo-03', 'camping-gallery-photo-05', 'camping-gallery-photo-01',
+  'camping-gallery-photo-02', 'camping-gallery-photo-06', 'camping-gallery-photo-07',
+  'camping-gallery-photo-08', 'camping-gallery-photo-09', 'experience-themes',
 ] satisfies PhotoPlacement[];
 
 const music = [
-  'home-story-stage-wide', 'home-story-stage-artist', 'hero-press-resources',
-  'press-stage', 'hero-festival-history', 'home-story-ranch-wide', 'app-concert',
+  'press-resources-gallery-photo-01', 'press-resources-gallery-photo-04', 'press-resources-gallery-photo-07',
+  'press-resources-gallery-photo-06', 'press-resources-gallery-photo-05', 'press-resources-gallery-photo-02', 'press-resources-gallery-photo-03',
 ] satisfies PhotoPlacement[];
 
 const tickets = [
-  'home-card-tickets', 'tickets-group', 'music-ticket-callout', 'hero-tickets-passes',
-  'hero-vip-experience', 'home-party-first-4', 'home-story-stage-wide',
+  'tickets-passes-gallery-photo-04', 'tickets-passes-gallery-photo-06', 'tickets-passes-gallery-photo-01', 'tickets-passes-gallery-photo-05',
+  'tickets-passes-gallery-photo-07', 'tickets-passes-gallery-photo-03', 'tickets-passes-gallery-photo-02',
 ] satisfies PhotoPlacement[];
 
 const aroundTheRanch = [
-  'hero-getting-there', 'hero-map-parking', 'getting-there-ranch',
-  'home-card-parking', 'home-card-checklist', 'stay-lodging', 'stay-camping',
+  'hero-getting-there', 'hero-map-parking', 'off-site-lodging-gallery-photo-02',
+  'off-site-lodging-gallery-photo-04', 'off-site-lodging-gallery-photo-03', 'off-site-lodging-gallery-photo-05', 'off-site-lodging-gallery-photo-01',
 ] satisfies PhotoPlacement[];
 
 const festival = [
-  'home-story-ranch-people', 'home-story-stage-wide', 'hero-camping',
-  'experience-east-village', 'experience-dancing', 'home-story-vip-people',
-  'home-story-ranch-wide', 'home-party-first-3',
+  'faqs-gallery-photo-03', 'faqs-gallery-photo-04', 'faqs-gallery-photo-01',
+  'experience-east-village', 'faqs-gallery-photo-02', 'faqs-gallery-photo-05',
+  'faqs-gallery-photo-06', 'faqs-gallery-photo-07',
 ] satisfies PhotoPlacement[];
 
 export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = {
@@ -35,17 +35,17 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
   stay: {
     title: 'Make Yourself at Home',
     photos: [
-      'hero-volunteering', 'home-party-first-3', 'experience-east-village-card',
-      'experience-dancing-card', 'home-party-second-1', 'home-story-stage-wide',
-      'home-party-first-2', 'experience-explore',
+      'stay-gallery-photo-01', 'stay-gallery-photo-04', 'stay-gallery-photo-07',
+      'experience-dancing-card', 'stay-gallery-photo-06', 'stay-gallery-photo-03',
+      'stay-gallery-photo-05', 'stay-gallery-photo-02',
     ],
   },
   camping: {title: 'Camping, Where the Fun happens', photos: camping},
   'off-site-lodging': {title: 'Settle In Near the Ranch', photos: aroundTheRanch},
   'map-parking': {
     title: 'Find Your Way to WE Fest',
-    photos: ['hero-design-system', 'experience-east-village', 'press-stage',
-      'home-story-stage-wide', 'vip-gallery-stage-sunset', 'home-story-ranch-wide'],
+    photos: ['map-parking-gallery-photo-01', 'map-parking-gallery-photo-03', 'map-parking-gallery-photo-05',
+      'map-parking-gallery-photo-02', 'map-parking-gallery-photo-06', 'map-parking-gallery-photo-04'],
   },
   music: {
     title: 'Live from WE Fest',
@@ -146,14 +146,14 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
   faqs: {title: 'See What the Weekend Looks Like', photos: festival},
   'wristband-activation': {
     title: 'From the Gate to the Main Stage',
-    photos: ['hero-wristband-activation', 'wristband-entry', 'home-card-checklist',
-      'hero-festival-info', 'home-card-tickets', 'home-story-stage-wide'],
+    photos: ['wristband-activation-gallery-photo-05', 'wristband-activation-gallery-photo-06', 'wristband-activation-gallery-photo-01',
+      'wristband-activation-gallery-photo-03', 'wristband-activation-gallery-photo-04', 'wristband-activation-gallery-photo-02'],
   },
   'contact-us': {
     title: 'See You at the Ranch',
     photos: [
-      'work-crew', 'work-community', 'volunteering-community',
-      'hero-work-at-wefest', 'hero-volunteering', 'hero-contact-us', 'home-card-checklist',
+      'contact-us-gallery-photo-01', 'contact-us-gallery-photo-02', 'contact-us-gallery-photo-03',
+      'contact-us-gallery-photo-04', 'contact-us-gallery-photo-05', 'contact-us-gallery-photo-06', 'contact-us-gallery-photo-07',
     ],
   },
 };
