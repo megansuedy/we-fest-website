@@ -53,7 +53,12 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
     photos: ['hero-design-system', 'experience-east-village', 'press-stage',
       'home-story-stage-wide', 'vip-gallery-stage-sunset', 'home-story-ranch-wide'],
   },
-  music: {title: 'Live from WE Fest', photos: music},
+  music: {
+    title: 'Live from WE Fest',
+    photos: ['music-stage-performer', 'hero-press-resources', 'home-story-ranch-wide',
+      'press-stage', 'vip-hero-concert', 'hero-festival-history', 'app-concert',
+      'vip-gallery-stage-sunset', 'experience-karaoke', 'lodging-return', 'home-card-tickets'],
+  },
   'festival-history': {title: 'Memories from the Main Stage', photos: music},
   experience: {
     title: 'Around the Ranch',

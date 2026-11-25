@@ -868,5 +868,12 @@
     "width": 1920,
     "height": 1280,
     "sha256": "a1a06b22005aa29fccde3668e8e619cb623b72a0cf8d2dc2286ea3ef83b05136"
+  },
+  "music-stage-performer": {
+    "file": "performer.webp",
+    "alt": "A singer walks across the stage in front of a packed WE Fest crowd",
+    "width": 1100,
+    "height": 880,
+    "sha256": "20a53c77694328eb667e9298ef3de52888abef1e59965564d4304138f763ef16"
   }
 }
