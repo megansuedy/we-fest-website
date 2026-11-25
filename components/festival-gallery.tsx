@@ -60,7 +60,7 @@ function PhotoCarousel({slug, title, photos}: {
     };
   }, [api, paused]);
 
-  const className = slug === 'stay' ? 'wf-festival-gallery wf-stay-gallery' : 'wf-festival-gallery';
+  const className = `wf-festival-gallery wf-${slug}-gallery`;
 
   return <section ref={section} id={id} className={className} aria-labelledby={id + '-title'}>
     <Heading id={id + '-title'}>{title}</Heading>

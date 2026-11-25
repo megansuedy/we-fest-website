@@ -626,3 +626,25 @@
     padding-bottom: calc(var(--wf-footer-overlap) - 30px);
   }
 }
+
+.wf-press-credentials {
+  background: #306c77;
+  color: #fff;
+}
+
+.wf-press-credentials .wf-eyebrow {
+  color: inherit;
+}
+
+.wf-press-credentials-intro {
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.wf-press-credentials .wf-rounded-photo {
+  border: 2px solid #000;
+}
+
+.wf-press-credentials .wf-text-link:hover {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}

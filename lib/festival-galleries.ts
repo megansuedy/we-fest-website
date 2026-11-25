@@ -95,7 +95,14 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
       'music-ticket-callout', 'faqs-contact', 'home-story-stage-wide'],
   },
   'press-resources': {title: 'Scenes from WE Fest', photos: music},
-  'festival-app': {title: 'Take the Weekend with You', photos: festival},
+  'festival-app': {
+    title: 'Take the Weekend with You',
+    photos: [
+      'app-gallery-front-row', 'app-gallery-picnic', 'app-gallery-flyover',
+      'app-gallery-friends', 'app-gallery-night-crowd', 'app-gallery-evening',
+      'app-gallery-daytime',
+    ],
+  },
   faqs: {title: 'See What the Weekend Looks Like', photos: festival},
   'wristband-activation': {
     title: 'From the Gate to the Main Stage',
