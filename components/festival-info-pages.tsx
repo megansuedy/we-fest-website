@@ -17,7 +17,85 @@ export function WorkContent(){const page=data.pages['work-at-wefest'];return <><
 export function VolunteeringContent(){const page=data.pages.volunteering;return <><Section kicker="Good times with a greater purpose" title="The community behind the music." description="These organizations are featured in WE Fest's current Volunteer Spotlight. Get to know the people helping at the ranch."><div className="wf-volunteer-grid">{page.organizations.map(org=>{const photo=assets.volunteers.find(a=>a.name===org.name&&a.type==='volunteer-photo');const logo=assets.volunteers.find(a=>a.name===org.name&&a.type==='volunteer-logo');return <article key={org.name}>{photo?<img className="wf-volunteer-photo" src={photo.src} alt={org.name+' volunteers'} loading="lazy"/>:null}<div>{logo?<img className="wf-volunteer-logo" src={logo.src} alt={org.name} loading="lazy"/>:null}<h3>{org.name}</h3><p>{org.description}</p></div></article>})}</div><SourceNote href={page.source}/></Section><Section id="volunteer-interest" tone="gold"><div className="wf-split"><div><p className="wf-eyebrow">Bring your organization</p><h2>Do some good. Share the good times.</h2><p>Ask the WE Fest team about volunteer group opportunities through the official inquiry form. Choose “Volunteer Groups” so your question reaches the right team.</p><FestivalButton href="/contact-us?topic=Volunteer%20Groups">Ask about volunteering</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('volunteering-community')} loading="lazy"/></div><Note>Volunteer roles, group availability, and commitments are confirmed by WE Fest. There is no general 2027 volunteer registration link published on the pages reviewed.</Note></Section></>}
 export function PressContent(){const page=data.pages['press-resources'];return <><PageNav items={[["Media kit","media-kit"],["Photography & logos","media-assets"],["Credentials","credentials"]]}/><Section id="media-kit" kicker="Tell the WE Fest story" title="Your 2027 media kit." description="Official releases, artist information, and approved creative assets, all in one place."><div className="wf-download-list">{page.resources.map((r,i)=><a key={r.title} href={r.url} target="_blank" rel="noreferrer" id={i===2?'media-assets':undefined}><span className="wf-download-icon">{r.kind==='PDF'?<Download/>:<ArrowUpRight/>}</span><div><span>{r.kind}</span><h3>{r.title}</h3></div><ArrowUpRight/></a>)}</div></Section><Section id="credentials" tone="teal" className="wf-press-credentials"><div className="wf-split"><div><p className="wf-eyebrow">Come cover country heaven</p><h2>Media credentials.</h2><p className="wf-press-credentials-intro">Request media access for August 4–7, 2027 through the official WE Fest application. The form includes your outlet, coverage plans, requested credentials, and festival dates.</p><FestivalButton href="/contact-us?topic=Press">Ask about media access</FestivalButton><p className="wf-section-link"><a className="wf-text-link" href={page.mediaApplicationUrl} target="_blank" rel="noreferrer">Official media application<ArrowUpRight/></a></p></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('press-credentials-stage')} loading="lazy"/></div></Section></>}
 export function AppContent(){const page=data.pages['festival-app'];return <><Section id="download"><div className="wf-app-layout"><div className="wf-app-phone" aria-label="WE Fest app illustration"><div className="wf-phone-speaker"/><img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest"/><span>COUNTRY HEAVEN IN &apos;27</span><FestivalImage className="wf-phone-photo" photo={festivalPhoto('app-concert')}/><div><Music/><p>Music. Memories.<br/>Your festival weekend.</p></div></div><div><p className="wf-eyebrow">Official WE Fest App</p><h2>One more thing for your festival kit.</h2><FeatureList items={['Festival information and updates','Reminders as the weekend approaches','Mobile app for your device','A web version when you open it on desktop']}/><div className="wf-actions"><FestivalButton href="/#updates">Get festival updates</FestivalButton><a className="wf-text-link" href={page.appleAppStoreUrl} target="_blank" rel="noreferrer">Download for iPhone &amp; iPad<ArrowUpRight/></a><a className="wf-text-link" href={page.googlePlayUrl} target="_blank" rel="noreferrer">Download for Android<ArrowUpRight/></a></div></div></div></Section></>}
-export function WristbandContent(){return <><PageNav items={[["Activation updates","activation"],["How it works","activation-steps"],["Wristband FAQs","wristband-faqs"]]}/><Section id="activation" kicker="Get ready for the gate" title="Your weekend is on your wrist."><div className="wf-split"><div><p>Your wristband is your festival credential. Keep it safe, and wait until you&apos;re leaving for WE Fest before putting it on—it won&apos;t loosen once tightened.</p><Note>2027 activation is not open on the official page yet. Its current registration link is for 2026, so we haven&apos;t connected it to a 2027 activation button.</Note><FestivalButton href="/#updates">Get activation updates</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('wristband-entry')} loading="lazy"/></div></Section><Section id="activation-steps" tone="teal" kicker="When 2027 registration opens" title="A few steps to festival-ready."><div className="wf-steps">{[{title:'Find your Item ID',text:'Look for the eight-digit Item ID inside your wristband.'},{title:'Use the official registration',text:'Once the 2027 link is announced, enter your Item ID and follow the prompts.'},{title:'Follow your confirmation',text:'Any cashless payment enrollment is offered through the official registration flow. Use its confirmed instructions.'}].map((x,i)=><article key={x.title}><span>0{i+1}</span><h3>{x.title}</h3><p>{x.text}</p></article>)}</div></Section><Section id="wristband-faqs" kicker="Keep it safe" title="A little wristband know-how."><FAQList items={[{question:'When should I put it on?',answer:"Wait until you're leaving for the festival. The wristband cannot be loosened after tightening."},{question:'Can I register it for someone else?',answer:'The person attending should register their own wristband. The ticket owner handles any ticket transfer.'},{question:'What if my wristband is lost or damaged?',answer:'Contact ticketing@wefest.com or festival ticketing support. Keep proof of your order. Replacement policies and applicable charges are confirmed by the official team.'},{question:'Where do I enter payment details?',answer:'Only in the official registration or cashless enrollment destination after it is announced. This website does not collect payment-card details for wristband activation.'},{question:'What about vehicle stickers?',answer:'Keep vehicle stickers unpeeled until you arrive. They are designed to tear if removed.'}]}/><div className="wf-actions"><FestivalButton href="/contact-us?topic=Tickets">Ask ticketing</FestivalButton><a className="wf-text-link" href="/faqs">More ticket FAQs<ArrowUpRight/></a></div><SourceNote href="https://wefest.com/wristband-activation/"/></Section></>}
+const officialWristbandGuide = 'https://wefest.com/wristband-activation/';
+
+const wristbandSteps = [
+  {title: 'Find your Item ID', text: 'Look for the eight-digit Item ID printed inside your wristband.'},
+  {title: 'Register with Front Gate Tickets', text: 'When 2027 registration opens, enter the Item ID, select “Let’s Get Started,” and follow the prompts.'},
+  {title: 'Set up cashless payments', text: 'After registration, use the payment setup link on the confirmation screen or in your Front Gate Tickets confirmation email.'},
+];
+
+export function WristbandContent() {
+  return <>
+    <Section id="activation">
+      <div className="wf-split">
+        <div>
+          <p className="wf-eyebrow">Get ready for the gate</p>
+          <h2>Your weekend is on your wrist.</h2>
+          <p>Your wristband is your ticket into WE Fest. Register it as soon as 2027 activation opens. Keep it somewhere safe and wait until you head to the festival to put it on. Once tightened, it cannot be loosened.</p>
+          <Note>2027 registration is pending. Check the <a className="wf-text-link" href={officialWristbandGuide}>official activation page</a> for the 2027 announcement. The currently published registration link is for 2026.</Note>
+          <FestivalButton href="/tickets-passes">Get your wristband</FestivalButton>
+        </div>
+        <FestivalImage className="wf-rounded-photo" photo={festivalPhoto('wristband-entry')} loading="lazy"/>
+      </div>
+    </Section>
+
+    <Section id="activation-steps" tone="teal" className="wf-light-on-teal" kicker="When 2027 registration opens" title="A few steps to festival-ready.">
+      <div className="wf-steps">
+        {wristbandSteps.map(({title,text}, index) => <article key={title}>
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </article>)}
+      </div>
+    </Section>
+
+    <Section id="wristband-payments" title="Pay with your wristband." description="These are the payment options and refund hours in the published WE Fest guide. Check the official guide for 2027 locations and hours before you go.">
+      <div className="wf-card-grid two">
+        <InfoCard title="Link a card">
+          <p>Billfold lets you securely link a debit or credit card to your RFID wristband. Set it up on your phone before arriving if your band was mailed to you, or after picking it up at Will Call. You can also set up payments or switch cards at an activation terminal in East Village, at East Gate, or at Customer Service inside the concert bowl.</p>
+          <p>RFID-only checkout lanes help speed up purchases. Return to the official guide for the Billfold link if you need to reset your payment PIN.</p>
+        </InfoCard>
+        <InfoCard title="Load cash and claim refunds">
+          <p>Vendors do not take cash directly. Take cash to an RFID cashier inside the concert bowl to load it onto your wristband.</p>
+          <p>Get any unused cash back during the event at the tent where you loaded it, before 11 PM. The last refund window is Sunday, 9 AM to noon, at the Ranch House.</p>
+        </InfoCard>
+      </div>
+    </Section>
+
+    <Section id="wristband-credentials" title="What to bring to the gate." tone="white">
+      <div className="wf-card-grid three wf-wristband-guide">
+        <InfoCard title="Admission wristband">
+          <img src="/assets/inner/wristband-guide.png" alt="" width={1200} height={532} loading="lazy"/>
+          <p>You need your wristband to enter. To add campsite access to a music-only wristband, buy a camp access pass at a ticket booth and exchange your wristband there.</p>
+        </InfoCard>
+        <InfoCard title="Laminates and other credentials">
+          <img src="/assets/inner/vip-credential-guide.png" alt="" width={1200} height={1852} loading="lazy"/>
+          <p>VIP and reserved-seating guests receive a laminate. VIP laminates show seat assignments and carry daily meal punches. Campsites, camp access, parking, Country Club and Pit Pass orders come with additional credentials.</p>
+        </InfoCard>
+        <InfoCard title="Vehicle stickers">
+          <img src="/assets/inner/vehicle-sticker-guide.png" alt="" width={1200} height={921} loading="lazy"/>
+          <p>Early Camping Access, standard and electric campsites, and parking use vehicle stickers. Wait until you arrive to apply yours. It will tear and become invalid if removed.</p>
+        </InfoCard>
+      </div>
+    </Section>
+
+    <Section id="wristband-faqs" kicker="Keep it safe" title="A little wristband know-how.">
+      <FAQList items={[
+        {question: 'When should I put it on?', answer: 'Put it on when you head to WE Fest. Once you tighten it, it cannot be loosened.'},
+        {question: 'Can I register it for someone else?', answer: 'The person attending should register their own wristband. The ticket owner handles any ticket transfer.'},
+        {question: 'What if my wristband is lost, stolen, or tampered with?', answer: 'The published guide lists a $25 replacement fee if you can show that you are the original purchaser or registrant. Anyone else must buy a new wristband. Keep your proof of purchase and contact ticketing@wefest.com for help.'},
+        {question: 'Where do I set up cashless payments?', answer: 'Use the official Billfold payment link from wristband registration or ask for help at one of the festival activation terminals.'},
+        {question: 'What about vehicle stickers?', answer: 'Keep them unpeeled until you arrive. They tear if you try to remove them after applying them.'},
+      ]}/>
+      <div className="wf-actions">
+        <FestivalButton href="/contact-us?topic=Tickets">Ask ticketing</FestivalButton>
+        <a className="wf-text-link" href="/faqs">More ticket FAQs<ArrowUpRight/></a>
+      </div>
+      <SourceNote href={officialWristbandGuide} label="Official wristband activation guide"/>
+    </Section>
+  </>;
+}
 const topicEmails:Record<string,string>={'Tickets':'ticketing@wefest.com','VIP':'ticketing@wefest.com','Accessible Services':'ada@wefest.com','Employment':'employment@wefest.com'};
 function subscribeToContactLocation(onChange: () => void) {
   window.addEventListener('popstate', onChange);

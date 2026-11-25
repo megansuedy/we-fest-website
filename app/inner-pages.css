@@ -627,12 +627,14 @@
   }
 }
 
-.wf-press-credentials {
+.wf-press-credentials,
+.wf-light-on-teal {
   background: #306c77;
   color: #fff;
 }
 
-.wf-press-credentials .wf-eyebrow {
+.wf-press-credentials .wf-eyebrow,
+.wf-light-on-teal .wf-eyebrow {
   color: inherit;
 }
 
@@ -647,4 +649,16 @@
 .wf-press-credentials .wf-text-link:hover {
   color: inherit;
   text-decoration-thickness: 2px;
+}
+
+.wf-light-on-teal .wf-steps article > span {
+  color: inherit;
+  border-color: currentColor;
+}
+
+.wf-wristband-guide img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 18px;
 }
