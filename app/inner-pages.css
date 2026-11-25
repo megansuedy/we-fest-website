@@ -424,3 +424,9 @@
   color: var(--ink);
   font-weight: 800;
 }
+
+@media (max-width: 640px) {
+  .wf-inner-page #main-content > .updates {
+    padding-bottom: calc(var(--wf-footer-overlap) - 30px);
+  }
+}

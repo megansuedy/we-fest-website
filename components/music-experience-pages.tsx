@@ -1,4 +1,5 @@
 "use client";
+import {Signup} from '@/components/email-signup';
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {LineupBrowser} from '@/components/lineup-browser';
@@ -115,6 +116,7 @@ export function HistoryContent() {
           src={banner.local_image} alt="A moment from the WE Fest performance archive" loading="lazy"/>)}
       </div>
     </Section>
+    <Signup animateOnScroll={false}/>
   </>;
 }
 
