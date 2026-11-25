@@ -168,7 +168,11 @@ function MapAmenities({selected, preview, activate}: {
   </g>;
 }
 
-export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string) => void}) {
+export function CampgroundMap({onCampgroundLink, campgroundPath = '', hilltopMap}: {
+  onCampgroundLink?: (id: string) => void;
+  campgroundPath?: string;
+  hilltopMap?: string;
+}) {
   const trigger = useRef<SVGGElement | null>(null);
   const clearButton = useRef<HTMLButtonElement>(null);
   const [selected, setSelected] = useState<MapItem | null>(null);
@@ -218,8 +222,8 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
           </div>
           {selected && <>
             <button ref={clearButton} className="wf-camp-map-dismiss" type="button" aria-label="Clear map selection" onClick={dismiss}><X aria-hidden="true"/></button>
-            {camp && <a className="wf-camp-map-details-link" href={'#campground-' + camp.id}
-              onClick={() => onCampgroundLink(camp.id)}>See campground details <ArrowDown aria-hidden="true"/></a>}
+            {camp && <a className="wf-camp-map-details-link" href={campgroundPath + '#campground-' + camp.id}
+              onClick={() => onCampgroundLink?.(camp.id)}>See campground details <ArrowDown aria-hidden="true"/></a>}
           </>}
         </div>
         <div className="wf-camp-map-scroll" role="region" aria-label="Scrollable campground diagram" tabIndex={0}>
@@ -235,6 +239,8 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
                 <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
               </g>;
             })}
+            {hilltopMap && <rect x="536" y="524" width="316" height="130" rx="12"
+              className="wf-camp-hilltop-highlight" aria-hidden="true"/>}
             <RanchLabels/>
             <MapAmenities selected={selected} preview={setPreview} activate={activate}/>
           </svg>
@@ -246,8 +252,11 @@ export function CampgroundMap({onCampgroundLink}: {onCampgroundLink: (id: string
             <svg viewBox="-15 -15 30 30" aria-hidden="true"><MapSymbol kind={kind}/></svg>{symbolStyles[kind].label}
           </li>)}
         </ul>
-        <p>Select a campground to keep its details open. Locations are approximate. Restrooms are available in every campground.</p>
-        <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>
+        {hilltopMap ? <p>The outlined area shows Hilltop Parking &amp; Transit, including the West Gate shuttle stop and ride-share area.</p>
+          : <p>Select a campground to keep its details open. Locations are approximate. Restrooms are available in every campground.</p>}
+        <a href={hilltopMap ?? officialCampgroundMap} target="_blank" rel="noreferrer">
+          {hilltopMap ? 'Open official Hilltop shuttle map' : 'Open official ranch map'}
+        </a>
       </div>
     </div>
   );

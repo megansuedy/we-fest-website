@@ -2,11 +2,13 @@
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {useEffect,useState} from "react";
-import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,TrainFront,CarFront,CalendarDays,Ticket} from "lucide-react";
+import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned} from "lucide-react";
 import data from "@/lib/ticket-data.json";
 import {FestivalButton} from "@/components/site-chrome";
-import {Callout,FeatureList,InfoCard,MapViewer,Note,SearchField,Section,SourceNote} from "@/components/inner-ui";
+import {FeatureList,InfoCard,MapViewer,Note,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
+import {CampgroundMap} from "@/components/campground-map";
+import {VenueMap} from "@/components/venue-map";
 import {TicketPlannerLayout,PerfectFestFit} from "@/components/ticket-planner";
 
 const mapPath=(name:string)=>'/assets/inner/map-'+name+'.jpg';
@@ -106,6 +108,111 @@ export function StayContent() {
   );
 }
 
-export function LodgingContent(){return <><Section kicker="Your Detroit Lakes home base" title="A good night's sleep. A great weekend." description="WE Fest directs visitors to the Detroit Lakes Chamber for local lodging. Compare stays directly with the official directory and each property."><div className="wf-card-grid two">{data.lodging.categories.map((x,i)=><InfoCard key={x.name} title={x.name} href={x.href.replace('http:','https:')} label="Browse the local directory" number={'0'+(i+1)}><p>{['A room around town, with a comfortable place to unwind after the shows.','Make a lakes-country getaway part of your festival weekend.','Explore off-site RV parks and campgrounds in the surrounding area.','Find a place with room for your festival crew.'][i]}</p></InfoCard>)}</div><Note>WE Fest does not publish lodging rates or room inventory. Confirm availability, travel distance, cancellation terms, and any shuttle service with your chosen property.</Note><div className="wf-section-link"><FestivalButton href="/map-parking">Plan your arrival</FestivalButton></div></Section><Section tone="blue"><div className="wf-split"><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('lodging-return')} loading="lazy"/><div><p className="wf-eyebrow">Plan the way back</p><h2>Stay out late. Get home sorted.</h2><p>Ask your hotel about transportation before booking. The Chamber&apos;s published shuttle information still refers to 2026; 2027 routes, hours, and rates are awaiting confirmation.</p><div className="wf-actions"><FestivalButton href="/map-parking">Explore arrival options</FestivalButton><a className="wf-text-link" href="tel:2188479202">Chamber: 218-847-9202</a></div></div></div><SourceNote href={data.lodging.directory} label="Detroit Lakes lodging directory"/></Section></>}
-export function GettingThereContent(){return <><Section kicker="All roads lead to country heaven" title="Make your arrival a good one."><div className="wf-card-grid three">{[{title:'Drive & park',text:'Compare Premium, Hilltop, and accessible parking passes.',href:'/map-parking#parking',Icon:CarFront},{title:'Camp at the ranch',text:'Find your campground and check your arrival time before heading out.',href:'/camping#camp-arrival',Icon:Tent},{title:'Shuttles & drop-offs',text:'Use Hilltop Transit for drop-offs, then ride to the West Gate.',href:'/map-parking#shuttles',Icon:TrainFront}].map(({title,text,href,Icon})=><InfoCard key={title} title={title} href={href}><Icon className="wf-feature-icon"/><p>{text}</p></InfoCard>)}</div><Callout title="See you at Soo Pass Ranch." text={data.travel.address} href="/map-parking#directions" label="Plan your arrival" photo={festivalPhoto("getting-there-ranch")}/></Section></>}
-export function MapParkingContent(){const [map,setMap]=useState('Ranch'),[query,setQuery]=useState('');const arrival=[{title:'Directions',text:data.travel.address+' · '+data.travel.roadAlert,href:data.travel.directionsUrl},{title:'Drop-off',text:data.travel.dropOff,href:'#shuttles'},{title:'Road conditions',text:'Check Minnesota 511 for current road and traffic conditions before leaving.',href:data.travel.trafficUrl}].filter(x=>(x.title+' '+x.text).toLowerCase().includes(query.toLowerCase()));return <TicketPlannerLayout travel><Section id="maps" kicker="Plan your weekend" title="Find your way to the good times."><div className="wf-chips" aria-label="Choose a festival map">{['Ranch','Venue','Seating','Hilltop'].map(x=><button key={x} aria-pressed={map===x} onClick={()=>setMap(x)}>{x}</button>)}</div><MapViewer src={mapPath(map.toLowerCase())} title={map==='Ranch'?'Soo Pass Ranch map':map==='Venue'?'Concert venue map':map==='Seating'?'Seating overview':'Hilltop Parking & Transit map'}/></Section><Section id="directions" tone="teal" kicker="Your destination" title="Soo Pass Ranch, Detroit Lakes."><div className="wf-address"><MapPin/><p>{data.travel.address}</p><a className="wf-text-link" href={data.travel.directionsUrl} target="_blank" rel="noreferrer">Open Google Maps<ArrowUpRight/></a></div><SearchField label="Search arrival information" value={query} onChange={setQuery} placeholder="Search directions, drop-off, road conditions…"/><div className="wf-card-grid three">{arrival.map(a=><InfoCard key={a.title} title={a.title} href={a.href} label="View details"><p>{a.text}</p></InfoCard>)}</div>{!arrival.length?<p className="wf-empty">No arrival topics match your search.</p>:null}</Section><Section id="parking" kicker="Choose your arrival" title="Park your ride. Find your people."><ParkingCards/><Note>Parking passes allow one entry per day. There is no overnight parking; vehicles must leave by 2:30 AM. A disability plate, placard, or hangtag is required for accessible parking.</Note></Section><Section id="shuttles" tone="gold" kicker="Leave the last leg to us" title="Shuttles & drop-offs."><div className="wf-card-grid two"><InfoCard title="Hilltop Parking & Transit" href={data.parking[1].href} label="Buy now"><p>Use Hilltop Transit for guest drop-offs. A free shuttle connects the lot and the West Gate.</p><FeatureList items={['Attendants: 1–10 PM','Shuttles: 1 PM–2 AM','All vehicles out by 2:30 AM']}/></InfoCard><InfoCard title="From town or your hotel" href={data.sourceUrls.chamberShuttle} label="Check Chamber shuttle updates"><p>2027 town and hotel shuttle details are not confirmed yet. Check with the Detroit Lakes Chamber or your hotel before making plans.</p><p className="wf-small-note">Published prior-year rates and hours have not been carried forward to 2027.</p></InfoCard></div><SourceNote href={data.sourceUrls.travel}/></Section></TicketPlannerLayout>}
+const lodgingCardDetails = [
+  {Icon: Hotel, description: 'A room around town, with a comfortable place to unwind after the shows.'},
+  {Icon: Waves, description: 'Make a lakes-country getaway part of your festival weekend.'},
+  {Icon: Tent, description: 'Explore off-site RV parks and campgrounds in the surrounding area.'},
+  {Icon: House, description: 'Find a place with room for your festival crew.'},
+];
+
+export function LodgingContent() {
+  return <>
+    <Section kicker="Your Detroit Lakes home base" title="Stay close to the music.">
+      <div className="wf-card-grid two wf-lodging-cards">
+        {data.lodging.categories.map(({name, href}, index) => {
+          const {Icon, description} = lodgingCardDetails[index];
+          return <InfoCard key={name} title={name} href={href.replace('http:', 'https:')}
+            label="Browse the local directory"
+            icon={<span className="wf-lodging-icon" aria-hidden="true"><Icon/></span>}>
+            <p>{description}</p>
+          </InfoCard>;
+        })}
+      </div>
+      <Note>WE Fest does not publish lodging rates or room inventory. Confirm availability, travel distance, cancellation terms, and any shuttle service with your chosen property.</Note>
+      <div className="wf-section-link"><FestivalButton href="/map-parking">Plan your arrival</FestivalButton></div>
+    </Section>
+    <Section tone="blue">
+      <div className="wf-split">
+        <FestivalImage className="wf-rounded-photo" photo={festivalPhoto('lodging-return')} loading="lazy"/>
+        <div>
+          <p className="wf-eyebrow">Plan the way back</p>
+          <h2>Stay out late. Get home sorted.</h2>
+          <p>Ask your hotel about transportation before booking. The Chamber&apos;s published shuttle information still refers to 2026; 2027 routes, hours, and rates are awaiting confirmation.</p>
+          <div className="wf-actions">
+            <FestivalButton href="/map-parking">Explore arrival options</FestivalButton>
+          </div>
+        </div>
+      </div>
+    </Section>
+  </>;
+}
+const festivalMaps = ['Ranch', 'Venue', 'Seating', 'Hilltop'] as const;
+const arrivalTopics = [
+  {title: 'Directions', text: data.travel.address + ' · ' + data.travel.roadAlert, href: data.travel.directionsUrl},
+  {title: 'Drop-off', text: data.travel.dropOff, href: '#shuttles'},
+  {title: 'Road conditions', text: 'Check Minnesota 511 for current road and traffic conditions before leaving.', href: data.travel.trafficUrl},
+];
+
+export function MapParkingContent() {
+  const [map, setMap] = useState<(typeof festivalMaps)[number]>('Ranch');
+  const [query, setQuery] = useState('');
+  const arrival = arrivalTopics.filter(({title, text}) =>
+    (title + ' ' + text).toLowerCase().includes(query.trim().toLowerCase()),
+  );
+
+  return <TicketPlannerLayout travel>
+    <Section id="directions" kicker="Your destination" title="Soo Pass Ranch, Detroit Lakes.">
+      <div className="wf-address">
+        <MapPin aria-hidden="true"/>
+        <p>{data.travel.address}</p>
+        <a className="wf-text-link" href={data.travel.directionsUrl} target="_blank" rel="noreferrer">
+          Open Google Maps<ArrowUpRight aria-hidden="true"/>
+        </a>
+      </div>
+      <div className="wf-arrival-search">
+        <SearchField label="Search arrival information" value={query} onChange={setQuery}
+          placeholder="Search directions, drop-off, road conditions…"/>
+      </div>
+      <div className="wf-card-grid three">
+        {arrival.map(({title, text, href}) => <InfoCard key={title} title={title} href={href} label="View details">
+          <p>{text}</p>
+        </InfoCard>)}
+      </div>
+      {arrival.length === 0 && <p className="wf-empty">No arrival topics match your search.</p>}
+      <div className="wf-section-link"><a className="wf-inline-link" href="/camping#camp-arrival">
+        Camping arrival details<ArrowUpRight aria-hidden="true"/>
+      </a></div>
+    </Section>
+
+    <Section id="maps" title="Festival maps">
+      <div className="wf-chips" role="group" aria-label="Choose a festival map">
+        {festivalMaps.map(name => <button key={name} type="button" aria-pressed={map === name}
+          onClick={() => setMap(name)}>{name}</button>)}
+      </div>
+      {map === 'Venue' && <VenueMap/>}
+      {map === 'Seating' && <MapViewer src={mapPath('seating')} title="2027 seating overview" minimal/>}
+      {(map === 'Ranch' || map === 'Hilltop') && <CampgroundMap key={map} campgroundPath="/camping"
+        hilltopMap={map === 'Hilltop' ? data.assets.hilltopShuttleMap : undefined}/>}
+    </Section>
+
+    <Section id="parking" kicker="Choose your arrival" title="Park your ride. Find your people.">
+      <ParkingCards purchaseButtons/>
+      <Note>Parking passes allow one entry per day. There is no overnight parking; vehicles must leave by 2:30 AM. A disability plate, placard, or hangtag is required for accessible parking.</Note>
+    </Section>
+
+    <Section id="shuttles" kicker="Leave the last leg to us" title="Shuttles & drop-offs.">
+      <div className="wf-card-grid two wf-shuttle-cards">
+        <InfoCard title="Hilltop Parking & Transit" href={data.parking[1].href} label="Buy parking" linkStyle="button"
+          icon={<Bus className="wf-shuttle-icon" aria-hidden="true"/>}>
+          <p>Use Hilltop Transit for guest drop-offs. A free shuttle connects the lot and the West Gate.</p>
+          <FeatureList items={['Attendants: 1–10 PM', 'Shuttles: 1 PM–2 AM', 'All vehicles out by 2:30 AM']}/>
+        </InfoCard>
+        <InfoCard title="From town or your hotel" href={data.sourceUrls.chamberShuttle} label="Check Chamber shuttle updates"
+          icon={<MapPinned className="wf-shuttle-icon" aria-hidden="true"/>}>
+          <p>2027 town and hotel shuttle details are not confirmed yet. Check with the Detroit Lakes Chamber or your hotel before making plans.</p>
+          <p className="wf-small-note">Published prior-year rates and hours have not been carried forward to 2027.</p>
+        </InfoCard>
+      </div>
+    </Section>
+  </TicketPlannerLayout>;
+}

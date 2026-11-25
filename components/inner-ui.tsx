@@ -20,12 +20,11 @@ type InnerHeroProps = {
   secondaryLabel?: string;
   sponsorLogo?: FestivalPhoto;
   artwork: ReactNode;
-  showLocation?: boolean;
 };
 
 export function InnerHero({
   slug, title, accent, description, action, actionHref, secondaryHref,
-  secondaryLabel, sponsorLogo, artwork, showLocation = true,
+  secondaryLabel, sponsorLogo, artwork,
 }: InnerHeroProps) {
   const page = registry.find(item => item.slug === slug);
   const parent = registry.find(item => item.slug === page?.parent);
@@ -47,7 +46,6 @@ export function InnerHero({
               {action && actionHref && <FestivalButton href={actionHref}>{action}</FestivalButton>}
               {secondaryHref && <a className="wf-text-link" href={secondaryHref}>{secondaryLabel ?? "Explore the details"}<ArrowDown /></a>}
             </div>
-            {showLocation && <div className="wf-hero-location"><span>AUG 4–7, 2027</span><i />Soo Pass Ranch · Detroit Lakes, MN</div>}
           </div>
           <div className="wf-hero-art">
             {artwork}
@@ -64,7 +62,7 @@ export function PageNav({items}:{items:[string,string][]}){return <nav className
 export function Note({children}:{children:ReactNode}){return <div className="wf-note"><span aria-hidden="true">✦</span><div>{children}</div></div>}
 export function FeatureList({items}:{items:string[]}){return <ul className="wf-feature-list">{items.map(x=><li key={x}><Check aria-hidden="true"/><span>{x}</span></li>)}</ul>}
 export function InfoCard({
-  title, children, href, label, number, id, linkStyle = "inline",
+  title, children, href, label, number, icon, id, linkStyle = "inline",
 }: {
   id?: string;
   title: string;
@@ -72,12 +70,13 @@ export function InfoCard({
   href?: string;
   label?: string;
   number?: string;
+  icon?: ReactNode;
   linkStyle?: "inline" | "button";
 }) {
   const linkLabel = label ?? "Find out more";
   return (
     <div id={id} className="wf-info-card">
-      {number && <span className="wf-card-number">{number}</span>}
+      {icon ?? (number && <span className="wf-card-number">{number}</span>)}
       <h3>{title}</h3>
       <div>{children}</div>
       {href && (linkStyle === "button"
