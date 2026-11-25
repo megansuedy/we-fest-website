@@ -1088,5 +1088,455 @@
     "width": 1920,
     "height": 1243,
     "sha256": "f7b550ed350865ad8b141efd25addd2f1fd59550f3fb0899a7acfa8ed3651b10"
+  },
+  "info-gallery-entry": {
+    "file": "library/info-gallery-entry.webp",
+    "alt": "A guest brings a folded chair through the festival entrance",
+    "id": "1FYc6lda4U0Nk6GxW1WhGi54iccGurHLx",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6280.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1042,
+    "sha256": "7b93281557776e82738bb1d5d9f7663041c1ba34c3f3a0ce65a08427eaa7d0f5"
+  },
+  "info-gallery-campground-entrance": {
+    "file": "library/info-gallery-campground-entrance.webp",
+    "alt": "A campground entrance sign spans a dirt road at Soo Pass Ranch",
+    "id": "1nVDQ3vIdRdtbGqdFxC6QEd8p5ZL7-tjH",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1443.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1440,
+    "height": 960,
+    "sha256": "d7b152807c3c2c7b000ad8010afbe2ac6ed20c1f00e00f033a5e6a84c90e5f48"
+  },
+  "info-gallery-hat-stand": {
+    "file": "library/info-gallery-hat-stand.webp",
+    "alt": "Cowboy hats fill a display outside a vendor tent at WE Fest",
+    "id": "10XbB-k3b8XlObrZm6YoyscgcBmaKMr_T",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7968.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "f3982ee0f78061d2f68645c98fdb4bc81e50dbef3361eac693bdb95af02925bf"
+  },
+  "info-gallery-evening-crowd": {
+    "file": "library/info-gallery-evening-crowd.webp",
+    "alt": "Festivalgoers fill the concert grounds in front of a lit stage at night",
+    "id": "14NwEDMLEkZbli3YJy4V0hkxVRBizNLEx",
+    "filename": "Fans_preparty_Aly Goelzer_257A5863.jpg",
+    "folder": "WEDNESDAY/Fans/Crowds",
+    "width": 1440,
+    "height": 960,
+    "sha256": "33ea6fb27be82da28b475a93e187c8da4fc3c426511e0108ab6b9637b065963d"
+  },
+  "info-gallery-food-stand": {
+    "file": "library/info-gallery-food-stand.webp",
+    "alt": "The Ragin Cajun Daiquiris stand lights up at dusk",
+    "id": "1BUPGNYcOiP5YuDlZCkI-K6kmTngfKXv7",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7961.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "239c4ad400d06b5197456c0b12a7248ed5aa1e0bd42de2541916b7e6acdb624b"
+  },
+  "info-gallery-festival-friends": {
+    "file": "library/info-gallery-festival-friends.webp",
+    "alt": "A group of WE Fest guests poses together for a photo at night",
+    "id": "1oCDrYRuE11LfscXR28b2z88U5o0AhQpF",
+    "filename": "Fans_preparty_Aly Goelzer_257A5826.jpg",
+    "folder": "WEDNESDAY/Fans/Crowds",
+    "width": 1440,
+    "height": 994,
+    "sha256": "fbdbeb81822840919fa675a2e675a4637d03389b10a55618392e7ec8cf1ec249"
+  },
+  "info-gallery-neon-saloon": {
+    "file": "library/info-gallery-neon-saloon.webp",
+    "alt": "The Neon Saloon and its giant guitar sign under a clear blue sky",
+    "id": "14sPABJhjXownzeBPVrYi2dUkor1X4y8U",
+    "filename": "NeonSaloon_PLACES_Day1_Aly Goelzer_257A6439.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "48c21d0c7468b9751fcd66535e0379d500a4ea63f9aa7c061d52bca34a011d1f"
+  },
+  "info-gallery-blue-ox": {
+    "file": "library/info-gallery-blue-ox.webp",
+    "alt": "The Blue Ox campground sign stands above a WE Fest fence banner",
+    "id": "19GrhkDOEs37gZlRlFrXE4ixtP_zA5J0j",
+    "filename": "Campground_Locations_Day3_Aly Goelzer_257A1876.jpg",
+    "folder": "SATURDAY/PHOTO/Campgrounds",
+    "width": 1440,
+    "height": 960,
+    "sha256": "a7848da1856b93dbf7ef7f393bf77faff2e1cc51ffab08f342282308fd443942"
+  },
+  "sponsors-gallery-red-bull": {
+    "file": "library/sponsors-gallery-red-bull.webp",
+    "alt": "Three guests hold up colorful Red Bull cans at WE Fest",
+    "id": "1zhHapZCKsJkqOnTSsDCRb5QDxrZtvZ-b",
+    "filename": "Redbull_Sponsor_Day3_Aly Goelzer_257A2204.jpg",
+    "folder": "SATURDAY/PHOTO/Sponsorship/Vendors",
+    "width": 1440,
+    "height": 978,
+    "sha256": "6e8b80c493d5a9b0d49e3f99e64c049e11b83d976dfa83e675b04a7860bd9be7"
+  },
+  "sponsors-gallery-white-claw": {
+    "file": "library/sponsors-gallery-white-claw.webp",
+    "alt": "Festivalgoers pose on a swing at the White Claw photo booth",
+    "id": "1xX1wEuaNthjK8ayrsoLxIW0F0A-fj5da",
+    "filename": "Fans_White Claw_Day 2_Aly Goelzer_257A0673.jpg",
+    "folder": "FRIDAY/PHOTO/Sponsorship",
+    "width": 1440,
+    "height": 960,
+    "sha256": "32ff7cef36999466bfe9551e8f8ccf825e60a7b25e492e6f99bd0555e8ee1242"
+  },
+  "sponsors-gallery-country-financial": {
+    "file": "library/sponsors-gallery-country-financial.webp",
+    "alt": "A guest wearing a USA shirt smiles at the COUNTRY Financial hospitality booth",
+    "id": "1gSoN2syxh9ifqOcBod7l_Dyh8K9LPg23",
+    "filename": "Country Financial_Sponsor VIP_Day2_Aly Goelzer_257A0773.jpg",
+    "folder": "FRIDAY/PHOTO/Sponsorship",
+    "width": 1440,
+    "height": 944,
+    "sha256": "22081fa6d1b34b34d2084f0591cc763d6cc068c87043b1bb0d22c1c59d495d7c"
+  },
+  "sponsors-gallery-five-rocks": {
+    "file": "library/sponsors-gallery-five-rocks.webp",
+    "alt": "Two vendors serve drinks at the Five Rocks booth",
+    "id": "1LiSFcAOQvGeGgoDGpith7C_S973BgdaQ",
+    "filename": "Vendor_FiveRocks_Day2_Aly Goelzer_257A9465.jpg",
+    "folder": "FRIDAY/PHOTO/Sponsorship",
+    "width": 1440,
+    "height": 960,
+    "sha256": "5f7813382d01709c7439532a6da90975769a0bcbc80d13ee9b5ef16e6403226a"
+  },
+  "sponsors-gallery-sun-cruiser": {
+    "file": "library/sponsors-gallery-sun-cruiser.webp",
+    "alt": "A festivalgoer shows a freshly printed tote at the Sun Cruiser booth",
+    "id": "1xPhYhRmSPoR6P-jTMHWZvik3HApsFSts",
+    "filename": "SunCruiser_Sponsor_Day1_Aly Goelzer_257A7276.jpg",
+    "folder": "THURSDAY/PHOTO/Sponsorship",
+    "width": 1440,
+    "height": 960,
+    "sha256": "df7fd1034aa2bdfec5c2b0d57d0e98cb5fe6500e9e304c11f86c523d922534cf"
+  },
+  "sponsors-gallery-shooting-star": {
+    "file": "library/sponsors-gallery-shooting-star.webp",
+    "alt": "A guest visits the Shooting Star booth at WE Fest",
+    "id": "1zRh8afyqLKS1JAYowruozW6x0SwzZGCW",
+    "filename": "Sponsors_ShootingStar_Day1_AlyGoelzer_257A7080.jpg",
+    "folder": "THURSDAY/PHOTO/Sponsorship",
+    "width": 1440,
+    "height": 960,
+    "sha256": "27e0362ba5850a5507b85cd2401d841eea75704000c5b879e647f01fe69756d3"
+  },
+  "work-gallery-ems-team": {
+    "file": "library/work-gallery-ems-team.webp",
+    "alt": "Five members of the WE Fest emergency medical crew pose together at the ranch",
+    "id": "1OKt9scVXxPPiu3c9WDJwezAPoaVFOXQl",
+    "filename": "EMS_Staff_Day2_Aly Goelzer_257A9053.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 962,
+    "sha256": "58c36ecff3ba9012c610c2bdece37e0b093b045d52a876ccbd02bf9c3e86b6eb"
+  },
+  "work-gallery-service-counter": {
+    "file": "library/work-gallery-service-counter.webp",
+    "alt": "WE Fest staff help guests at a service counter",
+    "id": "1Xqx79BYEEz9NJi91PnFAs0YDndqM0hhU",
+    "filename": "Staff_preparty_Aly Goelzer_257A5852.jpg",
+    "folder": "WEDNESDAY/Staff/Vendors",
+    "width": 1440,
+    "height": 973,
+    "sha256": "18f62fc5169539018a29a8ec72fbfd5d093308c10c317af5245f7cf767a9e9c0"
+  },
+  "work-gallery-gate-security": {
+    "file": "library/work-gallery-gate-security.webp",
+    "alt": "A WE Fest security worker checks in with a guest at an entrance",
+    "id": "1P2Y6ARissN4iVa1C6RXTazrgW6pyHCvJ",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6270.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1008,
+    "sha256": "28269afe0225b87c44fb58f53bb90dbd9d842b2393350a0925e8ac7bf4292097"
+  },
+  "work-gallery-hospitality": {
+    "file": "library/work-gallery-hospitality.webp",
+    "alt": "Two festival hospitality crew members work behind a serving counter",
+    "id": "1DNcck-VEBkk2vhebPOWkEXp2v4QxMb2G",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3322.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 978,
+    "sha256": "38fb7bf39f5d23a33b4d11a4037bb84ca0b0d861858801fcb7e6978d31c3dab4"
+  },
+  "work-gallery-merchandise": {
+    "file": "library/work-gallery-merchandise.webp",
+    "alt": "The merchandise crew helps a line of festival shoppers inside the barn",
+    "id": "1giWa4pnojW7RvKDwtwdpJETkbztTVz33",
+    "filename": "Merch_Day1_Aly Goelzer_257A7182.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1101,
+    "sha256": "24d12a7d3dfb42b6014c03463ef23359e81a9d6764e8e96d5ab01bc59de09bf3"
+  },
+  "work-gallery-medical-crew": {
+    "file": "library/work-gallery-medical-crew.webp",
+    "alt": "WE Fest medical crew members take a break together by a fence",
+    "id": "1uU7v1wrHJFcGWJy1IPwtk8-2hAzzeP9T",
+    "filename": "Staff_EMS_Day1_AlyGoelzer_257A7845.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 972,
+    "sha256": "7e079082814b6b990d51858793b011e15c7892f81aaa832da7f8b9752cf8dff9"
+  },
+  "work-gallery-neon-saloon": {
+    "file": "library/work-gallery-neon-saloon.webp",
+    "alt": "A Neon Saloon staff member stands behind the bar",
+    "id": "1EJw94QiBdmYWF4aP-AWzhioj5g_qKu1l",
+    "filename": "NeonSaloon_STAFF_Day1_Aly Goelzer_257A6496.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1001,
+    "sha256": "9893825b7007b73ca8c92bb486ac32ba02b6b156ed56cc96733f862d31534d2a"
+  },
+  "work-apply-night-crew": {
+    "file": "library/work-apply-night-crew.webp",
+    "alt": "Three WE Fest emergency medical crew members walk through the grounds after dark",
+    "id": "1W2Nls6ayTIcwo-vZ9H3fWNIWM-YVuW0K",
+    "filename": "Staff_Day2_Aly Goelzer_257A0737.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "6334fed0c5e2e56e4f8f0f3ebb5305bf56c253fe6f2de71bff771f8e31a86526"
+  },
+  "volunteer-gallery-welcome": {
+    "file": "library/volunteer-gallery-welcome.webp",
+    "alt": "A crew member greets a guest from behind a festival counter",
+    "id": "1YP0ozconezisIfWn0SealM427d_ekXrf",
+    "filename": "Staff_preparty_Aly Goelzer_257A5791.jpg",
+    "folder": "WEDNESDAY/Staff/Vendors",
+    "width": 1440,
+    "height": 991,
+    "sha256": "2932e6d3d869ecd0175ede37e9ace048d71c968a17038460ef9d4a1354611c36"
+  },
+  "volunteer-gallery-stage-crew": {
+    "file": "library/volunteer-gallery-stage-crew.webp",
+    "alt": "A member of the festival stage crew pauses for a photo backstage",
+    "id": "1HYMcWp-XWgCaVtEY4n4OHFH7YR4k1MPG",
+    "filename": "Staff_Day3_Aly Goelzer_257A4823.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1002,
+    "sha256": "0574d59bda7bf2fc39649a6aeebb8253b8fbd54de7e676f466133cf8ea61ba75"
+  },
+  "volunteer-gallery-grounds": {
+    "file": "library/volunteer-gallery-grounds.webp",
+    "alt": "A festival crew member sits on a utility vehicle beneath the trees",
+    "id": "1aYxroAoYR4essweR29NxqrO3Gg2C4MJm",
+    "filename": "Staff_Day3_Aly Goelzer_257A1963.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "62bdcc7ff97df4e06847ce993b0cb75f211c3351c888eefc0dc09499b3f336b9"
+  },
+  "volunteer-gallery-neon": {
+    "file": "library/volunteer-gallery-neon.webp",
+    "alt": "Guests and crew chat at the Neon Saloon counter",
+    "id": "1DIQvzsglyP8DCQfafLq75LNa2FsfH4nt",
+    "filename": "Staff_Day2_Aly Goelzer_257A0429.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "bc7c7c3859ae8c1c9132b9052cbf77bd84817ffcf232ec1f44bf0b8d6b2f4baa"
+  },
+  "volunteer-gallery-arrivals": {
+    "file": "library/volunteer-gallery-arrivals.webp",
+    "alt": "A crew member directs traffic at the West Production entrance",
+    "id": "1gvF5CHZrR1DIOOmmFla89DDqvx7fhZcG",
+    "filename": "Staff_day1_AlyGoelzer_257A6727.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1071,
+    "sha256": "12f16a1156bf75e0afd5d7410ad8d58444bf8ed1f339a5caf5027e4f3df7e955"
+  },
+  "volunteer-gallery-serve": {
+    "file": "library/volunteer-gallery-serve.webp",
+    "alt": "A crew member pours drinks at a busy festival stand",
+    "id": "18pdtK2ktJ2guhTBqt-6mUjl1-Qxgbcnf",
+    "filename": "Staff_Day1_Aly Goelzer_257A7712.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 955,
+    "sha256": "bd8711c244859b33eedaa15172d01ac9b487aaf56dfcdc82d39177c61c2f7acb"
+  },
+  "volunteer-gallery-tent": {
+    "file": "library/volunteer-gallery-tent.webp",
+    "alt": "Crew members serve a guest at a concession tent",
+    "id": "1xIC64QdYETkP2iz3jCpeAy3YuoEmvcbs",
+    "filename": "Staff_Day1_Aly Goelzer_257A6944.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 968,
+    "sha256": "b14c2338340ff7d724870e307039a18c2d51b5d8a37aa8d6fc78869e5e64f9aa"
+  },
+  "volunteer-interest-crew": {
+    "file": "library/volunteer-interest-crew.webp",
+    "alt": "Two festival crew members pose together while serving drinks at a tent",
+    "id": "1R3Vik82JuzXmQS7MeLwpPhLYjfGvDosV",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3290.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1186,
+    "sha256": "8dbd5711409a940daa291055dc26d979ff69eb7189bf9c49ddc786dcffb1b7b1"
+  },
+  "access-gallery-west-gate-check": {
+    "file": "library/access-gallery-west-gate-check.webp",
+    "alt": "Festival guests pass through the West Gate entrance",
+    "id": "1UmNuiNiVICxJOQxUIzIvAMfyoydNJXVK",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6293.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "27e9e3b56f8ec08ca73b702c0667980e2a9adf67223c7da4d36bb31f5f0c09bf"
+  },
+  "access-gallery-west-express": {
+    "file": "library/access-gallery-west-express.webp",
+    "alt": "The West Express entrance and pedestrian rails at Soo Pass Ranch",
+    "id": "1LVgc543sriAA7LKX_HS0P3ZmQJPeM7SZ",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6351.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "a1fe7397f9c2f07ef9ff7ba933be4f5fe3c640947e8674306bcd8d58231c2f41"
+  },
+  "access-gallery-entrance-lanes": {
+    "file": "library/access-gallery-entrance-lanes.webp",
+    "alt": "Festival guests queue between the metal rails outside West Gate",
+    "id": "1-qFgqhCJmMyDNSuaNyNM2xPyvke3aCf0",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6222.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "f109a5d8678eacfa475bf825e4f3699291c5e3ff57b63c29406527c2117b9266"
+  },
+  "access-gallery-trading-post": {
+    "file": "library/access-gallery-trading-post.webp",
+    "alt": "Festivalgoers gather in front of the Trading Post Stage at night",
+    "id": "1co9ip4itMjXelTQSvdJ2buuYWUVBghRf",
+    "filename": "TradingPostStage_Places_Day3_AlyGoelzer_257A4432.jpg",
+    "folder": "SATURDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 937,
+    "sha256": "ef5029a98a15cb290ac783ddb8be8d47419f7b2345c51fc62cc39d1a5e8cb968"
+  },
+  "access-gallery-festival-friends": {
+    "file": "library/access-gallery-festival-friends.webp",
+    "alt": "Three friends pause for a photo among the evening festival crowd",
+    "id": "1DFp8g8A5B4LtJaZTUcDyuaeC_LUyj5kl",
+    "filename": "Fans_preparty_Aly Goelzer_257A5867.jpg",
+    "folder": "WEDNESDAY/Fans/Crowds",
+    "width": 1440,
+    "height": 950,
+    "sha256": "b63e05013e69a36969a71839195b8f4514f7a6f37737a9d8e0aececc7821f17d"
+  },
+  "access-gallery-walkway": {
+    "file": "library/access-gallery-walkway.webp",
+    "alt": "Festivalgoers walk toward the West Gate along the paved approach",
+    "id": "12aC0cwuduXtRshgGfo7x-JaqCUqMfOAf",
+    "filename": "Locations_fans_Day1_Aly Goelzer_257A6335.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 1065,
+    "sha256": "ff452a93bbd4aefc77b39bc4d6133b1520207e0c228b77e6e2439d41b079c9f4"
+  },
+  "guide-campsite-contest": {
+    "file": "library/guide-campsite-contest.webp",
+    "alt": "America’s 250th birthday campsite decor contest, presented by Alpha News",
+    "filename": "WE-Fest-Campground-Contest-660x660-040226.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 660,
+    "height": 660,
+    "sha256": "253906a5b09d18ad12cdf01fc7ea9f35a35e3d75c05118c07af3c88a489b33d8"
+  },
+  "guide-baggo": {
+    "file": "library/guide-baggo.webp",
+    "alt": "2026 Baggo Tournament poster",
+    "filename": "WE-FEST-BAGGO-Image-800-032026.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 800,
+    "height": 800,
+    "sha256": "369b4d6483d4048db415939e95927259b07cb46c5459924930ba6673b47708b2"
+  },
+  "guide-east-village": {
+    "file": "library/guide-east-village.webp",
+    "alt": "East Village artwork featuring Bingo, Bloodies & Brunch, Five Rocks Distilling, and SuiteShots",
+    "filename": "WE-Fest-East-Village-Featured-Image-071526.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 800,
+    "height": 800,
+    "sha256": "9da2e4e652e47d7654c353bcdd9a056b741d293c51ebee232dd6f4ea403c2a5f"
+  },
+  "guide-karaoke": {
+    "file": "library/guide-karaoke.webp",
+    "alt": "Road to WE Fest karaoke contest artwork",
+    "filename": "WE-Fest-Karaoke-Contest-080326.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 800,
+    "height": 640,
+    "sha256": "1dfc5d8cadbe13addd24f75cf7642aaf2f0ffeb9a1c804fa2e8dd4ab39216c1f"
+  },
+  "guide-outfit-themes": {
+    "file": "library/guide-outfit-themes.webp",
+    "alt": "2026 Daily Outfit Themes poster",
+    "filename": "WE-Fest-Daily-Themes-2026-RWB-em660-v050826.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 660,
+    "height": 660,
+    "sha256": "9eef1508ce52b0faf803a75fa291a2a5b7824e9f0fc98c6dace4469f57785b03"
+  },
+  "guide-scavenger-hunt": {
+    "file": "library/guide-scavenger-hunt.webp",
+    "alt": "WE Fest Scavenger Hunt artwork with map pins over the festival",
+    "filename": "WE-Fest-Scavenger-Hunt-071223.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 800,
+    "height": 800,
+    "sha256": "4ed3b751c26ec4d18b4a667cdbda91d0c74a755c20254d58a2f11a52c7494da9"
+  },
+  "guide-helicopter": {
+    "file": "library/guide-helicopter.webp",
+    "alt": "Lake Superior Helicopters’ WE Fest artwork",
+    "filename": "WE-Fest-Helicopter-Rides-1080x1080-072123.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 1080,
+    "height": 1080,
+    "sha256": "d6c61c05c5868664a9c72fbea9f9434e56ffdfbbd39a354f3530a37beeda663e"
+  },
+  "guide-helicopter-map": {
+    "file": "library/guide-helicopter-map.webp",
+    "alt": "Official WE Fest helicopter pickup map near Eagle Campground",
+    "filename": "WE-Fest-Helicopter-Rides-Map-071525.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 1200,
+    "height": 1166,
+    "sha256": "d399531a0ddc23583f79a5b2668f0392c540d477918a41b20908ad5a0c467656"
+  },
+  "guide-line-dancing": {
+    "file": "library/guide-line-dancing.webp",
+    "alt": "Kickin’ Country line dancing and dance lessons at the East Village",
+    "filename": "WE-Fest-Kickin-Country-Dance-Lessons-Poster-0726.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 800,
+    "height": 1067,
+    "sha256": "f9984175ee94b10c029b3083d85d5ffce370c55b776aacbd7448f23d223765c9"
+  },
+  "guide-dance-competition": {
+    "file": "library/guide-dance-competition.webp",
+    "alt": "2026 Country Swing Dance Competition poster",
+    "filename": "WE-Fest-Dance-Competition-Poster-0726.jpg",
+    "folder": "WE Fest Good Times Guide",
+    "width": 800,
+    "height": 1067,
+    "sha256": "4b9c3c2ff2649a9e8ef772889c34f962a01abea5dd26579e50a3dde843f2d241"
   }
 }
