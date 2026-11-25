@@ -21,7 +21,7 @@ function VenueDiagram() {
 
 type VenuePreview = {name: string; side: 'left' | 'right'; vertical: 'top' | 'bottom'};
 
-function VenueCanvas({onEnlarge}: {onEnlarge?: () => void}) {
+function VenueCanvas({onEnlarge, highlightAccessibility}: {onEnlarge?: () => void; highlightAccessibility: boolean}) {
   const id = useId();
   const scroll = useRef<HTMLDivElement>(null);
   const buttons = useRef(new Map<string, SVGGElement>());
@@ -106,11 +106,12 @@ function VenueCanvas({onEnlarge}: {onEnlarge?: () => void}) {
             {venueAreas.map(item => {
               const {fill, ink} = venueStyles[item.group];
               const width = item.width ?? 120;
+              const highlighted = highlightAccessibility && item.name === 'Accessible Parking';
               return (
                 <g key={item.name} ref={element => {
                   if (element) buttons.current.set(item.name, element);
                   else buttons.current.delete(item.name);
-                }} className={`wf-seat-area ${selected && selected !== item.name ? 'is-dimmed' : 'is-active'}`}
+                }} className={`wf-seat-area ${selected && selected !== item.name ? 'is-dimmed' : 'is-active'}${highlighted ? ' wf-access-map-area' : ''}`}
                   role="button" tabIndex={0} aria-label={item.name}
                   aria-pressed={selected === item.name} aria-description={item.detail}
                   style={{fill, color: ink}}
@@ -150,13 +151,13 @@ function VenueCanvas({onEnlarge}: {onEnlarge?: () => void}) {
   );
 }
 
-export function VenueMap() {
+export function VenueMap({highlightAccessibility = false}: {highlightAccessibility?: boolean} = {}) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [expanded, setExpanded] = useState(false);
 
   return (
     <section id="concert-venue-map" className="wf-seating-map wf-venue-map" aria-label={title}>
-      <VenueCanvas onEnlarge={() => {
+      <VenueCanvas highlightAccessibility={highlightAccessibility} onEnlarge={() => {
         setExpanded(true);
         dialog.current?.showModal();
       }}/>
@@ -169,7 +170,7 @@ export function VenueMap() {
         onClose={() => setExpanded(false)}
         onClick={event => {if (event.target === event.currentTarget) dialog.current?.close()}}>
         <header><h3>{title}</h3><button type="button" aria-label="Close venue map" onClick={() => dialog.current?.close()}><X aria-hidden="true"/></button></header>
-        {expanded && <div className="wf-seating-dialog-content"><VenueCanvas/></div>}
+        {expanded && <div className="wf-seating-dialog-content"><VenueCanvas highlightAccessibility={highlightAccessibility}/></div>}
       </dialog>
     </section>
   );

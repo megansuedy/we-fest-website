@@ -24,11 +24,6 @@ const aroundTheRanch = [
   'home-card-parking', 'home-card-checklist', 'stay-lodging', 'stay-camping',
 ] satisfies PhotoPlacement[];
 
-const people = [
-  'work-crew', 'work-community', 'volunteering-community',
-  'hero-work-at-wefest', 'hero-volunteering', 'hero-contact-us', 'home-card-checklist',
-] satisfies PhotoPlacement[];
-
 const festival = [
   'home-story-ranch-people', 'home-story-stage-wide', 'hero-camping',
   'experience-east-village', 'experience-dancing', 'home-story-vip-people',
@@ -36,7 +31,6 @@ const festival = [
 ] satisfies PhotoPlacement[];
 
 export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = {
-  home: {title: 'Good Times at the Ranch', photos: festival},
   'tickets-passes': {title: 'Find Your Spot in the Crowd', photos: tickets},
   stay: {
     title: 'Make Yourself at Home',
@@ -81,18 +75,64 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
       'experience-gallery-camp-cookout',
     ],
   },
-  'festival-info': {title: 'A Look Around WE Fest', photos: festival},
+  'festival-info': {
+    title: 'A Look Around WE Fest',
+    photos: [
+      'info-gallery-entry',
+      'info-gallery-campground-entrance',
+      'info-gallery-hat-stand',
+      'info-gallery-evening-crowd',
+      'info-gallery-food-stand',
+      'info-gallery-festival-friends',
+      'info-gallery-neon-saloon',
+      'info-gallery-blue-ox',
+    ],
+  },
   sponsors: {
     title: 'Out and About with Our Partners',
-    photos: ['hero-sponsors', 'sponsors-invitation', 'experience-east-village-card',
-      'experience-dancing-card', 'experience-explore', 'home-story-vip-wide'],
+    photos: [
+      'sponsors-gallery-red-bull',
+      'sponsors-gallery-white-claw',
+      'sponsors-gallery-country-financial',
+      'sponsors-gallery-five-rocks',
+      'sponsors-gallery-sun-cruiser',
+      'sponsors-gallery-shooting-star',
+    ],
   },
-  'work-at-wefest': {title: 'Meet the People Behind WE Fest', photos: people},
-  volunteering: {title: 'The People Who Pitch In', photos: people},
+  'work-at-wefest': {
+    title: 'Meet the People Behind WE Fest',
+    photos: [
+      'work-gallery-ems-team',
+      'work-gallery-service-counter',
+      'work-gallery-gate-security',
+      'work-gallery-hospitality',
+      'work-gallery-merchandise',
+      'work-gallery-medical-crew',
+      'work-gallery-neon-saloon',
+    ],
+  },
+  volunteering: {
+    title: 'The People Who Pitch In',
+    photos: [
+      'volunteer-gallery-welcome',
+      'volunteer-gallery-stage-crew',
+      'volunteer-gallery-grounds',
+      'volunteer-gallery-neon',
+      'volunteer-gallery-arrivals',
+      'volunteer-gallery-serve',
+      'volunteer-gallery-tent',
+    ],
+  },
   'accessibility-information': {
     title: 'Around the Festival Grounds',
-    photos: ['hero-accessibility-information', 'hero-map-parking', 'home-card-parking',
-      'music-ticket-callout', 'faqs-contact', 'home-story-stage-wide'],
+    photos: [
+      'access-gallery-west-gate-check',
+      'access-gallery-west-express',
+      'access-gallery-trading-post',
+      'access-gallery-walkway',
+      'access-gallery-festival-friends',
+      'access-gallery-entrance-lanes',
+    ],
   },
   'press-resources': {title: 'Scenes from WE Fest', photos: music},
   'festival-app': {
@@ -109,5 +149,11 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
     photos: ['hero-wristband-activation', 'wristband-entry', 'home-card-checklist',
       'hero-festival-info', 'home-card-tickets', 'home-story-stage-wide'],
   },
-  'contact-us': {title: 'See You at the Ranch', photos: people},
+  'contact-us': {
+    title: 'See You at the Ranch',
+    photos: [
+      'work-crew', 'work-community', 'volunteering-community',
+      'hero-work-at-wefest', 'hero-volunteering', 'hero-contact-us', 'home-card-checklist',
+    ],
+  },
 };
