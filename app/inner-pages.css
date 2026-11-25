@@ -741,9 +741,10 @@
 .wf-wristband-steps p + p { margin-top: 14px; }
 .wf-wristband-steps ol { margin: 16px 0 0; padding-left: 26px; font-size: 21px; line-height: 1.4; }
 .wf-wristband-steps li + li { margin-top: 8px; }
-.wf-wristband-steps p + .wf-text-link { margin-top: 16px; }
+.wf-wristband-steps p + .wf-text-link,
+.wf-wristband-steps .wf-text-link + p { margin-top: 16px; }
 #cashless-setup { scroll-margin-top: calc(var(--header) + 24px); }
-.wf-wristband-cash { margin-top: 36px; padding-top: 24px; border-top: 1px solid #ffffff60; }
+.wf-wristband-cash { padding: clamp(20px, 3vw, 32px); border: 1px solid #ea9e2380; border-radius: 14px; background: #ea9e2318; }
 .wf-wristband-cash p { max-width: 92ch; margin-top: 12px; }
 .wf-wristband-tips > img { width: min(100%, 440px); height: auto; justify-self: center; }
 
