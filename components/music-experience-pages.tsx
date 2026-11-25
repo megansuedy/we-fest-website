@@ -62,9 +62,9 @@ export function HistoryContent() {
   const [year, setYear] = useState(historyYears[0].year);
   const [query, setQuery] = useState('');
   const selected = historyYears.find(lineup => lineup.year === year)!;
-  const names = selected.artists
-    .filter(name => name.toLowerCase().includes(query.toLowerCase()))
-    .sort((a, b) => a.localeCompare(b));
+  const normalizedQuery = query.toLowerCase();
+  const matchingArtists = [...selected.artists.entries()]
+    .filter(([, name]) => name.toLowerCase().includes(normalizedQuery));
   const poster = lineupPosters[year];
   const posterPath = `/assets/history/we-fest-${year}-lineup.jpg`;
 
@@ -83,10 +83,10 @@ export function HistoryContent() {
       </div>
       <div className="wf-history-stage">
         <div className="wf-history-year">{year}<span>WE FEST LINEUP</span></div>
-        {names.length ? (
+        {matchingArtists.length ? (
           <ul aria-label={`${year} artists`}>
-            {names.map((name, index) => <li key={name + index}>
-              {selected.headliners.includes(name) ? <strong>{name}</strong> : name}
+            {matchingArtists.map(([index, name]) => <li key={index}>
+              {selected.headliners[index] === name ? <strong>{name}</strong> : name}
             </li>)}
           </ul>
         ) : <p className="wf-empty">No matching artists in {year}.</p>}
@@ -96,7 +96,6 @@ export function HistoryContent() {
           <a href={posterPath} target="_blank" rel="noreferrer">
             <img src={posterPath} {...poster} alt={`Open the ${year} WE Fest lineup poster at full size`} loading="lazy"/>
           </a>
-          <figcaption>{year} WE Fest lineup poster</figcaption>
         </figure>
       )}
     </Section>

@@ -360,12 +360,6 @@
   border-radius: 14px;
 }
 
-.wf-history-poster figcaption {
-  margin-top: 10px;
-  color: var(--blue);
-  font-size: 17px;
-}
-
 .wf-history-story,
 .wf-history-story .wf-eyebrow {
   color: #fff;
