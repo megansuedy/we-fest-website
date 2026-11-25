@@ -546,11 +546,3 @@
 #electric-campsite {
   scroll-margin-top: calc(var(--header) + 80px);
 }
-
-.wf-camp-hilltop-highlight {
-  fill: #f3c96055;
-  stroke: #825315;
-  stroke-width: 2;
-  stroke-dasharray: 6 4;
-  pointer-events: none;
-}

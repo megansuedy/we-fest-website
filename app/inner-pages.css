@@ -261,7 +261,71 @@
 }
 
 .wf-travel-sidebar .wf-plan-quick-links { border-top: 0; margin-top: 0; padding-top: 0; }
-.wf-arrival-search { margin-bottom: 24px; }
+
+
+.wf-planner-content > .wf-travel-directions {
+  padding-block: clamp(24px, 3vw, 42px);
+}
+
+.wf-travel-directions .wf-section-heading {
+  margin-bottom: 18px;
+}
+
+.wf-travel-directions .wf-section-heading h2,
+.wf-travel-directions .wf-address > svg {
+  color: var(--rust);
+}
+
+.wf-travel-directions .wf-address {
+  padding-block: 0 24px;
+}
+
+.wf-travel-directions .wf-card-grid > .wf-info-card,
+.wf-parking-rules {
+  border: 2px solid #141414;
+}
+
+.wf-travel-maps .wf-camp-map-details {
+  block-size: 128px;
+  padding-block: 10px;
+}
+
+.wf-travel-maps .wf-camp-map-details h4 {
+  margin-bottom: 4px;
+}
+
+.wf-parking-rules {
+  margin-top: 26px;
+  padding: clamp(18px, 3vw, 28px);
+  border-radius: 16px;
+  background: #fffdf4;
+}
+
+.wf-parking-rules h3 {
+  margin-bottom: 10px;
+}
+
+.wf-travel-tilt .wf-card-grid > .wf-info-card:nth-child(even) {
+  --travel-card-tilt: .9deg;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .wf-travel-tilt .wf-card-grid > .wf-info-card:hover {
+    z-index: 1;
+    transform: translateY(-4px) rotate(var(--travel-card-tilt, -.9deg));
+    box-shadow: 0 9px 0 #141414;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wf-travel-tilt .wf-card-grid > .wf-info-card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .wf-travel-maps .wf-camp-map-details { block-size: 192px; }
+}
 
 .wf-shuttle-cards .wf-info-card {
   background: #dfedef;
@@ -279,4 +343,98 @@
   #activities .wf-activity-card { transition: transform 180ms ease; }
   #activities .wf-activity-card:hover { transform: rotate(-1.5deg); }
   #activities .wf-activity-card:nth-child(even):hover { transform: rotate(1.5deg); }
+}
+
+.wf-history-stage li > strong {
+  font-weight: 800;
+}
+
+.wf-history-poster {
+  max-width: 760px;
+  margin: 32px auto 0;
+  text-align: center;
+}
+
+.wf-history-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ink);
+  border-radius: 14px;
+}
+
+.wf-history-poster a {
+  display: block;
+  border-radius: 14px;
+}
+
+.wf-history-poster figcaption {
+  margin-top: 10px;
+  color: var(--blue);
+  font-size: 17px;
+}
+
+.wf-history-story,
+.wf-history-story .wf-eyebrow {
+  color: #fff;
+}
+
+.wf-history-story-copy > p:last-of-type {
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.wf-history-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 4px solid #000;
+  border-radius: 16px;
+  background: #000;
+}
+
+.wf-history-video iframe,
+.wf-history-video button,
+.wf-history-video img {
+  width: 100%;
+  height: 100%;
+}
+
+.wf-history-video iframe,
+.wf-history-video button {
+  display: block;
+  border: 0;
+}
+
+.wf-history-video button {
+  padding: 0;
+  background: #000;
+}
+
+.wf-history-video button:focus-visible {
+  outline-offset: -5px;
+}
+
+.wf-history-video img {
+  object-fit: cover;
+}
+
+.wf-history-video button > span {
+  position: absolute;
+  inset: auto 8px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--cream);
+  color: var(--ink);
+  font-weight: 800;
+}
+
+@media (max-width: 640px) {
+  .wf-inner-page #main-content > .updates {
+    padding-bottom: calc(var(--wf-footer-overlap) - 30px);
+  }
 }

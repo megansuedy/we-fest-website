@@ -1058,5 +1058,35 @@
     "width": 1440,
     "height": 960,
     "sha256": "df65a3856b413eaa1edc5d1a1f524878ade754955c1a9eb6e8d795d34912a1ae"
+  },
+  "history-hero-performing": {
+    "file": "library/history-hero-performing.webp",
+    "alt": "A Flatland Cavalry singer raises his hand while performing at WE Fest",
+    "id": "1meQorUwfkGU85WdBXGJ_KYxp2_u5GZ4G",
+    "filename": "AD4I0407.JPEG",
+    "folder": "THURSDAY/PHOTO/Flatland Cavalry/APPROVED",
+    "width": 1920,
+    "height": 1536,
+    "sha256": "40868582b57aea5f0c4d556390c59cb342096d09f028ba2bc83abeac7579635e"
+  },
+  "history-hero-barn-stage": {
+    "file": "library/history-hero-barn-stage.webp",
+    "alt": "A nighttime audience fills the lawn in front of the WE Fest Barn Stage",
+    "id": "1Msoai3Epoxcvt7hUrJCoPSOo5V9JuGeB",
+    "filename": "Copy of Barn Stage CA.jpg",
+    "folder": "WEDNESDAY/Collins Faves - dups",
+    "width": 1920,
+    "height": 1006,
+    "sha256": "e282222b8c191896066e1b9e4ff403b975a18eaf6f35cfe1d95bbff105db81ed"
+  },
+  "history-hero-concert-bowl": {
+    "file": "library/history-hero-concert-bowl.webp",
+    "alt": "A festivalgoer watches the packed WE Fest concert bowl from a railing",
+    "id": "1-i1G5pyxchGGaOjGh6cJRNqmp1EpvaqF",
+    "filename": "Fans_Day1_Aly Goelzer_A58I8964.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1243,
+    "sha256": "f7b550ed350865ad8b141efd25addd2f1fd59550f3fb0899a7acfa8ed3651b10"
   }
 }
