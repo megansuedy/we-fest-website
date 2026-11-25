@@ -5,7 +5,7 @@ import type photoPlacements from '@/lib/festival-photos.json';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {LineupBrowser} from '@/components/lineup-browser';
 import {useEffect,useRef,useState} from "react";
-import {ArrowUpRight,ChevronLeft,ChevronRight,Music,Play,Search,X} from "lucide-react";
+import {ChevronLeft,ChevronRight,Music,Play,Search,X} from "lucide-react";
 import musicData from "@/lib/music-data.json";
 import info from "@/lib/info-data.json";
 import {FestivalButton} from "@/components/site-chrome";
@@ -175,17 +175,13 @@ export function ExperienceContent() {
               <h3>{activity.title}</h3>
               <p>{activity.description}</p>
               <details className="wf-card-details">
-                <summary>View 2026 details<span className="sr-only"> for {activity.title}</span></summary>
+                <summary>View details<span className="sr-only"> for {activity.title}</span></summary>
                 {activity.details.map(detail => <p key={detail}>{detail}</p>)}
                 {activity.links?.map(link => <a className="wf-inline-link" key={link.href} href={link.href}>{link.label}</a>)}
               </details>
             </div>
           </article>
         ))}
-      </div>
-      <div className="wf-actions">
-        <a className="wf-text-link" href={experience.source}>Official Good Times Guide <ArrowUpRight aria-hidden="true" /></a>
-        <a className="wf-text-link" href="https://www.youtube.com/watch?v=lwVYhacqKS0">Watch WE Fest Is More Than Music <ArrowUpRight aria-hidden="true" /></a>
       </div>
     </Section>
     <Section id="east-village" tone="teal">
