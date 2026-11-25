@@ -8,7 +8,7 @@ import {ArrowUpRight,Music,Play,Search,X} from "lucide-react";
 import musicData from "@/lib/music-data.json";
 import info from "@/lib/info-data.json";
 import {FestivalButton} from "@/components/site-chrome";
-import {Note,PageNav,SearchField,Section,SourceNote} from "@/components/inner-ui";
+import {PageNav,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
 export function MusicContent(){return <LineupBrowser/>}
 const historyYears = [...musicData.history].reverse();
@@ -129,16 +129,9 @@ const activityPhotos = {
  'Scavenger Hunt': festivalPhoto('experience-explore'),
 } satisfies Record<string, ReturnType<typeof festivalPhoto>>;
 const experience = info.pages.experience;
-const activityCategories = ['All activities', ...new Set(experience.activities.map(activity => activity.category))];
 
 export function ExperienceContent() {
-  const [query, setQuery] = useState('');
-  const [category, setCategory] = useState('All activities');
   const [vendorQuery, setVendorQuery] = useState('');
-  const activities = experience.activities.filter(activity =>
-    (activity.title + ' ' + activity.description).toLowerCase().includes(query.toLowerCase()) &&
-    (category === 'All activities' || activity.category === category),
-  );
   const vendors = experience.vendors.filter(vendor =>
     (vendor.name + ' ' + vendor.food).toLowerCase().includes(vendorQuery.toLowerCase()),
   );
@@ -146,17 +139,8 @@ export function ExperienceContent() {
   return <>
     <Section id="activities" kicker="There's a whole ranch to explore" title="More than music."
       description="Between the sets, discover the places and activities that have made festival weekends so memorable.">
-      <Note>Explore past festival favorites below. The official activity guide still features 2026 programming; 2027 activity times, registration, and themes will be announced separately.</Note>
-      <div className="wf-filter-bar">
-        <SearchField label="Search activities" value={query} onChange={setQuery} placeholder="Find your kind of fun…"/>
-        <label>Activity type
-          <select value={category} onChange={event => setCategory(event.target.value)}>
-            {activityCategories.map(option => <option key={option}>{option}</option>)}
-          </select>
-        </label>
-      </div>
       <div className="wf-activity-grid">
-        {activities.map(activity => {
+        {experience.activities.map(activity => {
           const photo = activityPhotos[activity.title as keyof typeof activityPhotos];
           return <article key={activity.title} className="wf-activity-card">
             {photo && <FestivalImage photo={photo} loading="lazy"/>}
@@ -169,7 +153,6 @@ export function ExperienceContent() {
           </article>;
         })}
       </div>
-      {activities.length === 0 && <p className="wf-empty">No activities match. Try another search or category.</p>}
     </Section>
     <Section id="east-village" tone="teal">
       <div className="wf-split">
@@ -183,7 +166,7 @@ export function ExperienceContent() {
         </div>
       </div>
     </Section>
-    <Section id="vendors" kicker="Something good around every corner" title="A taste of the ranch."
+    <Section id="vendors" kicker="Something good around every corner" title="Food Vendors"
       description="A look at the vendors in the currently published 2026 guide. The 2027 vendor list, menus, locations, and dietary offerings are not confirmed.">
       <SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search past vendors or food…"/>
       <div className="wf-vendor-grid">
