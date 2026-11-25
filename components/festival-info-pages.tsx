@@ -2,7 +2,7 @@
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {useState,useSyncExternalStore} from "react";
-import {ArrowRight,ArrowUpRight,Download,Mail,MapPin,Music,Smartphone,Ticket,Users,Check} from "lucide-react";
+import {ArrowRight,ArrowUpRight,CalendarDays,Download,Mail,MapPin,Music,Smartphone,Tent,Ticket,Users,Check} from "lucide-react";
 import data from "@/lib/info-data.json";
 import tickets from "@/lib/ticket-data.json";
 import assets from "@/lib/asset-index.json";
@@ -13,7 +13,72 @@ export function FestivalInfoContent(){const p=data.pages['festival-info'];return
 export function FAQsContent(){const [query,setQuery]=useState(''),[category,setCategory]=useState('All questions');const items=data.pages.faqs.faqs.filter(x=>(x.question+' '+x.answer).toLowerCase().includes(query.toLowerCase())&&(category==='All questions'||x.category===category));return <><Section id="questions" kicker="A little help before the good times" title="You've got questions. We've got answers."><div className="wf-faq-search"><SearchField label="Search frequently asked questions" value={query} onChange={setQuery} placeholder="Try camping, tickets, bags…"/><div className="wf-chips">{['All questions','Concert','Tickets & passes','Camping','VIP','General'].map(x=><button key={x} aria-pressed={category===x} onClick={()=>setCategory(x)}>{x}</button>)}</div></div><p className="wf-results" role="status">{items.length} answers</p><FAQList items={items}/>{!items.length?<div className="wf-empty"><p>No answers match that search.</p><button onClick={()=>{setQuery('');setCategory('All questions')}}>Reset search</button></div>:null}<SourceNote href="https://wefest.com/faqs/"/><Callout title="Still wondering?" text="The WE Fest team can help you find the right answer." href="/contact-us" label="Get in touch" photo={festivalPhoto("faqs-contact")}/></Section></>}
 export function AccessibilityContent(){const [query,setQuery]=useState('');const page=data.pages['accessibility-information'];const sections=page.sections.filter(x=>(x.title+' '+x.text).toLowerCase().includes(query.toLowerCase()));return <><PageNav items={[["Plan your visit","accessibility"],["Maps","accessible-maps"],["Get assistance","access-contact"]]}/><Section id="accessibility" kicker="Country music is for everyone" title="Plan a weekend that works for you." description="Explore the terrain, seating, transport, and services at Soo Pass Ranch."><SearchField label="Search accessibility information" value={query} onChange={setQuery} placeholder="Search seating, service animals, medication…"/><div className="wf-access-list">{sections.map((x,i)=><article key={x.title}><span>{String(i+1).padStart(2,'0')}</span><div><h3>{x.title}</h3><p>{x.text}</p></div></article>)}</div>{!sections.length?<p className="wf-empty">No accessibility topics match your search.</p>:null}<Note>Check accessible ticket and campsite availability directly with the WE Fest team. Prior-year sold-out messages have not been treated as 2027 availability.</Note></Section><Section id="accessible-maps" tone="teal" kicker="Know your route" title="Get familiar with the grounds."><div className="wf-card-grid two"><MapViewer src="/assets/inner/map-ranch.jpg" title="Soo Pass Ranch map" description="Accessible camping, facilities, and travel routes."/><MapViewer src="/assets/inner/map-venue.jpg" title="Concert venue map" description="Explore the concert bowl and venue areas."/></div></Section><Section id="access-contact" kicker="Make arrangements ahead of time" title="Let's plan your visit together."><div className="wf-card-grid two"><InfoCard title="Accessibility questions" href="mailto:ada@wefest.com" label="Email ada@wefest.com"><p>Ask about seating, camping, and accessible transport before you arrive.</p></InfoCard><InfoCard title="Medication & special arrangements" href="mailto:info@wefest.com" label="Email info@wefest.com"><p>Contact the team about refrigerated medication, dietary requirements, service animals, or other arrangements.</p></InfoCard></div><FAQList items={[{question:'Is accessible transport a taxi service?',answer:'No. The accessible transport team operates between designated pickup and drop-off points. Contact the festival about your needs before arriving.'},{question:'Which mobility devices are allowed?',answer:'Guests with mobility disabilities may use motorized wheelchairs and three- or four-wheel scooters. Personal golf carts, ATVs, motorbikes, and two-wheel scooters are not permitted.'},{question:'What is required for accessible parking?',answer:'Bring a state-issued disability plate, placard, or hangtag. Check the parking page for pass options and locations.'}]}/><SourceNote href={page.source}/></Section></>}
 export function SponsorsContent(){const [category,setCategory]=useState('All partners');const list=assets.sponsors.filter(x=>category==='All partners'||x.category===category);return <><Section id="partners" kicker="Good people make great weekends" title="Thank you to our partners." description="Meet the partners currently recognized on the official WE Fest website."><div className="wf-chips">{['All partners','SPONSORS','BEVERAGE PARTNERS','MEDIA PARTNERS'].map(x=><button key={x} aria-pressed={category===x} onClick={()=>setCategory(x)}>{x==='All partners'?x:x.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())}</button>)}</div><div className="wf-sponsor-grid">{list.map(x=><figure key={x.name}><img src={x.src} alt={x.name} loading="lazy"/><figcaption>{x.name}</figcaption></figure>)}</div><Callout title="Be part of the good times." text="Explore sponsorship opportunities and put your brand in the middle of country heaven." href="/contact-us?topic=Sponsorship" label="Ask about sponsorship" photo={festivalPhoto("sponsors-invitation")}/></Section></>}
-export function WorkContent(){const page=data.pages['work-at-wefest'];return <><PageNav items={[["Why work WE Fest","work-benefits"],["Roles","roles"],["Apply","apply"],["Volunteer","volunteer"]]}/><Section id="work-benefits" kicker="Your crew. Your festival." title="Bring the weekend to life."><div className="wf-card-grid four">{page.benefits.map((x,i)=><InfoCard key={x} title={['Music off the clock','Stay on site','Flexible opportunities','Work with your crew'][i]} number={'0'+(i+1)}><p>{x}.</p></InfoCard>)}</div></Section><Section id="roles" tone="teal" kicker="Find your place on the team" title="A role for the way you work."><div className="wf-role-list">{page.roles.map((x,i)=><a href="#apply" key={x}><span>0{i+1}</span><h3>{x}</h3><ArrowUpRight/></a>)}</div><p className="wf-small-note">Pay varies by role and experience. Current openings and job-specific details are listed in the official hiring portal.</p></Section><Section id="apply" kicker="Ready to join us?" title="Make it a working weekend."><div className="wf-split"><div><p>Explore the open roles and apply through the official WE Fest hiring portal. Employment questions go directly to the festival team.</p><div className="wf-actions"><FestivalButton href="/contact-us?topic=Employment">Ask about working</FestivalButton><a className="wf-text-link" href={page.applyUrl} target="_blank" rel="noreferrer">Official hiring portal<ArrowUpRight/></a><a className="wf-text-link" href={'mailto:'+page.contactEmail}>{page.contactEmail}<ArrowUpRight/></a></div></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('work-crew')} loading="lazy"/></div><SourceNote href={page.source}/></Section><Section id="volunteer" tone="white"><Callout title="More of a community crew?" text="Meet the local organizations who help make the festival possible and ask about volunteer group opportunities." href="/volunteering" label="Explore volunteering" photo={festivalPhoto("work-community")}/></Section></>}
+export function WorkContent() {
+  const page = data.pages["work-at-wefest"];
+  const benefitCards = [
+    { title: "Music off the clock", text: "Enjoy the festival with an employee music wristband.", Icon: Music },
+    { title: "Stay on-site", text: "Free employee parking and camping.", Icon: Tent },
+    { title: "Flexible opportunities", text: "Shifts before, during, and after WE Fest.", Icon: CalendarDays },
+    { title: "Work with your crew", text: "Request shifts with friends.", Icon: Users },
+  ];
+
+  return (
+    <>
+      <PageNav items={[["Why work WE Fest", "work-benefits"], ["Roles", "roles"], ["Apply", "apply"], ["Volunteer", "volunteer"]]} />
+      <Section id="work-benefits" kicker="Your crew. Your festival." title="Bring the weekend to life.">
+        <div className="wf-card-grid four">
+          {benefitCards.map(({ title, text, Icon }) => (
+            <InfoCard key={title} title={title} icon={<Icon className="wf-feature-icon" aria-hidden="true" />}>
+              <p>{text}</p>
+            </InfoCard>
+          ))}
+        </div>
+      </Section>
+      <Section id="roles" tone="blue" kicker="Find your place on the team" title="A role for the way you work.">
+        <div className="wf-role-list">
+          {page.roles.map((role, index) => (
+            <a href={page.applyUrl} target="_blank" rel="noreferrer" key={role}>
+              <span aria-hidden="true">0{index + 1}</span>
+              <h3>{role}</h3>
+              <ArrowUpRight aria-hidden="true" />
+            </a>
+          ))}
+        </div>
+        <p className="wf-small-note">Pay varies by role and experience. Current openings and job-specific details are listed in the official hiring portal.</p>
+      </Section>
+      <Section id="apply">
+        <div className="wf-split">
+          <div>
+            <p className="wf-eyebrow">Ready to join us?</p>
+            <h2>Why Work WE Fest?</h2>
+            <p>Explore the open roles and apply through the official WE Fest hiring portal. Employment questions go directly to the festival team.</p>
+            <ul className="wf-feature-list">
+              {page.benefits.map(({ title, description }) => (
+                <li key={title}>
+                  <Check aria-hidden="true" />
+                  <span><strong>{title}</strong> — {description}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="wf-actions">
+              <FestivalButton href="/contact-us?topic=Employment">Ask about working</FestivalButton>
+              <a className="wf-text-link" href={page.applyUrl} target="_blank" rel="noreferrer">Official hiring portal<ArrowUpRight aria-hidden="true" /></a>
+              <a className="wf-text-link" href={`mailto:${page.contactEmail}`}>{page.contactEmail}<ArrowUpRight aria-hidden="true" /></a>
+            </div>
+          </div>
+          <div className="wf-work-apply-photos">
+            <FestivalImage className="wf-rounded-photo" photo={festivalPhoto("work-crew")} loading="lazy" />
+            <FestivalImage className="wf-rounded-photo" photo={festivalPhoto("work-apply-night-crew")} loading="lazy" />
+          </div>
+        </div>
+      </Section>
+      <Section id="volunteer" tone="white">
+        <Callout title="More of a community crew?" text="Meet the local organizations who help make the festival possible and ask about volunteer group opportunities." href="/volunteering" label="Explore volunteering" photo={festivalPhoto("work-community")} />
+      </Section>
+    </>
+  );
+}
+
 export function VolunteeringContent(){const page=data.pages.volunteering;return <><Section kicker="Good times with a greater purpose" title="The community behind the music." description="These organizations are featured in WE Fest's current Volunteer Spotlight. Get to know the people helping at the ranch."><div className="wf-volunteer-grid">{page.organizations.map(org=>{const photo=assets.volunteers.find(a=>a.name===org.name&&a.type==='volunteer-photo');const logo=assets.volunteers.find(a=>a.name===org.name&&a.type==='volunteer-logo');return <article key={org.name}>{photo?<img className="wf-volunteer-photo" src={photo.src} alt={org.name+' volunteers'} loading="lazy"/>:null}<div>{logo?<img className="wf-volunteer-logo" src={logo.src} alt={org.name} loading="lazy"/>:null}<h3>{org.name}</h3><p>{org.description}</p></div></article>})}</div><SourceNote href={page.source}/></Section><Section id="volunteer-interest" tone="gold"><div className="wf-split"><div><p className="wf-eyebrow">Bring your organization</p><h2>Do some good. Share the good times.</h2><p>Ask the WE Fest team about volunteer group opportunities through the official inquiry form. Choose “Volunteer Groups” so your question reaches the right team.</p><FestivalButton href="/contact-us?topic=Volunteer%20Groups">Ask about volunteering</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('volunteering-community')} loading="lazy"/></div><Note>Volunteer roles, group availability, and commitments are confirmed by WE Fest. There is no general 2027 volunteer registration link published on the pages reviewed.</Note></Section></>}
 export function PressContent(){const page=data.pages['press-resources'];return <><PageNav items={[["Media kit","media-kit"],["Photography & logos","media-assets"],["Credentials","credentials"]]}/><Section id="media-kit" kicker="Tell the WE Fest story" title="Your 2027 media kit." description="Official releases, artist information, and approved creative assets, all in one place."><div className="wf-download-list">{page.resources.map((r,i)=><a key={r.title} href={r.url} target="_blank" rel="noreferrer" id={i===2?'media-assets':undefined}><span className="wf-download-icon">{r.kind==='PDF'?<Download/>:<ArrowUpRight/>}</span><div><span>{r.kind}</span><h3>{r.title}</h3></div><ArrowUpRight/></a>)}</div></Section><Section id="credentials" tone="teal"><div className="wf-split"><div><p className="wf-eyebrow">Come cover country heaven</p><h2>Media credentials.</h2><p>Request media access for August 4–7, 2027 through the official WE Fest application. The form includes your outlet, coverage plans, requested credentials, and festival dates.</p><FestivalButton href="/contact-us?topic=Press">Ask about media access</FestivalButton><p className="wf-section-link"><a className="wf-text-link" href={page.mediaApplicationUrl} target="_blank" rel="noreferrer">Official media application<ArrowUpRight/></a></p></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('press-stage')} loading="lazy"/></div><SourceNote href={page.source}/></Section></>}
 export function AppContent(){const page=data.pages['festival-app'];return <><Section id="download" kicker="Your weekend, within reach" title="Take the good times with you."><div className="wf-app-layout"><div className="wf-app-phone" aria-label="WE Fest app illustration"><div className="wf-phone-speaker"/><img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest"/><span>COUNTRY HEAVEN IN &apos;27</span><FestivalImage className="wf-phone-photo" photo={festivalPhoto('app-concert')}/><div><Music/><p>Music. Memories.<br/>Your festival weekend.</p></div></div><div><p className="wf-eyebrow">Official WE Fest App</p><h2>One more thing for your festival kit.</h2><FeatureList items={['Festival information and updates','Reminders as the weekend approaches','Mobile app for your device','A web version when you open it on desktop']}/><div className="wf-actions"><FestivalButton href="/#updates">Get festival updates</FestivalButton><a className="wf-text-link" href={page.officialLaunchUrl} target="_blank" rel="noreferrer">Official app download<ArrowUpRight/></a></div><p className="wf-small-note">The official link routes mobile visitors to the appropriate app store and desktop visitors to the web version.</p></div></div><SourceNote href="https://wefest.com/"/></Section></>}

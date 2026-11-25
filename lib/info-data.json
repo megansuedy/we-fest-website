@@ -239,10 +239,30 @@
       "source": "https://wefest.com/work-at-we-fest/",
       "intro": "Join the crew that brings WE Fest to life.",
       "benefits": [
-        "Music wristband for time off the clock",
-        "Free employee parking and camping",
-        "Opportunities before, during and after the event",
-        "Request shifts with friends"
+        {
+          "title": "Be part of the action",
+          "description": "You’ll receive a music wristband to enjoy the festival when you’re off the clock."
+        },
+        {
+          "title": "Stay on-site",
+          "description": "Free employee parking and free camping included."
+        },
+        {
+          "title": "Work with your crew",
+          "description": "Request shifts with your friends and make it even more fun."
+        },
+        {
+          "title": "Flexible opportunities",
+          "description": "Roles are available before, during, and after the festival, including setup."
+        },
+        {
+          "title": "Earn while you experience it",
+          "description": "Pay starts at minimum wage and varies by role and experience."
+        },
+        {
+          "title": "Variety of roles",
+          "description": "Campground crew, customer and employment service, parking attendant, setup, teardown, cleaning crew, post-festival cleanup, and more."
+        }
       ],
       "roles": [
         "Campground crew",

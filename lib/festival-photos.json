@@ -1228,5 +1228,85 @@
     "width": 1440,
     "height": 960,
     "sha256": "27e0362ba5850a5507b85cd2401d841eea75704000c5b879e647f01fe69756d3"
+  },
+  "work-gallery-ems-team": {
+    "file": "library/work-gallery-ems-team.webp",
+    "alt": "Five members of the WE Fest emergency medical crew pose together at the ranch",
+    "id": "1OKt9scVXxPPiu3c9WDJwezAPoaVFOXQl",
+    "filename": "EMS_Staff_Day2_Aly Goelzer_257A9053.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 962,
+    "sha256": "58c36ecff3ba9012c610c2bdece37e0b093b045d52a876ccbd02bf9c3e86b6eb"
+  },
+  "work-gallery-service-counter": {
+    "file": "library/work-gallery-service-counter.webp",
+    "alt": "WE Fest staff help guests at a service counter",
+    "id": "1Xqx79BYEEz9NJi91PnFAs0YDndqM0hhU",
+    "filename": "Staff_preparty_Aly Goelzer_257A5852.jpg",
+    "folder": "WEDNESDAY/Staff/Vendors",
+    "width": 1440,
+    "height": 973,
+    "sha256": "18f62fc5169539018a29a8ec72fbfd5d093308c10c317af5245f7cf767a9e9c0"
+  },
+  "work-gallery-gate-security": {
+    "file": "library/work-gallery-gate-security.webp",
+    "alt": "A WE Fest security worker checks in with a guest at an entrance",
+    "id": "1P2Y6ARissN4iVa1C6RXTazrgW6pyHCvJ",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6270.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1008,
+    "sha256": "28269afe0225b87c44fb58f53bb90dbd9d842b2393350a0925e8ac7bf4292097"
+  },
+  "work-gallery-hospitality": {
+    "file": "library/work-gallery-hospitality.webp",
+    "alt": "Two festival hospitality crew members work behind a serving counter",
+    "id": "1DNcck-VEBkk2vhebPOWkEXp2v4QxMb2G",
+    "filename": "Staff_VIP_Day3_Aly Goelzer_257A3322.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 978,
+    "sha256": "38fb7bf39f5d23a33b4d11a4037bb84ca0b0d861858801fcb7e6978d31c3dab4"
+  },
+  "work-gallery-merchandise": {
+    "file": "library/work-gallery-merchandise.webp",
+    "alt": "The merchandise crew helps a line of festival shoppers inside the barn",
+    "id": "1giWa4pnojW7RvKDwtwdpJETkbztTVz33",
+    "filename": "Merch_Day1_Aly Goelzer_257A7182.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1101,
+    "sha256": "24d12a7d3dfb42b6014c03463ef23359e81a9d6764e8e96d5ab01bc59de09bf3"
+  },
+  "work-gallery-medical-crew": {
+    "file": "library/work-gallery-medical-crew.webp",
+    "alt": "WE Fest medical crew members take a break together by a fence",
+    "id": "1uU7v1wrHJFcGWJy1IPwtk8-2hAzzeP9T",
+    "filename": "Staff_EMS_Day1_AlyGoelzer_257A7845.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 972,
+    "sha256": "7e079082814b6b990d51858793b011e15c7892f81aaa832da7f8b9752cf8dff9"
+  },
+  "work-gallery-neon-saloon": {
+    "file": "library/work-gallery-neon-saloon.webp",
+    "alt": "A Neon Saloon staff member stands behind the bar",
+    "id": "1EJw94QiBdmYWF4aP-AWzhioj5g_qKu1l",
+    "filename": "NeonSaloon_STAFF_Day1_Aly Goelzer_257A6496.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 1001,
+    "sha256": "9893825b7007b73ca8c92bb486ac32ba02b6b156ed56cc96733f862d31534d2a"
+  },
+  "work-apply-night-crew": {
+    "file": "library/work-apply-night-crew.webp",
+    "alt": "Three WE Fest emergency medical crew members walk through the grounds after dark",
+    "id": "1W2Nls6ayTIcwo-vZ9H3fWNIWM-YVuW0K",
+    "filename": "Staff_Day2_Aly Goelzer_257A0737.jpg",
+    "folder": "FRIDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "6334fed0c5e2e56e4f8f0f3ebb5305bf56c253fe6f2de71bff771f8e31a86526"
   }
 }

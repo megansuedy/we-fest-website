@@ -104,7 +104,18 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
       'sponsors-gallery-shooting-star',
     ],
   },
-  'work-at-wefest': {title: 'Meet the People Behind WE Fest', photos: people},
+  'work-at-wefest': {
+    title: 'Meet the People Behind WE Fest',
+    photos: [
+      'work-gallery-ems-team',
+      'work-gallery-service-counter',
+      'work-gallery-gate-security',
+      'work-gallery-hospitality',
+      'work-gallery-merchandise',
+      'work-gallery-medical-crew',
+      'work-gallery-neon-saloon',
+    ],
+  },
   volunteering: {title: 'The People Who Pitch In', photos: people},
   'accessibility-information': {
     title: 'Around the Festival Grounds',
