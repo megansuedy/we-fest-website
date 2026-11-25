@@ -242,7 +242,8 @@ export function WristbandContent() {
           <ol>
             <li>Find the 8-digit activation code printed inside your wristband.</li>
             <li>Enter that code as your Item ID.</li>
-            <li>Select “Let’s Get Started!” and follow the registration prompts.</li>
+            <li>Select “Let’s Get Started!”</li>
+            <li>Follow the prompts to finish registration.</li>
           </ol>
         </article>
         <article id="cashless-setup">
@@ -254,16 +255,20 @@ export function WristbandContent() {
           <a className="wf-text-link" href={wristbandBillfold2026}>
             Open Billfold (2026) <ArrowUpRight aria-hidden="true" />
           </a>
+          <p>To load cash onto your wristband, visit an RFID cashier inside the Concert Bowl. <a className="wf-text-link" href="#wristband-payments">See the cash and refund policy</a>.</p>
         </article>
-      </div>
-      <div className="wf-wristband-cash">
-        <h3>Loading your wristband with cash?</h3>
-        <p><strong>Vendors don’t accept cash.</strong> Visit an RFID cashier inside the Concert Bowl to load cash onto your wristband.</p>
-        <p>For unused cash, the guide says to return to the tent where you loaded it before 11 p.m. during the festival. It lists Sunday from 9 a.m. to noon at the Ranch House as the final refund window. Check with WE Fest for 2027 refund hours and locations.</p>
       </div>
     </Section>
 
-    <Section id="wristband-payments" title="Wristband tips">
+    <Section id="wristband-payments" kicker="2026 payment policy for reference" title="Pay with your wristband.">
+      <div className="wf-wristband-cash">
+        <h3>Vendors don’t accept cash.</h3>
+        <p>Under the published 2026 policy, RFID cashiers inside the Concert Bowl could load cash onto your wristband and refund unused cash during the festival.</p>
+        <p>For a refund, return to the tent where you loaded your wristband before 11 p.m. The final refund window listed in the guide was Sunday from 9 a.m. to noon at the Ranch House. Check with WE Fest for 2027 refund hours and locations.</p>
+      </div>
+    </Section>
+
+    <Section id="wristband-tips" title="Wristband tips">
       <div className="wf-split wf-wristband-tips">
         <div>
           <FeatureList items={[
