@@ -51,7 +51,7 @@ const stayOptions = [
     title: data.camping.standard.name,
     description: "Set up camp at Soo Pass Ranch on a site without an electrical hookup.",
     href: "/camping#standard-campsite",
-    photo: "stay-camping",
+    photo: "stay-content-photo-02",
     icon: Tent,
   },
   {
@@ -59,7 +59,7 @@ const stayOptions = [
     title: data.camping.electric.name,
     description: "Reserve a campsite with a 30-amp or 50-amp electrical hookup.",
     href: "/camping#electric-campsite",
-    photo: "stay-ranch",
+    photo: "stay-content-photo-01",
     icon: Plug,
   },
   {
