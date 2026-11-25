@@ -444,3 +444,56 @@
     padding-bottom: calc(var(--wf-footer-overlap) - 30px);
   }
 }
+
+.wf-volunteer-grid > article { border: 2px solid #141414; }
+.wf-volunteer-grid { align-items: start; }
+#volunteer-interest { background: #fff; }
+
+.wf-card-details { margin-top: 16px; }
+.wf-card-details summary { width: fit-content; cursor: pointer; color: var(--blue); font-size: 18px; font-weight: 700; }
+.wf-card-details summary:hover { color: var(--rust); }
+.wf-card-details p { margin-top: 10px; }
+.wf-card-details .wf-inline-link { margin-top: 10px; }
+
+.wf-activity-card > .wf-guide-artwork {
+  height: auto;
+  aspect-ratio: 1;
+  padding: 12px;
+  background: var(--cream);
+  object-fit: contain;
+  object-position: center;
+}
+
+.wf-vendor-grid .wf-vendor-meta { font-size: 17px; color: var(--blue); }
+
+.wf-access-maps { margin-top: 48px; scroll-margin-top: calc(var(--header) + 24px); }
+.wf-access-maps > h3 { margin-bottom: 22px; }
+.wf-access-maps .wf-chips { margin-bottom: 16px; }
+.wf-access-map-note {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border-left: 4px solid #a25709;
+  background: #fff8e6;
+  font-size: 19px !important;
+}
+.wf-access-map-note svg { width: 24px; height: 24px; flex: none; color: var(--blue); }
+.wf-access-map-ring { fill: none; stroke: #a25709; stroke-width: 4px; }
+.wf-venue-svg .wf-access-map-area > rect {
+  fill: #fff0bd;
+  stroke: #a25709;
+  stroke-width: 4px;
+}
+
+.wf-hero-accessibility-information h1 { font-size: clamp(38px, 5.7vw, 90px); }
+
+@media (max-width: 760px) {
+  .wf-hero-accessibility-information h1 { font-size: clamp(44px, 10vw, 66px); }
+}
+
+.wf-seating-svg:not(.wf-venue-svg) .wf-access-map-area > :is(path:not(.wf-seat-pointer), rect) {
+  stroke: #a25709;
+  stroke-width: 4px;
+}

@@ -287,61 +287,71 @@
           "name": "CornerStone",
           "description": "Frazee community, youth and family resource center.",
           "assetBase": "WE-Fest-Volunteer-Cornerstone",
-          "donate": "https://app.easytipping.com/tip-receiver-details/72021520"
+          "donate": "https://app.easytipping.com/tip-receiver-details/72021520",
+          "details": "This Frazee nonprofit serves youth and families across the surrounding counties with creative programs, job skills, community activities, and referrals to local resources."
         },
         {
           "name": "Health Resources",
           "description": "Local support for individuals and families.",
           "assetBase": "WE-Fest-Volunteer-Health-Resources",
-          "donate": "https://app.easytipping.com/tip-receiver-details/45071520"
+          "donate": "https://app.easytipping.com/tip-receiver-details/45071520",
+          "details": "The organization offers confidential pregnancy and STI services, parenting education, and practical support. It is fundraising for housing for single parents."
         },
         {
           "name": "Propel DL",
           "description": "Community partnerships supporting the Detroit Lakes region.",
           "assetBase": "WE-Fest-Volunteer-Propel-DL",
-          "donate": "https://app.easytipping.com/tip-receiver-details/96476112"
+          "donate": "https://app.easytipping.com/tip-receiver-details/96476112",
+          "details": "Through events and partnerships, Propel DL brings local organizations together to support tourism, economic growth, and community development in the Detroit Lakes area."
         },
         {
           "name": "Boys & Girls Club of Detroit Lakes",
           "description": "Programs for youth and families.",
           "assetBase": "WE-Fest-Volunteer-Boys-Girls-Club-DL",
-          "donate": "https://app.easytipping.com/tip-receiver-details/11074224"
+          "donate": "https://app.easytipping.com/tip-receiver-details/11074224",
+          "details": "The club gives young people ages 3–18 a safe place to learn and build skills, with programs that also support families and the wider community."
         },
         {
           "name": "Vergas Lions Club",
           "description": "Community service for families and local needs.",
           "assetBase": "WE-Fest-Volunteer-Vergas-Lions-Club",
-          "donate": "https://app.easytipping.com/tip-receiver-details/84964224"
+          "donate": "https://app.easytipping.com/tip-receiver-details/84964224",
+          "details": "The club helps families affected by childhood cancer, hunger, and vision loss. It also leads local recycling and environmental projects."
         },
         {
           "name": "Sartell Archery",
           "description": "Student archery programs and equipment support.",
           "assetBase": "WE-Fest-Volunteer-Sartell-Archery",
-          "donate": "https://app.easytipping.com/tip-receiver-details/15436928"
+          "donate": "https://app.easytipping.com/tip-receiver-details/15436928",
+          "details": "More than 100 student archers compete in the National Archery in the Schools Program. The team has won six state titles, and its elementary team won a Western National 3D title. Donations help maintain equipment and cover tournament fees."
         },
         {
           "name": "Combat Veterans Motorcycle Association / Fisher House",
           "description": "Veterans helping veterans and local communities.",
           "assetBase": "WE-Fest-Volunteer-Combat-Vets-Association",
-          "donate": "https://app.easytipping.com/tip-receiver-details/48606928"
+          "donate": "https://app.easytipping.com/tip-receiver-details/48606928",
+          "details": "The association supports fellow veterans and volunteers with community organizations throughout the region."
         },
         {
           "name": "Lakes Figure Skating Club",
           "description": "Skating instruction and community programs.",
           "assetBase": "WE-Fest-Volunteer-Lakes-Figure-Skating",
-          "donate": "https://app.easytipping.com/tip-receiver-details/86836928"
+          "donate": "https://app.easytipping.com/tip-receiver-details/86836928",
+          "details": "The club provides instruction for skaters of all ages and abilities in the Detroit Lakes area, helping them build confidence and sportsmanship on and off the ice."
         },
         {
           "name": "University of Jamestown Women’s Soccer",
           "description": "Support for student-athlete equipment, training and travel.",
           "assetBase": "WE-Fest-Volunteer-U-Jamestown-Womens-Soccer",
-          "donate": "https://app.easytipping.com/tip-receiver-details/65069632"
+          "donate": "https://app.easytipping.com/tip-receiver-details/65069632",
+          "details": "The NCAA Division II team raises funds for equipment, training resources, and travel throughout the season."
         },
         {
           "name": "Friends of Tamarac",
           "description": "Hands-on environmental education for local students.",
           "assetBase": "WE-Fest-Volunteer-Friends-of-Tamarac",
-          "donate": "https://app.easytipping.com/tip-receiver-details/36819632"
+          "donate": "https://app.easytipping.com/tip-receiver-details/36819632",
+          "details": "The group helps students explore the Tamarac National Wildlife Refuge through hands-on lessons about nature and conservation."
         }
       ]
     },
@@ -460,77 +470,145 @@
     "experience": {
       "source": "https://wefest.com/good-times-guide/",
       "intro": "Discover the fun beyond the main stage.",
-      "yearStatus": "Live guide is2026. Show activities as past festival favorites or general discovery; label2027 schedules,registration,themes and vendors as awaiting announcement.",
+      "yearStatus": "The guide describes the 2026 festival.",
       "activities": [
+        {
+          "title": "Campsite Decor Contest",
+          "category": "Camping",
+          "artwork": "guide-campsite-contest",
+          "description": "Campers turned their sites into red, white, and blue birthday parties for America’s 250th. Alpha News sponsored the contest.",
+          "details": [
+            "Campers were invited to use patriotic decorations, balloons, streamers, and oversized birthday cake displays.",
+            "2026 registration is closed."
+          ]
+        },
         {
           "title": "Baggo Tournament",
           "category": "Games",
-          "description": "A fan-favorite tournament near the WE Bar.",
-          "status": "2026registrationclosed;2027registrationnotverified",
-          "image": "https://wefest.com/wp-content/uploads/2026/03/WE-FEST-BAGGO-Image-800-032026.jpg"
+          "artwork": "guide-baggo",
+          "description": "Up to 128 teams competed Friday and Saturday outside the WE Bar on the north side of the Concert Bowl.",
+          "details": [
+            "2026 registration is closed."
+          ]
         },
         {
           "title": "The East Village",
           "category": "Explore",
-          "description": "Food, drinks and games outside the concert bowl near the eastside campground tunnel.",
-          "status": "Location is published;2027hoursnotconfirmed",
-          "image": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-East-Village-Featured-Image-071526.jpg"
+          "artwork": "guide-east-village",
+          "description": "Food, drinks, and games just outside the Concert Bowl, before the tunnel to the eastside campgrounds.",
+          "details": [
+            "2026 hours were Thursday–Saturday, 1–7 p.m."
+          ],
+          "links": [
+            {
+              "label": "Explore the East Village",
+              "href": "https://wefest.com/east-village/"
+            }
+          ]
         },
         {
-          "title": "Line Dancing Lessons",
-          "category": "Dancing",
-          "description": "Country dance lessons have included two-step, line dancing, dips and tricks.",
-          "status": "2026program;2027timesnotconfirmed",
-          "image": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Kickin-Country-Dance-Lessons-Poster-0726.jpg"
-        },
-        {
-          "title": "Daily Themes",
-          "category": "Festival life",
-          "description": "Past festivals have featured coordinated daily outfit themes.",
-          "status": "2027themesnotannounced",
-          "image": "https://wefest.com/wp-content/uploads/2026/07/WE-Fest-Daily-Themes-2026-RWB-em660-v050826.jpg"
-        },
-        {
-          "title": "Karaoke",
+          "title": "Karaoke in the Neon Saloon",
           "category": "Music",
-          "description": "The Neon Saloon has hosted karaoke and a festival karaoke contest.",
-          "status": "2026program;2027detailsnotconfirmed",
-          "image": "https://wefest.com/wp-content/uploads/2026/08/WE-Fest-Karaoke-Contest-080326.jpg"
+          "artwork": "guide-karaoke",
+          "description": "Karaoke ran daily from 2–5 p.m. at the Neon Saloon.",
+          "details": [
+            "Thursday: Limited walk-up spots were first come, first served. One singer advanced to join four finalists, followed by open karaoke.",
+            "Friday: Five finalists competed for the chance to sing the national anthem on the Main Stage. Open karaoke followed.",
+            "Saturday: Anyone could take the mic."
+          ]
+        },
+        {
+          "title": "Daily Outfit Themes",
+          "category": "Festival life",
+          "artwork": "guide-outfit-themes",
+          "description": "The 2026 themes were stars and stripes on Wednesday, red on Thursday, white on Friday, and blue on Saturday.",
+          "details": [
+            "Saturday’s Paint WE Fest Blue tradition honored police, military personnel, and first responders."
+          ]
         },
         {
           "title": "Scavenger Hunt",
           "category": "Games",
-          "description": "Past events have used the festival app for a scavenger hunt.",
-          "status": "2026rules/prizesnot2027confirmation",
-          "image": "https://wefest.com/wp-content/uploads/2023/07/WE-Fest-Scavenger-Hunt-071223.jpg"
+          "artwork": "guide-scavenger-hunt",
+          "description": "Players earned points in the WE Fest app by scanning QR codes posted around the ranch.",
+          "details": [
+            "East Village stops: Nicolet Law tent and Five Rocks Distillery dance stage.",
+            "Concert Bowl stops: Neon Saloon and the Beatbox, BLNCD Zero Proof, White Claw, Sun Cruiser, and Pryes Brewing bars.",
+            "Two top-scoring players were selected for prize bags at 6 p.m. Friday and contacted for pickup."
+          ],
+          "links": [
+            {
+              "label": "Get the WE Fest app",
+              "href": "/festival-app"
+            }
+          ]
+        },
+        {
+          "title": "Helicopter Rides",
+          "category": "Explore",
+          "artwork": "guide-helicopter",
+          "description": "Lake Superior Helicopters offered scenic flights and doors-off rides from Eagle Campground.",
+          "details": [
+            "2026 hours: Thursday, August 6, 2–9 p.m. Friday, August 7, and Saturday, August 8, noon–9 p.m."
+          ],
+          "links": [
+            {
+              "label": "View the 2026 pickup map",
+              "href": "/assets/library/guide-helicopter-map.webp"
+            }
+          ]
+        },
+        {
+          "title": "Line Dancing Lessons",
+          "category": "Dancing",
+          "artwork": "guide-line-dancing",
+          "description": "The East Village hosted daily lessons in two-step, line dancing, dips, and flips from 2–4:30 p.m.",
+          "details": [
+            "The 2026 sessions were presented by Five Rocks Distilling Co."
+          ],
+          "links": [
+            {
+              "label": "See East Village dance activities",
+              "href": "https://wefest.com/east-village/"
+            }
+          ]
+        },
+        {
+          "title": "Country Swing Dance Competition",
+          "category": "Dancing",
+          "artwork": "guide-dance-competition",
+          "description": "Dancers competed daily at 5:30 p.m. at the East Village’s Stomp & Swing Corral.",
+          "details": [
+            "Daily winners advanced to the Saturday Main Stage final at 7 p.m. The top three finishers received pairs of 2027 Pit, reserved, or general admission tickets."
+          ]
         }
       ],
       "vendorStatus": "2027vendorlistnotverified. The following directory is currently published in the2026guide and should be labeled accordingly.",
       "vendors": [
         {
           "name": "American Food Express",
-          "food": "Chicken, burgers and strips",
+          "food": "Sweet-and-sour chicken, wontons, burgers, and chicken strips",
           "location": "NW Bowl",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "B&B Charcuterie",
-          "food": "Charcuterie to go",
+          "food": "To-go charcuterie with meats, cheeses, and vegetables",
           "location": "VIP Hospitality",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "BBQ Cabin",
-          "food": "BBQ favorites",
+          "food": "Barbecue ribs, pulled pork, and chicken",
           "location": "NE Bowl",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Beach Bums Eatery",
-          "food": "Seafood, sushi and sandwiches",
+          "food": "Seafood, sushi, bowls, and sandwiches",
           "location": "NE Bowl",
           "glutenFree": true,
           "year": 2026
@@ -538,27 +616,27 @@
         {
           "name": "Best Fry",
           "food": "French fries",
-          "location": "Two bowl locations",
+          "location": "Two Concert Bowl locations",
           "glutenFree": false,
           "year": 2026
         },
         {
           "name": "Buzzy Bee Coffee",
-          "food": "Coffee, nitro tea and turbo tea",
+          "food": "Iced nitro lattes, nitro tea, and turbo tea",
           "location": "Lake Sallie / roaming",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Coyote Grill",
-          "food": "Cheese curds and burgers",
+          "food": "Cheese curds, burgers, and Philly cheesesteaks",
           "location": "West Bowl",
           "glutenFree": false,
           "year": 2026
         },
         {
           "name": "Firehouse Foods",
-          "food": "Chicken and corn dogs",
+          "food": "Chicken strips, mini corn dogs, and cheese fries",
           "location": "East Mall",
           "glutenFree": true,
           "year": 2026
@@ -572,49 +650,49 @@
         },
         {
           "name": "Loaded Bites and Lemons",
-          "food": "Loaded potatoes and lemonade",
+          "food": "Loaded baked potatoes, tots, fries, and mini pancakes",
           "location": "East Village",
           "glutenFree": false,
           "year": 2026
         },
         {
           "name": "Midway Foods",
-          "food": "Corn dogs and quesadillas",
-          "location": "Multiple locations",
+          "food": "Corn dogs, pork chops on a stick, and quesadillas",
+          "location": "Three locations",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Mini Donuts by Denise",
           "food": "Mini donuts",
-          "location": "Two bowl locations",
+          "location": "Two Concert Bowl locations",
           "glutenFree": false,
           "year": 2026
         },
         {
           "name": "Mother Goose & Beans",
-          "food": "Kettle corn",
+          "food": "Kettle corn in several flavors",
           "location": "East Gate",
-          "glutenFree": true,
+          "glutenFree": false,
           "year": 2026
         },
         {
           "name": "Rock N Roll Tacos LLC",
-          "food": "Tacos and nachos",
+          "food": "Steak tacos, nachos, birria tacos, and corn in a cup",
           "location": "West Mall",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Rubys Pinoy Foods",
-          "food": "Filipino dishes",
+          "food": "Filipino egg rolls, adobo, and pancit",
           "location": "NW Bowl",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "TCDC Catering",
-          "food": "Gyros, wraps and breakfast",
+          "food": "Gyros, burgers, pulled pork, and breakfast",
           "location": "VIP Hospitality",
           "glutenFree": true,
           "year": 2026
@@ -630,28 +708,28 @@
           "name": "TJ’s Ice Cream",
           "food": "Ice cream",
           "location": "NW Bowl",
-          "glutenFree": false,
+          "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Top Dog",
-          "food": "Hot dogs",
+          "food": "Chicago-style hot dogs, veggie dogs, and Italian beef",
           "location": "West Mall",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Unbakeable",
-          "food": "Cookie dough",
+          "food": "Gourmet cookie dough",
           "location": "SW Bowl",
           "glutenFree": true,
           "year": 2026
         },
         {
           "name": "Windsor Waffles",
-          "food": "Waffles and pretzels",
+          "food": "Waffles, pretzels, and iced tea",
           "location": "West Bowl",
-          "glutenFree": true,
+          "glutenFree": false,
           "year": 2026
         },
         {
@@ -663,7 +741,7 @@
         },
         {
           "name": "Wrap Shack",
-          "food": "Wraps and breakfast",
+          "food": "Wraps, fries, and breakfast burritos",
           "location": "NW Bowl",
           "glutenFree": true,
           "year": 2026

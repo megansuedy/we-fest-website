@@ -24,11 +24,6 @@ const aroundTheRanch = [
   'home-card-parking', 'home-card-checklist', 'stay-lodging', 'stay-camping',
 ] satisfies PhotoPlacement[];
 
-const people = [
-  'work-crew', 'work-community', 'volunteering-community',
-  'hero-work-at-wefest', 'hero-volunteering', 'hero-contact-us', 'home-card-checklist',
-] satisfies PhotoPlacement[];
-
 const festival = [
   'home-story-ranch-people', 'home-story-stage-wide', 'hero-camping',
   'experience-east-village', 'experience-dancing', 'home-story-vip-people',
@@ -116,11 +111,28 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
       'work-gallery-neon-saloon',
     ],
   },
-  volunteering: {title: 'The People Who Pitch In', photos: people},
+  volunteering: {
+    title: 'The People Who Pitch In',
+    photos: [
+      'volunteer-gallery-welcome',
+      'volunteer-gallery-stage-crew',
+      'volunteer-gallery-grounds',
+      'volunteer-gallery-neon',
+      'volunteer-gallery-arrivals',
+      'volunteer-gallery-serve',
+      'volunteer-gallery-tent',
+    ],
+  },
   'accessibility-information': {
     title: 'Around the Festival Grounds',
-    photos: ['hero-accessibility-information', 'hero-map-parking', 'home-card-parking',
-      'music-ticket-callout', 'faqs-contact', 'home-story-stage-wide'],
+    photos: [
+      'access-gallery-west-gate-check',
+      'access-gallery-west-express',
+      'access-gallery-trading-post',
+      'access-gallery-walkway',
+      'access-gallery-festival-friends',
+      'access-gallery-entrance-lanes',
+    ],
   },
   'press-resources': {title: 'Scenes from WE Fest', photos: music},
   'festival-app': {title: 'Take the Weekend with You', photos: festival},
@@ -130,5 +142,11 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
     photos: ['hero-wristband-activation', 'wristband-entry', 'home-card-checklist',
       'hero-festival-info', 'home-card-tickets', 'home-story-stage-wide'],
   },
-  'contact-us': {title: 'See You at the Ranch', photos: people},
+  'contact-us': {
+    title: 'See You at the Ranch',
+    photos: [
+      'work-crew', 'work-community', 'volunteering-community',
+      'hero-work-at-wefest', 'hero-volunteering', 'hero-contact-us', 'home-card-checklist',
+    ],
+  },
 };

@@ -52,11 +52,13 @@ function MapSymbol({kind}: {kind: SymbolKind}) {
   </g>;
 }
 
+const hilltopParking = [483, 685] as const;
+
 const amenities: Partial<Record<SymbolKind, readonly (readonly [number, number])[]>> = {
   shower: [[103,157], [278,155], [293,296], [317,449], [518,188]],
   restroom: [[211,253], [345,212], [270,314]],
   tollbooth: [[179,167], [249,178], [286,331], [323,378], [542,301], [446,685]],
-  parking: [[414,272], [483,685]],
+  parking: [[414,272], hilltopParking],
   accessible: [[394,300]],
   taxi: [[153,190], [228,142], [327,235], [273,359], [300,406], [484,259], [77,379], [453,616]],
   shuttle: [[204,196], [410,685]],
@@ -139,8 +141,9 @@ function markerEvents(
   };
 }
 
-function MapAmenities({selected, preview, activate}: {
+function MapAmenities({selected, preview, activate, highlightAccessibility}: {
   selected: MapItem | null;
+  highlightAccessibility: boolean;
   preview: (item: MapItem | null) => void;
   activate: (item: MapItem, element: SVGGElement, keyboard?: boolean) => void;
 }) {
@@ -158,19 +161,43 @@ function MapAmenities({selected, preview, activate}: {
   return <g className="wf-camp-map-amenities" aria-label="Map amenities" role="group">
     {markers.map(({x, y, symbol, label, item}) => {
       const id = `${symbol}-${x}-${y}`;
-      const marker = item ?? {id, campground: false, label, symbol};
+      const isHilltop = highlightAccessibility && symbol === 'parking' && x === mapX(hilltopParking[0]) && y === mapY(hilltopParking[1]);
+      const markerLabel = isHilltop ? 'Hilltop Parking & Transit, includes accessible parking' : label;
+      const marker = item ?? {id, campground: false, label: markerLabel, symbol};
       return <g key={id} className="wf-camp-map-marker" transform={`translate(${x} ${y})`}
-        aria-label={label} {...markerEvents(marker, selected, preview, activate)}>
+        aria-label={markerLabel} {...markerEvents(marker, selected, preview, activate)}>
         <circle className="wf-camp-map-marker-hit" r="14.5" fill="transparent"/>
+        {highlightAccessibility && (symbol === 'accessible' || isHilltop) &&
+          <circle className="wf-access-map-ring" r="16.5" aria-hidden="true" />}
         <MapSymbol kind={symbol}/>
       </g>;
     })}
   </g>;
 }
 
-export function CampgroundMap({onCampgroundLink, campgroundPath = ''}: {
+function CampgroundMarkers({selected, preview, activate}: {
+  selected: MapItem | null;
+  preview: (item: MapItem | null) => void;
+  activate: (item: MapItem, element: SVGGElement, keyboard?: boolean) => void;
+}) {
+  return <>
+    {campgrounds.filter(item => item.id !== 'accessible').map(item => {
+      const {shape, x, y, fill} = areas[item.id];
+      return <g key={item.id}
+        className={'wf-seat-area ' + (selected?.campground && selected.id !== item.id ? 'is-dimmed' : 'is-active')}
+        aria-label={item.name + ' camping'} style={{fill, color: '#172934'}}
+        {...markerEvents({id: item.id, campground: true}, selected, preview, activate)}>
+        <path d={shape} transform="translate(18 18) scale(1 1.095)"/>
+        <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
+      </g>;
+    })}
+  </>;
+}
+
+export function CampgroundMap({onCampgroundLink, campgroundPath = '', highlightAccessibility = false}: {
   onCampgroundLink?: (id: string) => void;
   campgroundPath?: string;
+  highlightAccessibility?: boolean;
 }) {
   const trigger = useRef<SVGGElement | null>(null);
   const clearButton = useRef<HTMLButtonElement>(null);
@@ -228,18 +255,9 @@ export function CampgroundMap({onCampgroundLink, campgroundPath = ''}: {
         <div className="wf-camp-map-scroll" role="region" aria-label="Scrollable campground diagram" tabIndex={0}>
           <svg className="wf-camp-diagram-svg" viewBox="0 0 930 690" role="group" aria-label="Soo Pass Ranch camping areas">
             <RanchDiagram/>
-            {campgrounds.filter(item => item.id !== 'accessible').map(item => {
-              const {shape, x, y, fill} = areas[item.id];
-              return <g key={item.id}
-                className={'wf-seat-area ' + (selected?.campground && selected.id !== item.id ? 'is-dimmed' : 'is-active')}
-                aria-label={item.name + ' camping'} style={{fill, color: '#172934'}}
-                {...markerEvents({id: item.id, campground: true}, selected, setPreview, activate)}>
-                <path d={shape} transform="translate(18 18) scale(1 1.095)"/>
-                <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
-              </g>;
-            })}
+            <CampgroundMarkers selected={selected} preview={setPreview} activate={activate}/>
             <RanchLabels/>
-            <MapAmenities selected={selected} preview={setPreview} activate={activate}/>
+            <MapAmenities selected={selected} preview={setPreview} activate={activate} highlightAccessibility={highlightAccessibility}/>
           </svg>
         </div>
       </div>

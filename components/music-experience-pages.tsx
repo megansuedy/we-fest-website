@@ -1,6 +1,7 @@
 "use client";
 import {Signup} from '@/components/email-signup';
 import {FestivalImage} from '@/components/festival-image';
+import type photoPlacements from '@/lib/festival-photos.json';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {LineupBrowser} from '@/components/lineup-browser';
 import {useEffect,useRef,useState} from "react";
@@ -120,38 +121,38 @@ export function HistoryContent() {
   </>;
 }
 
-const activityPhotos = {
- 'Baggo Tournament': festivalPhoto('experience-lawn-games'),
- 'The East Village': festivalPhoto('experience-east-village-card'),
- 'Line Dancing Lessons': festivalPhoto('experience-dancing-card'),
- 'Daily Themes': festivalPhoto('experience-themes'),
- 'Karaoke': festivalPhoto('experience-karaoke'),
- 'Scavenger Hunt': festivalPhoto('experience-explore'),
-} satisfies Record<string, ReturnType<typeof festivalPhoto>>;
 const experience = info.pages.experience;
 
 export function ExperienceContent() {
   const [vendorQuery, setVendorQuery] = useState('');
   const vendors = experience.vendors.filter(vendor =>
-    (vendor.name + ' ' + vendor.food).toLowerCase().includes(vendorQuery.toLowerCase()),
+    `${vendor.name} ${vendor.food} ${vendor.location} ${vendor.glutenFree ? 'gluten-free' : ''}`
+      .toLowerCase().includes(vendorQuery.trim().toLowerCase()),
   );
 
   return <>
-    <Section id="activities" kicker="There's a whole ranch to explore" title="More than music."
-      description="Between the sets, discover the places and activities that have made festival weekends so memorable.">
+    <Section id="activities" kicker="2026 Good Times Guide" title="More than music."
+      description="Explore the activities, hours, and locations from the 2026 festival. Check back for the 2027 schedule.">
       <div className="wf-activity-grid">
-        {experience.activities.map(activity => {
-          const photo = activityPhotos[activity.title as keyof typeof activityPhotos];
-          return <article key={activity.title} className="wf-activity-card">
-            {photo && <FestivalImage photo={photo} loading="lazy"/>}
+        {experience.activities.map(activity => (
+          <article key={activity.title} className="wf-activity-card">
+            <FestivalImage className="wf-guide-artwork" photo={festivalPhoto(activity.artwork as keyof typeof photoPlacements)} loading="lazy" />
             <div>
               <span className="wf-badge">{activity.category}</span>
               <h3>{activity.title}</h3>
               <p>{activity.description}</p>
-              <small>{activity.title === 'The East Village' ? '2027 hours to be announced' : 'Past festival favorite · 2027 details to come'}</small>
+              <details className="wf-card-details">
+                <summary>View 2026 details<span className="sr-only"> for {activity.title}</span></summary>
+                {activity.details.map(detail => <p key={detail}>{detail}</p>)}
+                {activity.links?.map(link => <a className="wf-inline-link" key={link.href} href={link.href}>{link.label}</a>)}
+              </details>
             </div>
-          </article>;
-        })}
+          </article>
+        ))}
+      </div>
+      <div className="wf-actions">
+        <a className="wf-text-link" href={experience.source}>Official Good Times Guide <ArrowUpRight aria-hidden="true" /></a>
+        <a className="wf-text-link" href="https://www.youtube.com/watch?v=lwVYhacqKS0">Watch WE Fest Is More Than Music <ArrowUpRight aria-hidden="true" /></a>
       </div>
     </Section>
     <Section id="east-village" tone="teal">
@@ -168,12 +169,12 @@ export function ExperienceContent() {
     </Section>
     <Section id="vendors" kicker="Something good around every corner" title="Food Vendors"
       description="A look at the vendors in the currently published 2026 guide. The 2027 vendor list, menus, locations, and dietary offerings are not confirmed.">
-      <SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search past vendors or food…"/>
+      <SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search by vendor, food, or location…"/>
       <div className="wf-vendor-grid">
         {vendors.map(vendor => <article key={vendor.name}>
           <h3>{vendor.name}</h3>
           <p>{vendor.food}</p>
-          <span>{vendor.location}</span>
+          <p className="wf-vendor-meta">{vendor.location}{vendor.glutenFree && ' · GF options listed'}</p>
         </article>)}
       </div>
     </Section>

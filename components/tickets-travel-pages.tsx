@@ -7,8 +7,7 @@ import data from "@/lib/ticket-data.json";
 import {FestivalButton} from "@/components/site-chrome";
 import {FeatureList,InfoCard,MapViewer,Note,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
-import {CampgroundMap} from "@/components/campground-map";
-import {VenueMap} from "@/components/venue-map";
+import {FestivalMapTabs} from "@/components/festival-map-tabs";
 import {TicketPlannerLayout,PerfectFestFit} from "@/components/ticket-planner";
 
 const mapPath=(name:string)=>'/assets/inner/map-'+name+'.jpg';
@@ -146,7 +145,6 @@ export function LodgingContent() {
     </Section>
   </>;
 }
-const festivalMaps = ['Ranch', 'Venue', 'Seating'] as const;
 const arrivalTopics = [
   {title: 'Directions', text: data.travel.address + ' · ' + data.travel.roadAlert, href: data.travel.directionsUrl},
   {title: 'Drop-off', text: data.travel.dropOff, href: '#shuttles'},
@@ -154,7 +152,6 @@ const arrivalTopics = [
 ];
 
 export function MapParkingContent() {
-  const [map, setMap] = useState<(typeof festivalMaps)[number]>('Ranch');
   return <TicketPlannerLayout travel>
     <Section id="directions" className="wf-travel-directions wf-travel-tilt" kicker="Your destination" title="Soo Pass Ranch, Detroit Lakes.">
       <div className="wf-address">
@@ -175,13 +172,7 @@ export function MapParkingContent() {
     </Section>
 
     <Section id="maps" className="wf-travel-maps" title="Festival maps">
-      <div className="wf-chips" role="group" aria-label="Choose a festival map">
-        {festivalMaps.map(name => <button key={name} type="button" aria-pressed={map === name}
-          onClick={() => setMap(name)}>{name}</button>)}
-      </div>
-      {map === 'Venue' && <VenueMap/>}
-      {map === 'Seating' && <MapViewer src={mapPath('seating')} title="2027 seating overview" minimal/>}
-      {map === 'Ranch' && <CampgroundMap campgroundPath="/camping"/>}
+      <FestivalMapTabs />
     </Section>
 
     <Section id="parking" className="wf-travel-tilt" title="Park your ride. Find your people.">
