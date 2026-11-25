@@ -146,7 +146,7 @@ export function LodgingContent() {
     </Section>
   </>;
 }
-const festivalMaps = ['Ranch', 'Venue', 'Seating', 'Hilltop'] as const;
+const festivalMaps = ['Ranch', 'Venue', 'Seating'] as const;
 const arrivalTopics = [
   {title: 'Directions', text: data.travel.address + ' · ' + data.travel.roadAlert, href: data.travel.directionsUrl},
   {title: 'Drop-off', text: data.travel.dropOff, href: '#shuttles'},
@@ -155,13 +155,8 @@ const arrivalTopics = [
 
 export function MapParkingContent() {
   const [map, setMap] = useState<(typeof festivalMaps)[number]>('Ranch');
-  const [query, setQuery] = useState('');
-  const arrival = arrivalTopics.filter(({title, text}) =>
-    (title + ' ' + text).toLowerCase().includes(query.trim().toLowerCase()),
-  );
-
   return <TicketPlannerLayout travel>
-    <Section id="directions" kicker="Your destination" title="Soo Pass Ranch, Detroit Lakes.">
+    <Section id="directions" className="wf-travel-directions wf-travel-tilt" kicker="Your destination" title="Soo Pass Ranch, Detroit Lakes.">
       <div className="wf-address">
         <MapPin aria-hidden="true"/>
         <p>{data.travel.address}</p>
@@ -169,48 +164,59 @@ export function MapParkingContent() {
           Open Google Maps<ArrowUpRight aria-hidden="true"/>
         </a>
       </div>
-      <div className="wf-arrival-search">
-        <SearchField label="Search arrival information" value={query} onChange={setQuery}
-          placeholder="Search directions, drop-off, road conditions…"/>
-      </div>
       <div className="wf-card-grid three">
-        {arrival.map(({title, text, href}) => <InfoCard key={title} title={title} href={href} label="View details">
+        {arrivalTopics.map(({title, text, href}) => <InfoCard key={title} title={title} href={href} label="View details">
           <p>{text}</p>
         </InfoCard>)}
       </div>
-      {arrival.length === 0 && <p className="wf-empty">No arrival topics match your search.</p>}
       <div className="wf-section-link"><a className="wf-inline-link" href="/camping#camp-arrival">
         Camping arrival details<ArrowUpRight aria-hidden="true"/>
       </a></div>
     </Section>
 
-    <Section id="maps" title="Festival maps">
+    <Section id="maps" className="wf-travel-maps" title="Festival maps">
       <div className="wf-chips" role="group" aria-label="Choose a festival map">
         {festivalMaps.map(name => <button key={name} type="button" aria-pressed={map === name}
           onClick={() => setMap(name)}>{name}</button>)}
       </div>
       {map === 'Venue' && <VenueMap/>}
       {map === 'Seating' && <MapViewer src={mapPath('seating')} title="2027 seating overview" minimal/>}
-      {(map === 'Ranch' || map === 'Hilltop') && <CampgroundMap key={map} campgroundPath="/camping"
-        hilltopMap={map === 'Hilltop' ? data.assets.hilltopShuttleMap : undefined}/>}
+      {map === 'Ranch' && <CampgroundMap campgroundPath="/camping"/>}
     </Section>
 
-    <Section id="parking" kicker="Choose your arrival" title="Park your ride. Find your people.">
+    <Section id="parking" className="wf-travel-tilt" title="Park your ride. Find your people.">
       <ParkingCards purchaseButtons/>
-      <Note>Parking passes allow one entry per day. There is no overnight parking; vehicles must leave by 2:30 AM. A disability plate, placard, or hangtag is required for accessible parking.</Note>
+      <aside className="wf-parking-rules" aria-labelledby="parking-rules-title">
+        <h3 id="parking-rules-title">Parking Rules</h3>
+        <FeatureList items={[
+          'Parking passes allow one entry per day.',
+          'No overnight parking. Vehicles must leave by 2:30 AM.',
+          'Accessible parking requires a disability plate, placard, or hangtag.',
+        ]}/>
+      </aside>
     </Section>
 
-    <Section id="shuttles" kicker="Leave the last leg to us" title="Shuttles & drop-offs.">
+    <Section id="shuttles" className="wf-travel-tilt" title="Shuttles & drop-offs.">
       <div className="wf-card-grid two wf-shuttle-cards">
         <InfoCard title="Hilltop Parking & Transit" href={data.parking[1].href} label="Buy parking" linkStyle="button"
           icon={<Bus className="wf-shuttle-icon" aria-hidden="true"/>}>
-          <p>Use Hilltop Transit for guest drop-offs. A free shuttle connects the lot and the West Gate.</p>
+          <p>Hilltop Parking &amp; Transit is on 130th Street between County Highway 22 and 260th Avenue, about a mile from the concert venue. The area has parking for hundreds of vehicles, including charter buses, and helps ease traffic near the East and West Gates.</p>
+          <p><strong>Rideshare, drop-off, and pick-up:</strong> Meet your ride at Hilltop. A free shuttle takes passengers between Hilltop and the West Gate.</p>
           <FeatureList items={['Attendants: 1–10 PM', 'Shuttles: 1 PM–2 AM', 'All vehicles out by 2:30 AM']}/>
+          <a className="wf-inline-link" href={data.assets.hilltopShuttleMap} target="_blank" rel="noreferrer">
+            View the Hilltop shuttle map<ArrowUpRight aria-hidden="true"/>
+          </a>
         </InfoCard>
-        <InfoCard title="From town or your hotel" href={data.sourceUrls.chamberShuttle} label="Check Chamber shuttle updates"
+        <InfoCard title="Shuttles" href={data.sourceUrls.chamberShuttle} label="More Details"
           icon={<MapPinned className="wf-shuttle-icon" aria-hidden="true"/>}>
-          <p>2027 town and hotel shuttle details are not confirmed yet. Check with the Detroit Lakes Chamber or your hotel before making plans.</p>
-          <p className="wf-small-note">Published prior-year rates and hours have not been carried forward to 2027.</p>
+          <p className="wf-small-note"><strong>2026 schedule and fares for reference.</strong> Check with the Chamber or your hotel for 2027 updates.</p>
+          <p><strong>Fairgrounds shuttle:</strong> The Detroit Lakes Regional Chamber of Commerce sponsors service between Becker County Fairgrounds (1310 Rossman Ave, Detroit Lakes, MN 56501) and the WE Fest West Gate. The Fairgrounds are a short walk from the beach and offer free daytime parking.</p>
+          <p>Shuttles ran every 20 minutes from noon to 2 AM, Thursday through Saturday, with unlimited rides on a valid pass. The Fairgrounds booth was open from noon to 10:30 PM.</p>
+          <FeatureList items={[
+            'Campers rode free by showing their WE Fest camping wristband.',
+            'Other riders bought a cash-only wristband at the Fairgrounds: $20 for 1 day, $25 for 2 days, or $30 for 3 days.',
+          ]}/>
+          <p><strong>Hotel shuttle:</strong> Anderson Bus served most Detroit Lakes hotels from 1 PM to 1:30 AM each day. Check with your hotel for service and pickup times.</p>
         </InfoCard>
       </div>
     </Section>

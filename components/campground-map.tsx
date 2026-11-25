@@ -168,10 +168,9 @@ function MapAmenities({selected, preview, activate}: {
   </g>;
 }
 
-export function CampgroundMap({onCampgroundLink, campgroundPath = '', hilltopMap}: {
+export function CampgroundMap({onCampgroundLink, campgroundPath = ''}: {
   onCampgroundLink?: (id: string) => void;
   campgroundPath?: string;
-  hilltopMap?: string;
 }) {
   const trigger = useRef<SVGGElement | null>(null);
   const clearButton = useRef<HTMLButtonElement>(null);
@@ -239,8 +238,6 @@ export function CampgroundMap({onCampgroundLink, campgroundPath = '', hilltopMap
                 <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>
               </g>;
             })}
-            {hilltopMap && <rect x="536" y="524" width="316" height="130" rx="12"
-              className="wf-camp-hilltop-highlight" aria-hidden="true"/>}
             <RanchLabels/>
             <MapAmenities selected={selected} preview={setPreview} activate={activate}/>
           </svg>
@@ -252,11 +249,8 @@ export function CampgroundMap({onCampgroundLink, campgroundPath = '', hilltopMap
             <svg viewBox="-15 -15 30 30" aria-hidden="true"><MapSymbol kind={kind}/></svg>{symbolStyles[kind].label}
           </li>)}
         </ul>
-        {hilltopMap ? <p>The outlined area shows Hilltop Parking &amp; Transit, including the West Gate shuttle stop and ride-share area.</p>
-          : <p>Select a campground to keep its details open. Locations are approximate. Restrooms are available in every campground.</p>}
-        <a href={hilltopMap ?? officialCampgroundMap} target="_blank" rel="noreferrer">
-          {hilltopMap ? 'Open official Hilltop shuttle map' : 'Open official ranch map'}
-        </a>
+        <p>Select a campground to keep its details open. Locations are approximate. Restrooms are available in every campground.</p>
+        <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>
       </div>
     </div>
   );
