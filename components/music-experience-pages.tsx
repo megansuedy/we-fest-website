@@ -2,15 +2,122 @@
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {LineupBrowser} from '@/components/lineup-browser';
-import {useState} from "react";
-import {ArrowUpRight,Music,Search,X} from "lucide-react";
+import {useEffect,useRef,useState} from "react";
+import {ArrowUpRight,Music,Play,Search,X} from "lucide-react";
 import musicData from "@/lib/music-data.json";
 import info from "@/lib/info-data.json";
 import {FestivalButton} from "@/components/site-chrome";
 import {Callout,InfoCard,Note,PageNav,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
 export function MusicContent(){return <LineupBrowser/>}
-export function HistoryContent(){const years=[...musicData.history].reverse();const [year,setYear]=useState(years[0].year),[query,setQuery]=useState('');const selected=years.find(x=>x.year===year)!;const names=selected.artists.filter(x=>x.toLowerCase().includes(query.toLowerCase())).sort((a,b)=>a.localeCompare(b));return <><PageNav items={[["Past lineups","past-lineups"],["Our story","our-story"]]}/><Section id="past-lineups" kicker="The songs. The stories. The summers." title="A few decades of good company." description="Travel through the lineups published in WE Fest's official archive, from the first festival in 1983 through 2024."><div className="wf-history-controls"><label>Choose a year<select value={year} onChange={e=>setYear(Number(e.target.value))}>{years.map(x=><option key={x.year} value={x.year}>{x.year}</option>)}</select></label><SearchField label="Search this year's artists" value={query} onChange={setQuery} placeholder={`Search the ${year} lineup…`}/></div><div className="wf-history-stage"><div className="wf-history-year">{year}<span>WE FEST LINEUP</span></div><ul>{names.map((name,i)=><li key={name+i}>{name}</li>)}</ul>{!names.length?<p className="wf-empty">No matching artists in {year}.</p>:null}</div><p className="wf-small-note">The current official archive ends at 2024 and does not list a 2020 festival. Artist names follow the published archive.</p></Section><Section id="our-story" tone="teal"><div className="wf-split"><div><p className="wf-eyebrow">Since 1983</p><h2>Same ranch. A lifetime of memories.</h2><p>From Tammy Wynette, Alabama, and Merle Haggard in 1983 to generations of country favorites, Soo Pass Ranch has been the backdrop for summer after summer of music.</p><p>Bring your own chapter to Country Heaven in &apos;27.</p><FestivalButton href="/music">Meet the 2027 lineup</FestivalButton></div><img className="wf-rounded-photo" src="/assets/inner/history-1.jpeg" alt="Country music performances from the WE Fest history archive" loading="lazy"/></div><div className="wf-history-gallery">{musicData.banners.slice(1).map(x=><img key={x.local_image} src={x.local_image} alt="A moment from the WE Fest performance archive" loading="lazy"/>)}</div><SourceNote href="https://wefest.com/we-fest-history/" label="Official lineup archive"/></Section></>}
+const historyYears = [...musicData.history].reverse();
+const lineupPosters: Partial<Record<number, {width: number; height: number}>> = {
+  // Festival artwork published with the Lakes Area Radio 2021–2023 lineup announcements.
+  2021: {width: 1200, height: 628},
+  2022: {width: 960, height: 504},
+  2023: {width: 598, height: 355},
+  // Festival artwork published by Bob 95 FM with the 2024 lineup.
+  2024: {width: 1500, height: 900},
+};
+
+function HistoryRecap() {
+  const frame = useRef<HTMLDivElement>(null);
+  const [playing, setPlaying] = useState(false);
+
+  useEffect(() => {
+    const element = frame.current;
+    if (!element) return;
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && !motion.matches) {
+        setPlaying(true);
+        observer.disconnect();
+      }
+    }, {threshold: .25});
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div className="wf-history-video" ref={frame}>
+      {playing ? (
+        <iframe
+          title="WE Fest 2023 40th-anniversary recap"
+          src="https://www.youtube-nocookie.com/embed/Gmr3z9L_M6c?autoplay=1&mute=1&playsinline=1&rel=0"
+          allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+          allowFullScreen
+        />
+      ) : (
+        <button type="button" onClick={() => setPlaying(true)}>
+          <img src="/assets/inner/history-1.jpeg" alt="" loading="lazy"/>
+          <span><Play aria-hidden="true"/> Play the WE Fest 2023 recap</span>
+        </button>
+      )}
+    </div>
+  );
+}
+
+export function HistoryContent() {
+  const [year, setYear] = useState(historyYears[0].year);
+  const [query, setQuery] = useState('');
+  const selected = historyYears.find(lineup => lineup.year === year)!;
+  const names = selected.artists
+    .filter(name => name.toLowerCase().includes(query.toLowerCase()))
+    .sort((a, b) => a.localeCompare(b));
+  const poster = lineupPosters[year];
+  const posterPath = `/assets/history/we-fest-${year}-lineup.jpg`;
+
+  return <>
+    <Section id="past-lineups" kicker="The songs. The stories. The summers."
+      title="A few decades of good company."
+      description="Travel through the lineups published in WE Fest's official archive, from the first festival in 1983 through 2024.">
+      <div className="wf-history-controls">
+        <label>Choose a year
+          <select value={year} onChange={event => setYear(Number(event.target.value))}>
+            {historyYears.map(lineup => <option key={lineup.year} value={lineup.year}>{lineup.year}</option>)}
+          </select>
+        </label>
+        <SearchField label="Search this year's artists" value={query} onChange={setQuery}
+          placeholder={`Search the ${year} lineup…`}/>
+      </div>
+      <div className="wf-history-stage">
+        <div className="wf-history-year">{year}<span>WE FEST LINEUP</span></div>
+        {names.length ? (
+          <ul aria-label={`${year} artists`}>
+            {names.map((name, index) => <li key={name + index}>
+              {selected.headliners.includes(name) ? <strong>{name}</strong> : name}
+            </li>)}
+          </ul>
+        ) : <p className="wf-empty">No matching artists in {year}.</p>}
+      </div>
+      {poster && (
+        <figure className="wf-history-poster">
+          <a href={posterPath} target="_blank" rel="noreferrer">
+            <img src={posterPath} {...poster} alt={`Open the ${year} WE Fest lineup poster at full size`} loading="lazy"/>
+          </a>
+          <figcaption>{year} WE Fest lineup poster</figcaption>
+        </figure>
+      )}
+    </Section>
+    <Section id="our-story" tone="blue" className="wf-history-story">
+      <div className="wf-split">
+        <div className="wf-history-story-copy">
+          <p className="wf-eyebrow">Since 1983</p>
+          <h2>Same ranch. A lifetime of memories.</h2>
+          <p>From Tammy Wynette, Alabama, and Merle Haggard in 1983 to generations of country favorites, Soo Pass Ranch has been the backdrop for summer after summer of music.</p>
+          <p>Bring your own chapter to Country Heaven in &apos;27.</p>
+          <FestivalButton href="/tickets-passes">Get your tickets</FestivalButton>
+        </div>
+        <HistoryRecap/>
+      </div>
+      <div className="wf-history-gallery">
+        {musicData.banners.slice(1).map(banner => <img key={banner.local_image}
+          src={banner.local_image} alt="A moment from the WE Fest performance archive" loading="lazy"/>)}
+      </div>
+    </Section>
+  </>;
+}
+
 const activityPhotos = {
  'Baggo Tournament': festivalPhoto('experience-lawn-games'),
  'The East Village': festivalPhoto('experience-east-village-card'),
