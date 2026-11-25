@@ -721,3 +721,10 @@
   object-fit: contain;
   margin-bottom: 18px;
 }
+
+.wf-app-download-links {
+  display: flex;
+  flex: 0 0 100%;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+}

@@ -172,7 +172,44 @@ export function VolunteeringContent() {
 }
 
 export function PressContent(){const page=data.pages['press-resources'];return <><PageNav items={[["Media kit","media-kit"],["Photography & logos","media-assets"],["Credentials","credentials"]]}/><Section id="media-kit" kicker="Tell the WE Fest story" title="Your 2027 media kit." description="Official releases, artist information, and approved creative assets, all in one place."><div className="wf-download-list">{page.resources.map((r,i)=><a key={r.title} href={r.url} target="_blank" rel="noreferrer" id={i===2?'media-assets':undefined}><span className="wf-download-icon">{r.kind==='PDF'?<Download/>:<ArrowUpRight/>}</span><div><span>{r.kind}</span><h3>{r.title}</h3></div><ArrowUpRight/></a>)}</div></Section><Section id="credentials" tone="teal" className="wf-press-credentials"><div className="wf-split"><div><p className="wf-eyebrow">Come cover country heaven</p><h2>Media credentials.</h2><p className="wf-press-credentials-intro">Request media access for August 4–7, 2027 through the official WE Fest application. The form includes your outlet, coverage plans, requested credentials, and festival dates.</p><FestivalButton href="/contact-us?topic=Press">Ask about media access</FestivalButton><p className="wf-section-link"><a className="wf-text-link" href={page.mediaApplicationUrl} target="_blank" rel="noreferrer">Official media application<ArrowUpRight/></a></p></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('press-credentials-stage')} loading="lazy"/></div></Section></>}
-export function AppContent(){const page=data.pages['festival-app'];return <><Section id="download"><div className="wf-app-layout"><div className="wf-app-phone" aria-label="WE Fest app illustration"><div className="wf-phone-speaker"/><img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest"/><span>COUNTRY HEAVEN IN &apos;27</span><FestivalImage className="wf-phone-photo" photo={festivalPhoto('app-concert')}/><div><Music/><p>Music. Memories.<br/>Your festival weekend.</p></div></div><div><p className="wf-eyebrow">Official WE Fest App</p><h2>One more thing for your festival kit.</h2><FeatureList items={['Festival information and updates','Reminders as the weekend approaches','Mobile app for your device','A web version when you open it on desktop']}/><div className="wf-actions"><FestivalButton href="/#updates">Get festival updates</FestivalButton><a className="wf-text-link" href={page.appleAppStoreUrl} target="_blank" rel="noreferrer">Download for iPhone &amp; iPad<ArrowUpRight/></a><a className="wf-text-link" href={page.googlePlayUrl} target="_blank" rel="noreferrer">Download for Android<ArrowUpRight/></a></div></div></div></Section></>}
+export function AppContent() {
+  const page = data.pages["festival-app"];
+
+  return (
+    <Section id="download">
+      <div className="wf-app-layout">
+        <div className="wf-app-phone" aria-label="WE Fest app illustration">
+          <div className="wf-phone-speaker" />
+          <img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest" />
+          <span>COUNTRY HEAVEN IN &apos;27</span>
+          <FestivalImage className="wf-phone-photo" photo={festivalPhoto("app-concert")} />
+          <div><Music /><p>Music. Memories.<br />Your festival weekend.</p></div>
+        </div>
+        <div>
+          <p className="wf-eyebrow">Official WE Fest App</p>
+          <h2>One more thing for your festival kit.</h2>
+          <FeatureList items={[
+            "Festival information and updates",
+            "Reminders as the weekend approaches",
+            "Mobile app for your device",
+            "A web version when you open it on desktop",
+          ]} />
+          <div className="wf-actions">
+            <FestivalButton href="/#updates">Get festival updates</FestivalButton>
+            <div className="wf-app-download-links">
+              <a className="wf-text-link" href={page.appleAppStoreUrl} target="_blank" rel="noreferrer">
+                Download for iPhone &amp; iPad <ArrowUpRight aria-hidden="true" />
+              </a>
+              <a className="wf-text-link" href={page.googlePlayUrl} target="_blank" rel="noreferrer">
+                Download for Android <ArrowUpRight aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Section>
+  );
+}
 const officialWristbandGuide = 'https://wefest.com/wristband-activation/';
 
 const wristbandSteps = [
