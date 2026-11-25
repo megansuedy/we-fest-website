@@ -869,11 +869,114 @@
     "height": 1280,
     "sha256": "a1a06b22005aa29fccde3668e8e619cb623b72a0cf8d2dc2286ea3ef83b05136"
   },
-  "music-stage-performer": {
-    "file": "performer.webp",
-    "alt": "A singer walks across the stage in front of a packed WE Fest crowd",
-    "width": 1100,
-    "height": 880,
-    "sha256": "20a53c77694328eb667e9298ef3de52888abef1e59965564d4304138f763ef16"
+  "music-gallery-lainey-wilson-crowd": {
+    "file": "library/music-gallery-lainey-wilson-crowd.webp",
+    "alt": "Lainey Wilson leans toward the crowd from the Main Stage runway at night",
+    "id": "1chYuFpa4u1XS2D4PaU1x9gf0N48YHRSh",
+    "filename": "AD4I0933.jpg",
+    "folder": "THURSDAY/PHOTO/Lainey Wilson/APPROVED",
+    "width": 1440,
+    "height": 1152,
+    "sha256": "d8e63cfd5db5234b97dc7d34ee451a79ca3d0ae64719a42fb6dee0d49dda8cad"
+  },
+  "music-gallery-stella-lefty-stage": {
+    "file": "library/music-gallery-stella-lefty-stage.webp",
+    "alt": "Stella Lefty points toward the audience while singing in a red dress",
+    "id": "1HFGxlexNZ_PyoMYAzotcTfYpJImmeh_L",
+    "filename": "StellaLefty_Day2_Aly Goelzer_A58I0804.jpg",
+    "folder": "FRIDAY/PHOTO/Stella Lefty",
+    "width": 1440,
+    "height": 960,
+    "sha256": "07b618048104011f49e0392a4b2c63e74a5638e8f8116e67113140afaa84a512"
+  },
+  "music-gallery-randy-houser-band": {
+    "file": "library/music-gallery-randy-houser-band.webp",
+    "alt": "Randy Houser and his band perform beneath his name on the Main Stage screen",
+    "id": "1h3meIK5O-d85163LACJvsD_0-oZdIf-t",
+    "filename": "RandyHouser_Day1_Aly Goelzer_A58I8918.jpg",
+    "folder": "THURSDAY/PHOTO/Randy Houser",
+    "width": 1440,
+    "height": 960,
+    "sha256": "c5154fc7466757c616369d3fa51e4c853ff1fcf9ea5495c083082bc028e656ce"
+  },
+  "music-gallery-cooper-alan-guitar": {
+    "file": "library/music-gallery-cooper-alan-guitar.webp",
+    "alt": "Cooper Alan sings and plays acoustic guitar under a spotlight",
+    "id": "1sM9w7v0-JYDiosOtjzp-yLiKyS6sSt8S",
+    "filename": "CooperAlan_preparty_Aly Goelzer_257A6087.jpg",
+    "folder": "WEDNESDAY/Cooper Alan",
+    "width": 960,
+    "height": 1440,
+    "sha256": "8150ad91d5596d24ac037ab527f1ca1f0d5eae6fcdfa281e7a445137b1bc5841"
+  },
+  "music-gallery-maggie-antone-stage": {
+    "file": "library/music-gallery-maggie-antone-stage.webp",
+    "alt": "Maggie Antone sings in a colorful dress and pink boots on an outdoor stage",
+    "id": "1ILM3MQti6VWRtnmT-uQgO9au0AlFaj1x",
+    "filename": "MaggieAntone_Day1_Aly Goelzer_A58I8184.jpg",
+    "folder": "THURSDAY/PHOTO/Maggie Antone (2)",
+    "width": 1440,
+    "height": 960,
+    "sha256": "5ff6cf51f29b0b652a10c000f1780393579ecab03df863ef7f8d874947be4677"
+  },
+  "music-gallery-nate-smith-crowd": {
+    "file": "library/music-gallery-nate-smith-crowd.webp",
+    "alt": "Nate Smith greets fans with raised hands in the crowd",
+    "id": "1NFFpT1-RNhnJcheihrtrChe_fOv5CUge",
+    "filename": "NateSmith_Day3_AlyGoelzer_A58I2416.jpg",
+    "folder": "SATURDAY/PHOTO/Nate Smith",
+    "width": 1440,
+    "height": 883,
+    "sha256": "f00be113705323ffde7f6e0728617b7dcdcab336f5d32d44984627ae7d61407f"
+  },
+  "music-gallery-diamond-rio-stage": {
+    "file": "library/music-gallery-diamond-rio-stage.webp",
+    "alt": "Diamond Rio musicians sing and play guitars on the WE Fest stage",
+    "id": "1KoJDZe3ffyNUls5g1VP4HEcxSMSequwt",
+    "filename": "AD4I1557.jpg",
+    "folder": "FRIDAY/PHOTO/Diamond Rio",
+    "width": 1440,
+    "height": 1152,
+    "sha256": "45f10bd7322cd128cf6c50bd198e2f569652ab6ab2f31a743d3f4e07e6975ccc"
+  },
+  "music-gallery-lainey-wilson-runway": {
+    "file": "library/music-gallery-lainey-wilson-runway.webp",
+    "alt": "Lainey Wilson reaches toward the audience from the stage runway",
+    "id": "1X25x9W890e7Pvs-LWYPGIbXD9MY7Dx2W",
+    "filename": "AD4I1030.jpg",
+    "folder": "THURSDAY/PHOTO/Lainey Wilson/APPROVED",
+    "width": 1152,
+    "height": 1440,
+    "sha256": "4148451fece000119c54d11ef45f020ca753658fc600fafe2cec724c3aff26c6"
+  },
+  "music-gallery-kruse-brothers-band": {
+    "file": "library/music-gallery-kruse-brothers-band.webp",
+    "alt": "The Kruse Brothers play guitars with their band on an outdoor stage",
+    "id": "1mVDisTdsSRUCnAPTaF52Zpfr2gtAiHRq",
+    "filename": "TheKruseBrothers_preparty_Aly Goelzer_257A5432.jpg",
+    "folder": "WEDNESDAY/Kruse Brothers",
+    "width": 1440,
+    "height": 960,
+    "sha256": "223d86a016b350d0b43dffc631bc1fb638dc567fdcb5ce227b727da96726b114"
+  },
+  "music-gallery-stella-lefty-runway": {
+    "file": "library/music-gallery-stella-lefty-runway.webp",
+    "alt": "Stella Lefty kneels on the stage runway to sing to fans",
+    "id": "1WN70akQ2rSOyVONUcqDUCMxxbnc0dASp",
+    "filename": "StellaLefty_Day2_Aly Goelzer_A58I0645.jpg",
+    "folder": "FRIDAY/PHOTO/Stella Lefty",
+    "width": 1440,
+    "height": 960,
+    "sha256": "cac0d2faa60f81dbf9c6cbe874f122d3a16aad595bc2419b848661632ae540b1"
+  },
+  "music-gallery-nate-smith-vocals": {
+    "file": "library/music-gallery-nate-smith-vocals.webp",
+    "alt": "Nate Smith sings into a microphone wearing a black cap and sunglasses",
+    "id": "1i8LFVCirPOox5IgAuWDdkFAMTCY4JYkG",
+    "filename": "Nate Smith WeFest 2026 (10 of 1).jpg",
+    "folder": "SATURDAY/PHOTO/Nate Smith",
+    "width": 1440,
+    "height": 960,
+    "sha256": "88b61a52010819c89489a2eb7d9cbbcd6b199260818f290c86d743fdfe6bd91a"
   }
 }

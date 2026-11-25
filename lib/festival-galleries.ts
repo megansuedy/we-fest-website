@@ -55,9 +55,19 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
   },
   music: {
     title: 'Live from WE Fest',
-    photos: ['music-stage-performer', 'hero-press-resources', 'home-story-ranch-wide',
-      'press-stage', 'vip-hero-concert', 'hero-festival-history', 'app-concert',
-      'vip-gallery-stage-sunset', 'experience-karaoke', 'lodging-return', 'home-card-tickets'],
+    photos: [
+      'music-gallery-lainey-wilson-crowd',
+      'music-gallery-stella-lefty-stage',
+      'music-gallery-randy-houser-band',
+      'music-gallery-cooper-alan-guitar',
+      'music-gallery-maggie-antone-stage',
+      'music-gallery-nate-smith-crowd',
+      'music-gallery-diamond-rio-stage',
+      'music-gallery-lainey-wilson-runway',
+      'music-gallery-kruse-brothers-band',
+      'music-gallery-stella-lefty-runway',
+      'music-gallery-nate-smith-vocals',
+    ],
   },
   'festival-history': {title: 'Memories from the Main Stage', photos: music},
   experience: {

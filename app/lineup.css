@@ -7,3 +7,5 @@
 @media(prefers-reduced-motion:reduce){.wf-lineup-card,.wf-lineup-photo>img,.wf-lineup-play,.wf-profile-related button{transition:none;transform:none!important}}
 
 #music-tickets .wf-callout { border: 2px solid #141414; }
+
+#music-tickets .wf-callout > div { padding-top: clamp(46px, 5vw, 76px); }
