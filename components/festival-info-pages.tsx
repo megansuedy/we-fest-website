@@ -212,11 +212,8 @@ export function AppContent() {
 }
 const officialWristbandGuide = 'https://wefest.com/wristband-activation/';
 
-const wristbandSteps = [
-  {title: 'Find your Item ID', text: 'Look for the eight-digit Item ID printed inside your wristband.'},
-  {title: 'Register with Front Gate Tickets', text: 'When 2027 registration opens, enter the Item ID, select “Let’s Get Started,” and follow the prompts.'},
-  {title: 'Set up cashless payments', text: 'After registration, use the payment setup link on the confirmation screen or in your Front Gate Tickets confirmation email.'},
-];
+const wristbandRegistration2026 = 'https://registration.frontgatetickets.com/#/2026wefest/';
+const wristbandBillfold2026 = 'https://www.billfold.app/auth?redirect=/event/8256fb22-3270-4525-a6cd-ea6b83f5bc13';
 
 export function WristbandContent() {
   return <>
@@ -224,43 +221,71 @@ export function WristbandContent() {
       <div className="wf-split">
         <div>
           <p className="wf-eyebrow">Get ready for the gate</p>
-          <h2>Your weekend is on your wrist.</h2>
-          <p>Your wristband is your ticket into WE Fest. Register it as soon as 2027 activation opens. Keep it somewhere safe and wait until you head to the festival to put it on. Once tightened, it cannot be loosened.</p>
-          <Note>2027 registration is pending. Check the <a className="wf-text-link" href={officialWristbandGuide}>official activation page</a> for the 2027 announcement. The currently published registration link is for 2026.</Note>
+          <h2>Register and activate your wristband</h2>
+          <p>Your WE Fest wristband is your admission ticket. Register it as soon as registration opens so you can prove it belongs to you if it needs to be replaced.</p>
+          <p>Sign up for cashless payments when you register to securely link a credit or debit card and pay with your wristband. RFID-only checkout lanes help keep lines moving.</p>
+          <Note>2027 registration is pending. Check the <a className="wf-text-link" href={officialWristbandGuide}>official activation page</a> for the announcement.</Note>
           <FestivalButton href="/tickets-passes">Get your wristband</FestivalButton>
         </div>
         <FestivalImage className="wf-rounded-photo" photo={festivalPhoto('wristband-entry')} loading="lazy"/>
       </div>
     </Section>
 
-    <Section id="activation-steps" tone="teal" className="wf-light-on-teal" kicker="When 2027 registration opens" title="A few steps to festival-ready.">
-      <div className="wf-steps">
-        {wristbandSteps.map(({title,text}, index) => <article key={title}>
-          <span>{String(index + 1).padStart(2, '0')}</span>
-          <h3>{title}</h3>
-          <p>{text}</p>
-        </article>)}
+    <Section id="activation-steps" tone="teal" className="wf-light-on-teal"
+      kicker="2026 guide for reference" title="Register your wristband and set up payments"
+      description="Use these steps to see how activation works. WE Fest will publish the 2027 registration and payment links when they’re available.">
+      <div className="wf-steps wf-wristband-steps">
+        <article>
+          <span aria-hidden="true">01</span>
+          <h3>Step one. Register with Front Gate Tickets</h3>
+          <a className="wf-text-link" href={wristbandRegistration2026}>
+            Register your wristband (2026) <ArrowUpRight aria-hidden="true" />
+          </a>
+          <ol>
+            <li>Find the 8-digit activation code printed inside your wristband.</li>
+            <li>Enter that code as your Item ID.</li>
+            <li>Select “Let’s Get Started!” and follow the registration prompts.</li>
+          </ol>
+        </article>
+        <article id="cashless-setup">
+          <span aria-hidden="true">02</span>
+          <h3>Step two. Set up cashless payments</h3>
+          <p>After you register, look for the cashless setup link on the confirmation screen or in your Front Gate Tickets confirmation email.</p>
+          <p>If your wristband arrived by mail, you can link a credit or debit card on your phone before the festival. If you pick it up at Will Call, you can do that when you arrive.</p>
+          <p>The 2026 guide lists activation terminals in East Village, at East Gate, and at the Customer Service Booth inside the Concert Bowl. Staff can help you set up payments or switch cards.</p>
+          <a className="wf-text-link" href={wristbandBillfold2026}>
+            Open Billfold (2026) <ArrowUpRight aria-hidden="true" />
+          </a>
+        </article>
+      </div>
+      <div className="wf-wristband-cash">
+        <h3>Loading your wristband with cash?</h3>
+        <p><strong>Vendors don’t accept cash directly under the published guide.</strong> Visit an RFID cashier inside the Concert Bowl to load cash onto your wristband.</p>
+        <p>For unused cash, the guide says to return to the tent where you loaded it before 11 p.m. during the festival. It lists Sunday from 9 a.m. to noon at the Ranch House as the final refund window. Check with WE Fest for 2027 refund hours and locations.</p>
       </div>
     </Section>
 
-    <Section id="wristband-payments" title="Pay with your wristband." description="These are the payment options and refund hours in the published WE Fest guide. Check the official guide for 2027 locations and hours before you go.">
-      <div className="wf-card-grid two">
-        <InfoCard title="Link a card">
-          <p>Billfold lets you securely link a debit or credit card to your RFID wristband. Set it up on your phone before arriving if your band was mailed to you, or after picking it up at Will Call. You can also set up payments or switch cards at an activation terminal in East Village, at East Gate, or at Customer Service inside the concert bowl.</p>
-          <p>RFID-only checkout lanes help speed up purchases. Return to the official guide for the Billfold link if you need to reset your payment PIN.</p>
-        </InfoCard>
-        <InfoCard title="Load cash and claim refunds">
-          <p>Vendors do not take cash directly. Take cash to an RFID cashier inside the concert bowl to load it onto your wristband.</p>
-          <p>Get any unused cash back during the event at the tent where you loaded it, before 11 PM. The last refund window is Sunday, 9 AM to noon, at the Ranch House.</p>
-        </InfoCard>
+    <Section id="wristband-payments" title="Wristband tips">
+      <div className="wf-split wf-wristband-tips">
+        <div>
+          <FeatureList items={[
+            'Wear your admission wristband to enter the venue.',
+            'Bring your additional laminate if you have a VIP or Reserved Seat.',
+            'Bring the extra credentials that came with your campsite, Camp Access Pass, parking pass, Country Club, or Pit Pass.',
+            'To add campground access to a music-only wristband, purchase a Camp Access Pass at a ticket booth and exchange your wristband there.',
+          ]} />
+        </div>
+        <img src="/assets/inner/wristband-guide.png" alt="Illustration of a WE Fest wristband and its locking clasp"
+          width={1200} height={532} loading="lazy" />
       </div>
     </Section>
 
     <Section id="wristband-credentials" title="What to bring to the gate." tone="white">
+      <Note><strong>Wait until you’re heading to WE Fest to put on your wristband.</strong> Once you tighten it, you can’t loosen it.</Note>
       <div className="wf-card-grid three wf-wristband-guide">
         <InfoCard title="Admission wristband">
-          <img src="/assets/inner/wristband-guide.png" alt="" width={1200} height={532} loading="lazy"/>
-          <p>You need your wristband to enter. To add campsite access to a music-only wristband, buy a camp access pass at a ticket booth and exchange your wristband there.</p>
+          <p>A lost, stolen, or tampered-with wristband costs $25 to replace if you can prove you’re the original purchaser or registrant. Otherwise, you’ll need to buy a new wristband.</p>
+          <p>Keep this page handy. If you forget your payment PIN, use the Billfold link for your event to reset it. <a className="wf-text-link" href="#cashless-setup">Find the payment links</a>.</p>
         </InfoCard>
         <InfoCard title="Laminates and other credentials">
           <img src="/assets/inner/vip-credential-guide.png" alt="" width={1200} height={1852} loading="lazy"/>
@@ -285,7 +310,6 @@ export function WristbandContent() {
         <FestivalButton href="/contact-us?topic=Tickets">Ask ticketing</FestivalButton>
         <a className="wf-text-link" href="/faqs">More ticket FAQs<ArrowUpRight/></a>
       </div>
-      <SourceNote href={officialWristbandGuide} label="Official wristband activation guide"/>
     </Section>
   </>;
 }
