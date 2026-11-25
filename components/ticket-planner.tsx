@@ -19,6 +19,7 @@ const travelLinks: NavItem[] = [
  { label: 'Directions', href: '#directions', Icon: Route },
  { label: 'Maps', href: '#maps', Icon: Map },
  { label: 'Parking', href: '#parking', Icon: CarFront },
+ { label: 'Shuttles & drop-offs', href: '#shuttles', Icon: Bus },
 ];
 
 export function TicketPlannerLayout({children,travel=false}:{children:ReactNode;travel?:boolean}){
