@@ -20,11 +20,12 @@ type InnerHeroProps = {
   secondaryLabel?: string;
   sponsorLogo?: FestivalPhoto;
   artwork: ReactNode;
+  photoCaption: string;
 };
 
 export function InnerHero({
   slug, title, accent, description, action, actionHref, secondaryHref,
-  secondaryLabel, sponsorLogo, artwork,
+  secondaryLabel, sponsorLogo, artwork, photoCaption,
 }: InnerHeroProps) {
   const page = registry.find(item => item.slug === slug);
   const parent = registry.find(item => item.slug === page?.parent);
@@ -49,7 +50,7 @@ export function InnerHero({
           </div>
           <div className="wf-hero-art">
             {artwork}
-            <span className="wf-photo-tag">Good music. Great company.</span>
+            <span className="wf-photo-tag">{photoCaption}</span>
             <span className="wf-hero-stamp" aria-hidden="true">SEE YOU<br />AT THE<br /><b>RANCH</b></span>
           </div>
         </div>

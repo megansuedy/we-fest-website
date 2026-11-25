@@ -337,6 +337,14 @@
 .wf-shuttle-icon { color: #235966; width: 29px; height: 29px; margin-bottom: 12px; }
 .wf-shuttle-cards .wf-info-card + .wf-info-card .wf-shuttle-icon { color: #913511; }
 
+#activities .wf-activity-card { border: 2px solid #141414; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #activities .wf-activity-card { transition: transform 180ms ease; }
+  #activities .wf-activity-card:hover { transform: rotate(-1.5deg); }
+  #activities .wf-activity-card:nth-child(even):hover { transform: rotate(1.5deg); }
+}
+
 .wf-history-stage li > strong {
   font-weight: 800;
 }

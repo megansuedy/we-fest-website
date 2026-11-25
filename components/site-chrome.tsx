@@ -8,7 +8,7 @@ export const siteNavigation=[
  {title:'Stay',href:'/stay',links:[['Camping','/camping'],['Off Site Lodging','/off-site-lodging']]},
  {title:'Getting There',href:'/map-parking',links:[]},
  {title:'Music',href:'/music',links:[['Our Lineup','/music'],['Festival History','/festival-history']]},
- {title:'Experience',href:'/experience',links:[['Activities & Attractions','/experience#activities']]},
+ {title:'Experience',href:'/experience',links:[]},
  {title:'Festival Info',href:'/festival-info',links:[['General Info','/festival-info'],['Sponsors','/sponsors'],['Work at WEFest','/work-at-wefest'],['Volunteering','/volunteering'],['Accessibility Information','/accessibility-information'],['Press Resources','/press-resources'],['Festival App','/festival-app'],['FAQs','/faqs'],['Wristband Activation','/wristband-activation'],['Contact Us','/contact-us']]},
 ];
 const socialLinks=[['Facebook','facebook','https://www.facebook.com/wefestmn/'],['Instagram','instagram','https://www.instagram.com/wefestmn/'],['X','x','https://x.com/wefestmn'],['YouTube','youtube','https://www.youtube.com/channel/UC4l4mIQVZ75zJxrkhTXWv2g'],['Spotify','spotify','https://open.spotify.com/user/31ewhqpexz2guqzbzgqy7gt4jyrq']];
