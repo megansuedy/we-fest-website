@@ -7,9 +7,8 @@ import { ArrowRight, ArrowUpRight, CarFront, ChevronDown, ListChecks, Menu, Play
 import { Button } from "@/components/ui/button";
 import { FestivalVideo } from "@/components/festival-video";
 import {SiteHeader,SiteFooter,InnerFestivalBanner,FestivalSocials as Socials} from "@/components/site-chrome";
-import {FestivalGallery} from '@/components/festival-gallery';
 import {Signup} from "@/components/email-signup";
-import { ArtistPreviews, PartyPhotos, ReadingIntro, SocialFeed, StickyFestivalBar, WordHighlight } from "@/components/festival-interactions";
+import { ArtistPreviews, PartyPhotos, ReadingIntro, SocialFeed, WordHighlight } from "@/components/festival-interactions";
 
 const A = "/assets/";
 const links = { tickets:"/tickets-passes", camping:"/camping", parking:"/map-parking", guide:"/festival-info", lineup:"/music" };
@@ -115,5 +114,5 @@ export default function Home(){
   return <><SiteHeader /><main id="main">
       <section className="hero" id="lineup" aria-label="WE Fest 2027 lineup" key={heroKey}><div className="hero-grain" aria-hidden="true" /><div className="cloud-window" aria-hidden="true"><img src={A+'69-747.webp'} alt="" /></div><div className="hero-inner"><h1><CountryTitle /></h1><ArtistPreviews /><HomeLineup /><div className="hero-ticket"><CTA href={links.tickets}>Buy tickets</CTA></div></div><div className="landscape" aria-hidden="true"><img src={A+'69-755.webp'} alt="" /></div><Button variant="ghost" className="replay" onClick={()=>setHeroKey(k=>k+1)} aria-label="Replay hero entrance animation"><RotateCcw /> Replay the good stuff</Button><a href="#plan" className="hero-scroll" aria-label="Scroll to plan your weekend"><ChevronDown /></a></section>
       <section className="plan paper" id="plan"><div className="party-panel" data-reveal><PartyPhotos /><div className="party-copy"><h2>The biggest party in Minnesota is back!</h2><p>Join our WE-mail list to receive the latest WE Fest information.</p><div className="party-actions"><CTA href="#updates">Sign up</CTA><CTA href="/festival-app">Download the app</CTA></div><p className="social-label">Find us on social:</p><Socials /></div></div><div className="plan-cards">{cards.map(({title,detail,photo,href,Icon,kind},i)=><a key={title} className={`plan-card card-${kind}`} href={href} data-reveal style={{'--delay':`${i*90}ms`} as CSSProperties} onPointerMove={e=>{if(e.pointerType!=='mouse')return;const r=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty('--mx',`${(e.clientX-r.left)/r.width*100}%`);e.currentTarget.style.setProperty('--my',`${(e.clientY-r.top)/r.height*100}%`)}}><img src={photo} alt="" loading="lazy" /><div className="card-shade" /><Icon className="card-icon" aria-hidden="true" /><h3>{title}</h3><span className="card-detail">{detail}</span><span className="card-arrow"><ArrowUpRight /></span><span className="card-stamp" aria-hidden="true">WE’LL SEE YOU THERE</span></a>)}</div></section>
-      <ReadingIntro /><Experience /><Signup /><SocialFeed socialLinks={<Socials />} /><StickyFestivalBar /><FestivalGallery slug="home"/><InnerFestivalBanner/><SiteFooter /></main></>;
+      <ReadingIntro /><Experience /><Signup /><SocialFeed socialLinks={<Socials />} /><InnerFestivalBanner/><SiteFooter /></main></>;
 }

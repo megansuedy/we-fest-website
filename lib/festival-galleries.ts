@@ -36,7 +36,6 @@ const festival = [
 ] satisfies PhotoPlacement[];
 
 export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = {
-  home: {title: 'Good Times at the Ranch', photos: festival},
   'tickets-passes': {title: 'Find Your Spot in the Crowd', photos: tickets},
   stay: {
     title: 'Make Yourself at Home',
