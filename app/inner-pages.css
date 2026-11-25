@@ -685,3 +685,39 @@
   stroke: #a25709;
   stroke-width: 4px;
 }
+
+.wf-press-credentials,
+.wf-light-on-teal {
+  background: #306c77;
+  color: #fff;
+}
+
+.wf-press-credentials .wf-eyebrow,
+.wf-light-on-teal .wf-eyebrow {
+  color: inherit;
+}
+
+.wf-press-credentials-intro {
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.wf-press-credentials .wf-rounded-photo {
+  border: 2px solid #000;
+}
+
+.wf-press-credentials .wf-text-link:hover {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}
+
+.wf-light-on-teal .wf-steps article > span {
+  color: inherit;
+  border-color: currentColor;
+}
+
+.wf-wristband-guide img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 18px;
+}

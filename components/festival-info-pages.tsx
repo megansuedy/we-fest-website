@@ -171,9 +171,87 @@ export function VolunteeringContent() {
   );
 }
 
-export function PressContent(){const page=data.pages['press-resources'];return <><PageNav items={[["Media kit","media-kit"],["Photography & logos","media-assets"],["Credentials","credentials"]]}/><Section id="media-kit" kicker="Tell the WE Fest story" title="Your 2027 media kit." description="Official releases, artist information, and approved creative assets, all in one place."><div className="wf-download-list">{page.resources.map((r,i)=><a key={r.title} href={r.url} target="_blank" rel="noreferrer" id={i===2?'media-assets':undefined}><span className="wf-download-icon">{r.kind==='PDF'?<Download/>:<ArrowUpRight/>}</span><div><span>{r.kind}</span><h3>{r.title}</h3></div><ArrowUpRight/></a>)}</div></Section><Section id="credentials" tone="teal"><div className="wf-split"><div><p className="wf-eyebrow">Come cover country heaven</p><h2>Media credentials.</h2><p>Request media access for August 4–7, 2027 through the official WE Fest application. The form includes your outlet, coverage plans, requested credentials, and festival dates.</p><FestivalButton href="/contact-us?topic=Press">Ask about media access</FestivalButton><p className="wf-section-link"><a className="wf-text-link" href={page.mediaApplicationUrl} target="_blank" rel="noreferrer">Official media application<ArrowUpRight/></a></p></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('press-stage')} loading="lazy"/></div><SourceNote href={page.source}/></Section></>}
-export function AppContent(){const page=data.pages['festival-app'];return <><Section id="download" kicker="Your weekend, within reach" title="Take the good times with you."><div className="wf-app-layout"><div className="wf-app-phone" aria-label="WE Fest app illustration"><div className="wf-phone-speaker"/><img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest"/><span>COUNTRY HEAVEN IN &apos;27</span><FestivalImage className="wf-phone-photo" photo={festivalPhoto('app-concert')}/><div><Music/><p>Music. Memories.<br/>Your festival weekend.</p></div></div><div><p className="wf-eyebrow">Official WE Fest App</p><h2>One more thing for your festival kit.</h2><FeatureList items={['Festival information and updates','Reminders as the weekend approaches','Mobile app for your device','A web version when you open it on desktop']}/><div className="wf-actions"><FestivalButton href="/#updates">Get festival updates</FestivalButton><a className="wf-text-link" href={page.officialLaunchUrl} target="_blank" rel="noreferrer">Official app download<ArrowUpRight/></a></div><p className="wf-small-note">The official link routes mobile visitors to the appropriate app store and desktop visitors to the web version.</p></div></div><SourceNote href="https://wefest.com/"/></Section></>}
-export function WristbandContent(){return <><PageNav items={[["Activation updates","activation"],["How it works","activation-steps"],["Wristband FAQs","wristband-faqs"]]}/><Section id="activation" kicker="Get ready for the gate" title="Your weekend is on your wrist."><div className="wf-split"><div><p>Your wristband is your festival credential. Keep it safe, and wait until you&apos;re leaving for WE Fest before putting it on—it won&apos;t loosen once tightened.</p><Note>2027 activation is not open on the official page yet. Its current registration link is for 2026, so we haven&apos;t connected it to a 2027 activation button.</Note><FestivalButton href="/#updates">Get activation updates</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('wristband-entry')} loading="lazy"/></div></Section><Section id="activation-steps" tone="teal" kicker="When 2027 registration opens" title="A few steps to festival-ready."><div className="wf-steps">{[{title:'Find your Item ID',text:'Look for the eight-digit Item ID inside your wristband.'},{title:'Use the official registration',text:'Once the 2027 link is announced, enter your Item ID and follow the prompts.'},{title:'Follow your confirmation',text:'Any cashless payment enrollment is offered through the official registration flow. Use its confirmed instructions.'}].map((x,i)=><article key={x.title}><span>0{i+1}</span><h3>{x.title}</h3><p>{x.text}</p></article>)}</div></Section><Section id="wristband-faqs" kicker="Keep it safe" title="A little wristband know-how."><FAQList items={[{question:'When should I put it on?',answer:"Wait until you're leaving for the festival. The wristband cannot be loosened after tightening."},{question:'Can I register it for someone else?',answer:'The person attending should register their own wristband. The ticket owner handles any ticket transfer.'},{question:'What if my wristband is lost or damaged?',answer:'Contact ticketing@wefest.com or festival ticketing support. Keep proof of your order. Replacement policies and applicable charges are confirmed by the official team.'},{question:'Where do I enter payment details?',answer:'Only in the official registration or cashless enrollment destination after it is announced. This website does not collect payment-card details for wristband activation.'},{question:'What about vehicle stickers?',answer:'Keep vehicle stickers unpeeled until you arrive. They are designed to tear if removed.'}]}/><div className="wf-actions"><FestivalButton href="/contact-us?topic=Tickets">Ask ticketing</FestivalButton><a className="wf-text-link" href="/faqs">More ticket FAQs<ArrowUpRight/></a></div><SourceNote href="https://wefest.com/wristband-activation/"/></Section></>}
+export function PressContent(){const page=data.pages['press-resources'];return <><PageNav items={[["Media kit","media-kit"],["Photography & logos","media-assets"],["Credentials","credentials"]]}/><Section id="media-kit" kicker="Tell the WE Fest story" title="Your 2027 media kit." description="Official releases, artist information, and approved creative assets, all in one place."><div className="wf-download-list">{page.resources.map((r,i)=><a key={r.title} href={r.url} target="_blank" rel="noreferrer" id={i===2?'media-assets':undefined}><span className="wf-download-icon">{r.kind==='PDF'?<Download/>:<ArrowUpRight/>}</span><div><span>{r.kind}</span><h3>{r.title}</h3></div><ArrowUpRight/></a>)}</div></Section><Section id="credentials" tone="teal" className="wf-press-credentials"><div className="wf-split"><div><p className="wf-eyebrow">Come cover country heaven</p><h2>Media credentials.</h2><p className="wf-press-credentials-intro">Request media access for August 4–7, 2027 through the official WE Fest application. The form includes your outlet, coverage plans, requested credentials, and festival dates.</p><FestivalButton href="/contact-us?topic=Press">Ask about media access</FestivalButton><p className="wf-section-link"><a className="wf-text-link" href={page.mediaApplicationUrl} target="_blank" rel="noreferrer">Official media application<ArrowUpRight/></a></p></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('press-credentials-stage')} loading="lazy"/></div></Section></>}
+export function AppContent(){const page=data.pages['festival-app'];return <><Section id="download"><div className="wf-app-layout"><div className="wf-app-phone" aria-label="WE Fest app illustration"><div className="wf-phone-speaker"/><img className="brand-logo-white" src="/assets/we-fest-cmf-logo.png" alt="WE Fest"/><span>COUNTRY HEAVEN IN &apos;27</span><FestivalImage className="wf-phone-photo" photo={festivalPhoto('app-concert')}/><div><Music/><p>Music. Memories.<br/>Your festival weekend.</p></div></div><div><p className="wf-eyebrow">Official WE Fest App</p><h2>One more thing for your festival kit.</h2><FeatureList items={['Festival information and updates','Reminders as the weekend approaches','Mobile app for your device','A web version when you open it on desktop']}/><div className="wf-actions"><FestivalButton href="/#updates">Get festival updates</FestivalButton><a className="wf-text-link" href={page.appleAppStoreUrl} target="_blank" rel="noreferrer">Download for iPhone &amp; iPad<ArrowUpRight/></a><a className="wf-text-link" href={page.googlePlayUrl} target="_blank" rel="noreferrer">Download for Android<ArrowUpRight/></a></div></div></div></Section></>}
+const officialWristbandGuide = 'https://wefest.com/wristband-activation/';
+
+const wristbandSteps = [
+  {title: 'Find your Item ID', text: 'Look for the eight-digit Item ID printed inside your wristband.'},
+  {title: 'Register with Front Gate Tickets', text: 'When 2027 registration opens, enter the Item ID, select “Let’s Get Started,” and follow the prompts.'},
+  {title: 'Set up cashless payments', text: 'After registration, use the payment setup link on the confirmation screen or in your Front Gate Tickets confirmation email.'},
+];
+
+export function WristbandContent() {
+  return <>
+    <Section id="activation">
+      <div className="wf-split">
+        <div>
+          <p className="wf-eyebrow">Get ready for the gate</p>
+          <h2>Your weekend is on your wrist.</h2>
+          <p>Your wristband is your ticket into WE Fest. Register it as soon as 2027 activation opens. Keep it somewhere safe and wait until you head to the festival to put it on. Once tightened, it cannot be loosened.</p>
+          <Note>2027 registration is pending. Check the <a className="wf-text-link" href={officialWristbandGuide}>official activation page</a> for the 2027 announcement. The currently published registration link is for 2026.</Note>
+          <FestivalButton href="/tickets-passes">Get your wristband</FestivalButton>
+        </div>
+        <FestivalImage className="wf-rounded-photo" photo={festivalPhoto('wristband-entry')} loading="lazy"/>
+      </div>
+    </Section>
+
+    <Section id="activation-steps" tone="teal" className="wf-light-on-teal" kicker="When 2027 registration opens" title="A few steps to festival-ready.">
+      <div className="wf-steps">
+        {wristbandSteps.map(({title,text}, index) => <article key={title}>
+          <span>{String(index + 1).padStart(2, '0')}</span>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </article>)}
+      </div>
+    </Section>
+
+    <Section id="wristband-payments" title="Pay with your wristband." description="These are the payment options and refund hours in the published WE Fest guide. Check the official guide for 2027 locations and hours before you go.">
+      <div className="wf-card-grid two">
+        <InfoCard title="Link a card">
+          <p>Billfold lets you securely link a debit or credit card to your RFID wristband. Set it up on your phone before arriving if your band was mailed to you, or after picking it up at Will Call. You can also set up payments or switch cards at an activation terminal in East Village, at East Gate, or at Customer Service inside the concert bowl.</p>
+          <p>RFID-only checkout lanes help speed up purchases. Return to the official guide for the Billfold link if you need to reset your payment PIN.</p>
+        </InfoCard>
+        <InfoCard title="Load cash and claim refunds">
+          <p>Vendors do not take cash directly. Take cash to an RFID cashier inside the concert bowl to load it onto your wristband.</p>
+          <p>Get any unused cash back during the event at the tent where you loaded it, before 11 PM. The last refund window is Sunday, 9 AM to noon, at the Ranch House.</p>
+        </InfoCard>
+      </div>
+    </Section>
+
+    <Section id="wristband-credentials" title="What to bring to the gate." tone="white">
+      <div className="wf-card-grid three wf-wristband-guide">
+        <InfoCard title="Admission wristband">
+          <img src="/assets/inner/wristband-guide.png" alt="" width={1200} height={532} loading="lazy"/>
+          <p>You need your wristband to enter. To add campsite access to a music-only wristband, buy a camp access pass at a ticket booth and exchange your wristband there.</p>
+        </InfoCard>
+        <InfoCard title="Laminates and other credentials">
+          <img src="/assets/inner/vip-credential-guide.png" alt="" width={1200} height={1852} loading="lazy"/>
+          <p>VIP and reserved-seating guests receive a laminate. VIP laminates show seat assignments and carry daily meal punches. Campsites, camp access, parking, Country Club and Pit Pass orders come with additional credentials.</p>
+        </InfoCard>
+        <InfoCard title="Vehicle stickers">
+          <img src="/assets/inner/vehicle-sticker-guide.png" alt="" width={1200} height={921} loading="lazy"/>
+          <p>Early Camping Access, standard and electric campsites, and parking use vehicle stickers. Wait until you arrive to apply yours. It will tear and become invalid if removed.</p>
+        </InfoCard>
+      </div>
+    </Section>
+
+    <Section id="wristband-faqs" kicker="Keep it safe" title="A little wristband know-how.">
+      <FAQList items={[
+        {question: 'When should I put it on?', answer: 'Put it on when you head to WE Fest. Once you tighten it, it cannot be loosened.'},
+        {question: 'Can I register it for someone else?', answer: 'The person attending should register their own wristband. The ticket owner handles any ticket transfer.'},
+        {question: 'What if my wristband is lost, stolen, or tampered with?', answer: 'The published guide lists a $25 replacement fee if you can show that you are the original purchaser or registrant. Anyone else must buy a new wristband. Keep your proof of purchase and contact ticketing@wefest.com for help.'},
+        {question: 'Where do I set up cashless payments?', answer: 'Use the official Billfold payment link from wristband registration or ask for help at one of the festival activation terminals.'},
+        {question: 'What about vehicle stickers?', answer: 'Keep them unpeeled until you arrive. They tear if you try to remove them after applying them.'},
+      ]}/>
+      <div className="wf-actions">
+        <FestivalButton href="/contact-us?topic=Tickets">Ask ticketing</FestivalButton>
+        <a className="wf-text-link" href="/faqs">More ticket FAQs<ArrowUpRight/></a>
+      </div>
+      <SourceNote href={officialWristbandGuide} label="Official wristband activation guide"/>
+    </Section>
+  </>;
+}
 const topicEmails:Record<string,string>={'Tickets':'ticketing@wefest.com','VIP':'ticketing@wefest.com','Accessible Services':'ada@wefest.com','Employment':'employment@wefest.com'};
 function subscribeToContactLocation(onChange: () => void) {
   window.addEventListener('popstate', onChange);
@@ -184,4 +262,4 @@ function getContactTopic() {
 }
 export function ContactContent(){const page=data.pages['contact-us'];const [selectedTopic,setTopic]=useState<string|null>(null),[name,setName]=useState(''),[email,setEmail]=useState(''),[message,setMessage]=useState('');
  const incoming=useSyncExternalStore(subscribeToContactLocation,getContactTopic,()=>null);
- const topic=selectedTopic??(incoming&&page.topics.includes(incoming)?incoming:'General Festival Information');const to=topicEmails[topic]??'info@wefest.com';return <><Section id="contact" kicker="We're here to help" title="Find your kind of help."><div className="wf-contact-layout"><div className="wf-contact-directory">{page.verifiedEmailContacts.map(x=><a href={'mailto:'+x.email} key={x.email}><Mail/><span><b>{x.title}</b>{x.email}</span><ArrowUpRight/></a>)}<div className="wf-contact-address"><MapPin/><p>Soo Pass Ranch<br/>25526 County Highway 22<br/>Detroit Lakes, MN 56501</p></div></div><form className="wf-contact-form" onSubmit={e=>{e.preventDefault();location.href=`mailto:${to}?subject=${encodeURIComponent('WE Fest 2027 — '+topic)}&body=${encodeURIComponent('Name: '+name+'\nReply email: '+email+'\n\n'+message)}`}}><p className="wf-eyebrow">Let&apos;s start a conversation</p><h3>What&apos;s on your mind?</h3><label>Inquiry topic<select value={topic} onChange={e=>setTopic(e.target.value)}>{page.topics.map(x=><option key={x}>{x}</option>)}</select></label><div className="wf-form-row"><label>Full name<input required autoComplete="name" value={name} onChange={e=>setName(e.target.value)} placeholder="Your name"/></label><label>Email address<input required type="email" autoComplete="email" value={email} onChange={e=>setEmail(e.target.value)} placeholder="you@example.com"/></label></div><label>Message<textarea required rows={5} value={message} onChange={e=>setMessage(e.target.value)} placeholder="Tell us how we can help…"/></label><button className="wf-form-submit" type="submit">Write email<ArrowRight/></button><p className="wf-small-note">Opens a draft in your email app addressed to {to}. You review and send it there.</p><a className="wf-inline-link" href={page.formUrl}>Prefer the official online inquiry form?<ArrowUpRight/></a></form></div><SourceNote href={page.source}/></Section></>}
+ const topic=selectedTopic??(incoming&&page.topics.includes(incoming)?incoming:'General Festival Information');const to=topicEmails[topic]??'info@wefest.com';return <><Section id="contact" kicker="We're here to help" title="Find your kind of help."><div className="wf-contact-layout"><div className="wf-contact-directory">{page.verifiedEmailContacts.map(x=><a href={'mailto:'+x.email} key={x.email}><Mail/><span><b>{x.title}</b>{x.email}</span><ArrowUpRight/></a>)}<div className="wf-contact-address"><MapPin/><p>Soo Pass Ranch<br/>25526 County Highway 22<br/>Detroit Lakes, MN 56501</p></div></div><form className="wf-contact-form" onSubmit={e=>{e.preventDefault();location.href=`mailto:${to}?subject=${encodeURIComponent('WE Fest 2027 — '+topic)}&body=${encodeURIComponent('Name: '+name+'\nReply email: '+email+'\n\n'+message)}`}}><p className="wf-eyebrow">Let&apos;s start a conversation</p><h3>What&apos;s on your mind?</h3><label>Inquiry topic<select value={topic} onChange={e=>setTopic(e.target.value)}>{page.topics.map(x=><option key={x}>{x}</option>)}</select></label><div className="wf-form-row"><label>Full name<input required autoComplete="name" value={name} onChange={e=>setName(e.target.value)} placeholder="Your name"/></label><label>Email address<input required type="email" autoComplete="email" value={email} onChange={e=>setEmail(e.target.value)} placeholder="you@example.com"/></label></div><label>Message<textarea required rows={5} value={message} onChange={e=>setMessage(e.target.value)} placeholder="Tell us how we can help…"/></label><button className="wf-form-submit" type="submit">Submit<ArrowRight/></button></form></div></Section></>}

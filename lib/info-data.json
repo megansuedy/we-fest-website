@@ -399,7 +399,8 @@
         "https://wefest.com/faqs/"
       ],
       "intro": "Keep festival information close at hand.",
-      "officialLaunchUrl": "https://vma.to/WEFestApp",
+      "appleAppStoreUrl": "https://apps.apple.com/us/app/we-fest-country-music-fest-mn/id1633132298",
+      "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.app_wefest.layout",
       "capabilitiesConfirmed": [
         "Festival information and updates",
         "Reminders",

@@ -1538,5 +1538,115 @@
     "width": 800,
     "height": 1067,
     "sha256": "4b9c3c2ff2649a9e8ef772889c34f962a01abea5dd26579e50a3dde843f2d241"
+  },
+  "press-credentials-stage": {
+    "file": "library/press-credentials-stage.webp",
+    "alt": "A color guard holds flags on the WE Fest stage",
+    "id": "1KkGsz3HyMQ3473zPCgTIleGavxh190lE",
+    "filename": "AD4I3299.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "6e6cc4e330427389c40e885224026004e10c211d5837c8fd7153bb26b4647082"
+  },
+  "contact-hero-staff": {
+    "file": "library/contact-hero-staff.webp",
+    "alt": "A WE Fest team member smiles beside a barricade near the stage",
+    "id": "1ZlnqONjkkgnoTPCb2aEnxdu1KnccDWFz",
+    "filename": "Staff_Day3_Aly Goelzer_257A3240.jpg",
+    "folder": "SATURDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1370,
+    "sha256": "0770671218a4fb5cb690f97e6341e426e8b1d6b7a4d1697c0ff01c0fa3278b3b"
+  },
+  "contact-hero-gate": {
+    "file": "library/contact-hero-gate.webp",
+    "alt": "Festival staff assist arriving guests as they enter WE Fest",
+    "id": "1Gwe5RSzxPiaFbHyunPe-7z2OQl_eroq2",
+    "filename": "Gates_Security_Fans_Day1_Aly Goelzer_257A6279.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "202aba4eb567e4475e5cf8f02dd3e944a54473c2f0c7e060b067d343630ba97c"
+  },
+  "contact-hero-service": {
+    "file": "library/contact-hero-service.webp",
+    "alt": "A WE Fest staff member helps a guest at a service counter",
+    "id": "18sVtM-opvlGyvCDNCs278A-hV1RUvENt",
+    "filename": "Staff_Day1_Aly Goelzer_257A6951.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "ba20543c26f2bc839bd169b17a1ea8a1344d994b2088794a82acae52a7ebb03a"
+  },
+  "app-gallery-front-row": {
+    "file": "library/app-gallery-front-row.webp",
+    "alt": "Fans cheer with raised hands from the front-row barricade at night",
+    "id": "1ZkV0FFGVxO53PoS7b6EYRny8aEPj8Afn",
+    "filename": "Fans_Day2_Aly Goelzer_257A0793.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1659,
+    "sha256": "352d1aa91dab9fed12aa3392feee9be8111311c2e0be3f899421b25aab92d4ec"
+  },
+  "app-gallery-picnic": {
+    "file": "library/app-gallery-picnic.webp",
+    "alt": "Guests gather around a picnic table under a blue umbrella",
+    "id": "1PjpUAhYrwxXEcN_UCHp5l1Px79iRYRIS",
+    "filename": "Fans_Day2_Aly Goelzer_257A9513.jpg",
+    "folder": "FRIDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1275,
+    "sha256": "704cc52ab438b99e169139612070b6b08c8df96d2db38587da95d21fa4b1f249"
+  },
+  "app-gallery-flyover": {
+    "file": "library/app-gallery-flyover.webp",
+    "alt": "Aircraft fly overhead as festivalgoers watch from the concert grounds",
+    "id": "1a4N8FisLVMigkxC_9G226Np-PrXhbXrf",
+    "filename": "Flyover_Day3_AlyGoelzer_257A4088.jpg",
+    "folder": "SATURDAY/PHOTO/NationalAnthem/Flyover",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "f185cde5e8609518e22dd59aa05ff5d580442ed93e88a4e760ba1dde396a9702"
+  },
+  "app-gallery-friends": {
+    "file": "library/app-gallery-friends.webp",
+    "alt": "Friends pose together at the WE Fest pre-party",
+    "id": "1c5fO0iUTi2ScuaIjD2m-M8BZonUgx-U4",
+    "filename": "Fans_preparty_Aly Goelzer_257A5684.jpg",
+    "folder": "WEDNESDAY/Fans/Crowds",
+    "width": 1920,
+    "height": 1262,
+    "sha256": "e282b64bbf5ddf03f590a4ee971aac8c67cbd435f7ba744d92b4e0143299abbc"
+  },
+  "app-gallery-night-crowd": {
+    "file": "library/app-gallery-night-crowd.webp",
+    "alt": "Festival fans gather behind a fence after dark",
+    "id": "1sL1Rs8FhIfLJS-nLCKRJERrAcK-Avvv0",
+    "filename": "Fans_Day3_Aly Goelzer_257A4816.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "1d4810c7140c40a3e5376b6cf48f150f8e6c449843aca76ff064f80fb91304d6"
+  },
+  "app-gallery-evening": {
+    "file": "library/app-gallery-evening.webp",
+    "alt": "Festivalgoers walk between vendors at sunset",
+    "id": "1Ux7DXEASPvrnRDUzHTz0GQ3MQ1JLUkmh",
+    "filename": "Places_Locations_Vendors_Day1_Aly Goelzer_257A7940.jpg",
+    "folder": "THURSDAY/PHOTO/Venue",
+    "width": 1920,
+    "height": 1280,
+    "sha256": "c346faf7c5c17910be29840c24a90a58c6e30a577e6e08c41daf12aacedcf130"
+  },
+  "app-gallery-daytime": {
+    "file": "library/app-gallery-daytime.webp",
+    "alt": "Three friends pose at WE Fest in the afternoon",
+    "id": "1WdRzdL-34xFwA_jkAWym1yKNCB6dbibl",
+    "filename": "AD4I3267.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1920,
+    "height": 1536,
+    "sha256": "7d0ac6dfc4da38576f498138cd63a6d892aa0798e9c54c9b2ef54892fdf2099e"
   }
 }
