@@ -5,7 +5,7 @@ import {ArrowLeft,ArrowRight,ArrowUpRight,Headphones,Music,Pause,Play,X} from 'l
 import musicData from '@/lib/music-data.json';
 import detailsData from '@/lib/artist-details.json';
 import {FestivalButton} from '@/components/site-chrome';
-import {Callout,PageNav,SearchField,Section,SourceNote} from '@/components/inner-ui';
+import {Callout,SearchField,Section} from '@/components/inner-ui';
 
 type Artist=(typeof musicData.artists)[number];
 type Detail=(typeof detailsData)[number];
@@ -31,7 +31,7 @@ function ArtistPanel({artist,onRelated}:{artist:Artist;onRelated:(artist:Artist)
  const related=musicData.artists.filter(a=>a.slug!==artist.slug).slice(isHeadliner(artist)?0:3,isHeadliner(artist)?3:6);
  return <>
   <div className="wf-profile-grid">
-   <div className="wf-profile-visual"><img src={artist.local_image} alt={artist.name}/><span className={isHeadliner(artist)?'is-headliner':''}>2027 {isHeadliner(artist)?'Headliner':'Lineup'}</span></div>
+   <div className="wf-profile-visual"><img src={artist.local_image} alt={artist.name}/><span>2027 {isHeadliner(artist)?'Headliner':'Lineup'}</span></div>
    <div className="wf-profile-copy"><p className="wf-eyebrow">{detail.tagline}</p><h2 id="artist-detail-name">{artist.name}</h2><p className="wf-profile-bio">{detail.bio}</p>
     <section className="wf-profile-set"><h3>Catch the set.</h3><p>Performance day, stage, and time are still to be announced.</p></section>
     <section className="wf-profile-listen" aria-label={'Listen to '+artist.name}><h3>{detail.tracks.length?'Start with these.':'Get to know the sound.'}</h3>
@@ -59,16 +59,14 @@ export function LineupBrowser(){
  const artists=musicData.artists.filter(a=>{const d=details.get(a.slug)!;const text=normalize([a.name,d.bio,d.tagline,...d.songs,...d.tracks.map(t=>t.title)].join(' '));return words.every(word=>text.split(' ').some(token=>token.startsWith(word)))&&(filter!=='headliners'||isHeadliner(a))}).sort((a,b)=>sort==='az'?a.name.localeCompare(b.name):sort==='za'?b.name.localeCompare(a.name):0);
  const artistClick=(event:MouseEvent<HTMLAnchorElement>,artist:Artist)=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();openArtist(artist)};
  return <>
-  <PageNav items={[["The lineup","artists"],["Your weekend","music-tickets"]]}/>
   <Section id="artists" className="wf-lineup-browser" kicker="Follow your ears" title="Meet the 2027 artists." description="Start with a song. Find your next favorite. Tap an artist to explore their story and listen right here.">
    <div className="wf-filter-bar"><SearchField label="Search artist or song" value={query} onChange={setQuery} placeholder="Try an artist, song, or sound…"/><label>Sort artists<select value={sort} onChange={e=>setSort(e.target.value)}><option value="lineup">Lineup order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label><label>Festival day<select disabled aria-describedby="schedule-note"><option>To be announced</option></select></label><label>Stage<select disabled aria-describedby="schedule-note"><option>To be announced</option></select></label></div>
    <div className="wf-lineup-filter-row"><div className="wf-chips" aria-label="Filter artists">{[['all','All artists'],['headliners','Headliners']].map(([id,label])=><button type="button" key={id} onClick={()=>setFilter(id)} aria-pressed={filter===id}>{label}</button>)}</div><p className="wf-results" role="status">{artists.length} {artists.length===1?'artist':'artists'}{query?' found':' · more to be announced'}</p>{query||filter!=='all'?<button className="wf-lineup-reset" type="button" onClick={()=>{setQuery('');setFilter('all')}}>Clear filters<X/></button>:null}</div>
    <p id="schedule-note" className="wf-small-note">2027 performance days, stages, and set times have not been announced.</p>
    <div className="wf-lineup-grid">{artists.map((a,i)=>{const d=details.get(a.slug)!,song=d.tracks[0]?.title??d.songs[0];return <a className={`wf-lineup-card ${isHeadliner(a)?'is-headliner':''}`} href={'/music?artist='+a.slug} onClick={event=>artistClick(event,a)} id={a.slug} key={a.slug} aria-label={`Meet ${a.name}${d.tracks.length||d.spotify||d.video?' and listen':''}`}><div className="wf-lineup-photo"><img src={a.local_image} alt={a.name} loading={i<4?'eager':'lazy'}/>{isHeadliner(a)?<span className="wf-lineup-badge">Headliner</span>:null}<span className="wf-lineup-play" aria-hidden="true"><Headphones/></span></div><div className="wf-lineup-copy"><small>2027 · Set time to come</small><h3>{a.name}</h3><p>{song?`Start with “${song}”`:d.tagline}</p><span>{d.tracks.length||d.spotify||d.video?'Listen & meet the artist':'Meet the artist'}<ArrowRight/></span></div></a>})}</div>
    {!artists.length?<div className="wf-empty"><p>No artists or songs match “{query}”.</p><button type="button" onClick={()=>{setQuery('');setFilter('all')}}>Show the full lineup</button></div>:null}
-   <SourceNote href="https://wefest.com/2027-artists/" label="Official 2027 lineup"/>
   </Section>
   <dialog ref={dialog} className="wf-lineup-dialog" aria-labelledby="artist-detail-name" onCancel={event=>{event.preventDefault();closeArtist()}} onClick={event=>{if(event.target===event.currentTarget)closeArtist()}}><div className="wf-lineup-dialog-bar"><button ref={closeButton} type="button" onClick={closeArtist} aria-label="Close artist and return to lineup"><ArrowLeft/>Back to lineup</button><button type="button" onClick={closeArtist} aria-label="Close artist details"><X/></button></div>{active?<ArtistPanel key={active.slug} artist={active} onRelated={a=>openArtist(a,true)}/>:null}</dialog>
-  <Section id="music-tickets" tone="blue"><Callout title="Don't make it a one-song trip." text="More artists to discover. More nights with your people. Make it a whole country-heaven weekend." href="/tickets-passes" label="Compare ticket options" photo={festivalPhoto("music-ticket-callout")}/></Section>
+  <Section id="music-tickets"><Callout title="Don't make it a one-song trip." text="More artists to discover. More nights with your people. Make it a whole country-heaven weekend." href="/tickets-passes" label="Compare ticket options" photo={festivalPhoto("music-ticket-callout")}/></Section>
  </>;
 }

@@ -8,7 +8,7 @@ import {ArrowUpRight,ChevronLeft,ChevronRight,Music,Play,Search,X} from "lucide-
 import musicData from "@/lib/music-data.json";
 import info from "@/lib/info-data.json";
 import {FestivalButton} from "@/components/site-chrome";
-import {Callout,InfoCard,Note,PageNav,SearchField,Section,SourceNote} from "@/components/inner-ui";
+import {Note,PageNav,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
 export function MusicContent(){return <LineupBrowser/>}
 const historyYears = [...musicData.history].reverse();
@@ -161,4 +161,71 @@ const activityPhotos = {
  'Karaoke': festivalPhoto('experience-karaoke'),
  'Scavenger Hunt': festivalPhoto('experience-explore'),
 } satisfies Record<string, ReturnType<typeof festivalPhoto>>;
-export function ExperienceContent(){const [query,setQuery]=useState(''),[category,setCategory]=useState('All activities'),[vendorQuery,setVendorQuery]=useState('');const activities=info.pages.experience.activities.filter(x=>(x.title+' '+x.description).toLowerCase().includes(query.toLowerCase())&&(category==='All activities'||x.category===category));const vendors=info.pages.experience.vendors.filter(x=>(x.name+' '+x.food).toLowerCase().includes(vendorQuery.toLowerCase()));return <><PageNav items={[["Activities","activities"],["East Village","east-village"],["Daily themes","themes"],["Dancing","dancing"],["Vendors","vendors"]]}/><Section id="activities" kicker="There's a whole ranch to explore" title="More than music." description="Between the sets, discover the places and activities that have made festival weekends so memorable."><Note>Explore past festival favorites below. The official activity guide still features 2026 programming; 2027 activity times, registration, and themes will be announced separately.</Note><div className="wf-filter-bar"><SearchField label="Search activities" value={query} onChange={setQuery} placeholder="Find your kind of fun…"/><label>Activity type<select value={category} onChange={e=>setCategory(e.target.value)}>{['All activities',...new Set(info.pages.experience.activities.map(x=>x.category))].map(x=><option key={x}>{x}</option>)}</select></label></div><div className="wf-activity-grid">{activities.map(a=>{const photo=activityPhotos[a.title as keyof typeof activityPhotos];return <article key={a.title} className="wf-activity-card">{photo&&<FestivalImage photo={photo} loading="lazy"/>}<div><span className="wf-badge">{a.category}</span><h3>{a.title}</h3><p>{a.description}</p><small>{a.title==='The East Village'?'2027 hours to be announced':'Past festival favorite · 2027 details to come'}</small></div></article>})}</div>{!activities.length?<p className="wf-empty">No activities match. Try another search or category.</p>:null}</Section><Section id="east-village" tone="teal"><div className="wf-split"><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('experience-east-village')} loading="lazy"/><div><p className="wf-eyebrow">Meet me in the East Village</p><h2>A little detour. A lot of good times.</h2><p>Outside the concert bowl, near the eastside campground tunnel, the East Village brings together food, drinks, games, and a place to catch up with friends.</p><p className="wf-small-note">Check back for the 2027 opening hours and activity schedule.</p><FestivalButton href="/map-parking">Find it on the map</FestivalButton></div></div></Section><Section id="themes" tone="gold" kicker="Bring a little extra festival spirit" title="Dress for your kind of weekend."><div className="wf-card-grid two"><InfoCard title="Daily outfit themes"><p>Coordinated outfit days have been a WE Fest tradition. The 2027 themes have not been announced yet, so keep an eye on the festival updates before planning your look.</p></InfoCard><InfoCard title="Baggo Tournament"><p>The tournament near the WE Bar is a past fan favorite. 2026 registration is closed; new dates and a 2027 registration link are not available yet.</p></InfoCard></div></Section><Section id="dancing" tone="white"><div className="wf-split"><div><p className="wf-eyebrow">Find your feet</p><h2>Dance a little. Stay awhile.</h2><p>Country dance lessons have brought two-step, line dancing, dips, and tricks to the ranch. Look for the 2027 program when the activities schedule is released.</p><FestivalButton href="/#updates">Get festival updates</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('experience-dancing')} loading="lazy"/></div></Section><Section id="vendors" kicker="Something good around every corner" title="A taste of the ranch." description="A look at the vendors in the currently published 2026 guide. The 2027 vendor list, menus, locations, and dietary offerings are not confirmed."><SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search past vendors or food…"/><div className="wf-vendor-grid">{vendors.map(x=><article key={x.name}><h3>{x.name}</h3><p>{x.food}</p><span>2026 guide · {x.location}</span></article>)}</div><SourceNote href="https://wefest.com/good-times-guide/" label="Official Good Times Guide"/></Section></>}
+const experience = info.pages.experience;
+const activityCategories = ['All activities', ...new Set(experience.activities.map(activity => activity.category))];
+
+export function ExperienceContent() {
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState('All activities');
+  const [vendorQuery, setVendorQuery] = useState('');
+  const activities = experience.activities.filter(activity =>
+    (activity.title + ' ' + activity.description).toLowerCase().includes(query.toLowerCase()) &&
+    (category === 'All activities' || activity.category === category),
+  );
+  const vendors = experience.vendors.filter(vendor =>
+    (vendor.name + ' ' + vendor.food).toLowerCase().includes(vendorQuery.toLowerCase()),
+  );
+
+  return <>
+    <Section id="activities" kicker="There's a whole ranch to explore" title="More than music."
+      description="Between the sets, discover the places and activities that have made festival weekends so memorable.">
+      <Note>Explore past festival favorites below. The official activity guide still features 2026 programming; 2027 activity times, registration, and themes will be announced separately.</Note>
+      <div className="wf-filter-bar">
+        <SearchField label="Search activities" value={query} onChange={setQuery} placeholder="Find your kind of fun…"/>
+        <label>Activity type
+          <select value={category} onChange={event => setCategory(event.target.value)}>
+            {activityCategories.map(option => <option key={option}>{option}</option>)}
+          </select>
+        </label>
+      </div>
+      <div className="wf-activity-grid">
+        {activities.map(activity => {
+          const photo = activityPhotos[activity.title as keyof typeof activityPhotos];
+          return <article key={activity.title} className="wf-activity-card">
+            {photo && <FestivalImage photo={photo} loading="lazy"/>}
+            <div>
+              <span className="wf-badge">{activity.category}</span>
+              <h3>{activity.title}</h3>
+              <p>{activity.description}</p>
+              <small>{activity.title === 'The East Village' ? '2027 hours to be announced' : 'Past festival favorite · 2027 details to come'}</small>
+            </div>
+          </article>;
+        })}
+      </div>
+      {activities.length === 0 && <p className="wf-empty">No activities match. Try another search or category.</p>}
+    </Section>
+    <Section id="east-village" tone="teal">
+      <div className="wf-split">
+        <FestivalImage className="wf-rounded-photo" photo={festivalPhoto('experience-east-village-feature')} loading="lazy"/>
+        <div>
+          <p className="wf-eyebrow">Meet me in the East Village</p>
+          <h2>A little detour. A lot of good times.</h2>
+          <p>Outside the concert bowl, near the eastside campground tunnel, the East Village brings together food, drinks, games, and a place to catch up with friends.</p>
+          <p className="wf-small-note">Check back for the 2027 opening hours and activity schedule.</p>
+          <FestivalButton href="/map-parking">Find it on the map</FestivalButton>
+        </div>
+      </div>
+    </Section>
+    <Section id="vendors" kicker="Something good around every corner" title="A taste of the ranch."
+      description="A look at the vendors in the currently published 2026 guide. The 2027 vendor list, menus, locations, and dietary offerings are not confirmed.">
+      <SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search past vendors or food…"/>
+      <div className="wf-vendor-grid">
+        {vendors.map(vendor => <article key={vendor.name}>
+          <h3>{vendor.name}</h3>
+          <p>{vendor.food}</p>
+          <span>{vendor.location}</span>
+        </article>)}
+      </div>
+    </Section>
+  </>;
+}
