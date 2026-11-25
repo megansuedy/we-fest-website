@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type Re
 import { Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { FestivalImage } from "@/components/festival-image";
 import { loadYouTube, type Player } from "@/components/festival-video";
-import { festivalPhoto, type FestivalPhoto } from "@/lib/festival-photos";
+import { festivalPhoto, PHOTO_ADVANCE_INTERVAL_MS, type FestivalPhoto } from "@/lib/festival-photos";
 
 const motionQuery = "(prefers-reduced-motion: reduce)";
 const vipVideoId = "xLawaxJf__g";
@@ -54,15 +54,15 @@ function useInView(ref: RefObject<HTMLElement | null>, threshold: number, onChan
   return inView;
 }
 
-export function usePhotoAdvance(ref: RefObject<HTMLElement | null>, enabled: boolean, advance: () => void, delay: number) {
+export function usePhotoAdvance(ref: RefObject<HTMLElement | null>, enabled: boolean, advance: () => void) {
   const inView = useInView(ref, 0.25);
   const motionAllowed = useMotionAllowed();
 
   useEffect(() => {
     if (!enabled || !inView || !motionAllowed) return;
-    const timer = setInterval(advance, delay);
+    const timer = setInterval(advance, PHOTO_ADVANCE_INTERVAL_MS);
     return () => clearInterval(timer);
-  }, [advance, delay, enabled, inView, motionAllowed]);
+  }, [advance, enabled, inView, motionAllowed]);
 }
 
 const vipHeroAlternates = [
@@ -80,7 +80,7 @@ export function VIPHeroPhotos({ firstPhoto }: { firstPhoto: FestivalPhoto }) {
   const advance = useCallback(() => {
     setCurrent(index => (index + 1) % (vipHeroAlternates.length + 1));
   }, []);
-  usePhotoAdvance(stack, !paused, advance, 2500);
+  usePhotoAdvance(stack, !paused, advance);
 
   const next = (current + 1) % photos.length;
   return (

@@ -49,7 +49,11 @@ export function CampingContent() {
         {[standard, electric].map(site => {
           const powered = site === electric;
           const Icon = powered ? Plug : Tent;
-          return <article className={'wf-camp-option wf-camp-tier ' + (powered ? 'electric' : 'standard')} key={site.name}>
+          return <article
+            id={powered ? 'electric-campsite' : 'standard-campsite'}
+            className={'wf-camp-option wf-camp-tier ' + (powered ? 'electric' : 'standard')}
+            key={site.name}
+          >
             <Icon aria-hidden="true"/>
             <h3>{site.name}</h3>
             <p className="wf-card-price">{site.price}</p>

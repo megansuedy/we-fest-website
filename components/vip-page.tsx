@@ -119,7 +119,7 @@ function VIPGallery() {
   const [selected, setSelected] = useState<number | null>(null);
   const motionAllowed = useMotionAllowed();
   const advance = useCallback(() => carousel?.scrollNext(), [carousel]);
-  usePhotoAdvance(region, !!carousel && !paused && !hovered && !focused && selected === null, advance, 3000);
+  usePhotoAdvance(region, !!carousel && !paused && !hovered && !focused && selected === null, advance);
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const opener = useRef<HTMLButtonElement>(null);

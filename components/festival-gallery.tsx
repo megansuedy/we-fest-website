@@ -3,7 +3,7 @@
 import {useEffect, useRef, useState} from 'react';
 import {FestivalImage} from '@/components/festival-image';
 import {Carousel, CarouselContent, CarouselItem, type CarouselApi} from '@/components/ui/carousel';
-import {festivalPhoto} from '@/lib/festival-photos';
+import {festivalPhoto, PHOTO_ADVANCE_INTERVAL_MS} from '@/lib/festival-photos';
 
 import {festivalGalleries} from '@/lib/festival-galleries';
 
@@ -37,7 +37,7 @@ function PhotoCarousel({slug, title, photos}: {
       window.clearInterval(timer);
       const hovering = canHover.matches && element?.matches(':hover');
       if (inView && !document.hidden && !reducedMotion.matches && !hovering && !element?.matches(':focus-within')) {
-        timer = window.setInterval(() => api?.scrollNext(), 3300);
+        timer = window.setInterval(() => api?.scrollNext(), PHOTO_ADVANCE_INTERVAL_MS);
       }
     }
 
@@ -60,7 +60,9 @@ function PhotoCarousel({slug, title, photos}: {
     };
   }, [api, paused]);
 
-  return <section ref={section} id={id} className="wf-festival-gallery" aria-labelledby={id + '-title'}>
+  const className = slug === 'stay' ? 'wf-festival-gallery wf-stay-gallery' : 'wf-festival-gallery';
+
+  return <section ref={section} id={id} className={className} aria-labelledby={id + '-title'}>
     <Heading id={id + '-title'}>{title}</Heading>
     <p className="sr-only" id={id + '-keys'}>Use the arrow keys to browse. Press Space to pause or resume auto-advance.</p>
     <span className="sr-only" role="status">{paused ? 'Auto-advance paused' : 'Auto-advance enabled'}</span>

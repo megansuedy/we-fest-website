@@ -2,10 +2,10 @@
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {useEffect,useState} from "react";
-import {ArrowUpRight,Check,MapPin,Tent,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned} from "lucide-react";
+import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned} from "lucide-react";
 import data from "@/lib/ticket-data.json";
 import {FestivalButton} from "@/components/site-chrome";
-import {FeatureList,InfoCard,MapViewer,Note,PhotoLink,SearchField,Section,SourceNote} from "@/components/inner-ui";
+import {FeatureList,InfoCard,MapViewer,Note,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
 import {CampgroundMap} from "@/components/campground-map";
 import {VenueMap} from "@/components/venue-map";
@@ -46,7 +46,68 @@ export function TicketsContent(){
  return <TicketPlannerLayout><PerfectFestFit/><Section id="admission" kicker="Four days. Your way." title="Compare ticket and pass options" description="From a lawn chair in the bowl to the full VIP experience, choose how you want to spend your weekend."><div className="wf-ticket-facts"><span><CalendarDays/>3-day concert tickets</span><span><Check/>Wednesday kickoff included</span><span><Ticket/>Payment plans from $50 down</span></div><div className="wf-filter-bar"><SearchField label="Search this page" value={query} onChange={setQuery} placeholder="Search tickets, camping, parking, add-ons…"/><label>Ticket type<select value={kind} onChange={e=>setKind(e.target.value)}>{['All tickets','General admission','Premium seating','Accessible seating'].map(x=><option key={x}>{x}</option>)}</select></label><label>Sort by<select value={sort} onChange={e=>setSort(e.target.value)}><option value="featured">Featured</option><option value="price">Price: low to high</option></select></label></div>{query.trim()?<div className="wf-page-search-results" aria-label="Page search results"><div className="wf-search-results-heading"><p role="status">{matches.length} {matches.length===1?'result':'results'} on this page for “{query}”</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>{matches.length?<ul>{matches.map(result=><li key={result.id}><a href={'#'+result.id} onClick={event=>visitSearchResult(event,result.id)}><span>{result.category}</span><h3>{result.title}</h3><p>{result.text}</p><ArrowUpRight aria-hidden="true"/></a></li>)}</ul>:<p>No matches on this page. Try “parking,” “camping,” “payment plan,” or “VIP.”</p>}</div>:null}<p className="wf-results" role="status">{tickets.length} ticket options</p><div className="wf-ticket-grid">{tickets.map(t=><article className={`wf-ticket-card wf-ticket-category-${ticketCategories[t.id].key} ${t.id==='ga-plus'?'wf-ticket-featured':''}`} key={t.id} id={t.id}><div className="wf-ticket-top"><span>{ticketCategories[t.id].label}</span><Ticket aria-hidden="true"/></div><h3>{t.name.replace('3-Day ','')}</h3><p className="wf-ticket-price">{t.price}<small>3-day ticket · USD</small></p><FeatureList items={t.features}/>{'accessibility' in t?<p className="wf-small-note">{t.accessibility}</p>:null}<div className="wf-ticket-bottom"><FestivalButton href={t.href}>Buy now</FestivalButton>{t.id==='vip'?<a href="/vip-experience" className="wf-inline-link">Explore VIP<ArrowUpRight/></a>:null}</div><details className="wf-ticket-map"><summary>View seating location</summary><MapViewer src={mapPath(t.id)} title={t.name+' seating map'} compact/></details></article>)}</div>{!tickets.length?<div className="wf-empty"><p>No ticket types match that search.</p><button onClick={()=>{setQuery('');setKind('All tickets')}}>Reset filters</button></div>:null}<div id="ticket-price-note"><Note>Prices are those listed by WE Fest on November 10, 2026. Ticket tiers and availability can change. The official checkout confirms your final price, fees, and payment-plan terms.</Note></div><SourceNote href={data.sourceUrls.tickets}/></Section><section id="seating" className="wf-ticket-seating-overview"><MapViewer src={mapPath('seating')} title="2027 seating overview" description="VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas." minimal/></section><Section id="addons" className="wf-ticket-addons" kicker="Everything you need for a great weekend" title="Add-ons and Extras"><div className="wf-card-grid three">{data.addOns.map(x=><InfoCard id={'addon-'+x.id} key={x.id} title={x.name} href={x.href} label="Buy now" linkStyle="button"><p className="wf-card-price">{x.price}</p>{'facts' in x?<FeatureList items={x.facts!}/>:<p>Early arrival for VIP campers. Select your arrival option at checkout.</p>}</InfoCard>)}</div><div id="camp-purchase-note"><Note>Camp access, a campsite, and concert admission are separate purchases. A Pit Pass also requires a concert ticket.</Note></div></Section><Section id="camping-passes" className="wf-ticket-camping" kicker="Make yourself at home" title="Find your Campsite"><Note><strong>Please note:</strong> A campsite does not include a camping wristband or concert ticket. Both must be purchased separately.</Note><div className="wf-card-grid two">{[data.camping.standard,data.camping.electric].map(x=><InfoCard id={'camp-pass-'+(x===data.camping.standard?0:1)} key={x.name} title={x.name} href={x.href} label="Buy now" linkStyle="button"><p className="wf-card-price">{x.price}</p><FeatureList items={x.facts}/></InfoCard>)}</div><p className="wf-section-link"><a href="/camping">Explore campgrounds, arrival, and policies<ArrowUpRight/></a></p></Section><Section id="parking" kicker="Roll in. Rock out." title="Pick your parking."><ParkingCards purchaseButtons/></Section><Section id="groups" tone="blue"><div className="wf-split"><div><p className="wf-eyebrow">Bring your people</p><h2>A whole crew of country fans.</h2><p>Buying 10 or more VIP or Reserved seats? Group sales offers personalized seating help and payment-plan options.</p><FestivalButton href="/contact-us?topic=Tickets">Ask about group tickets</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('tickets-group')} loading="lazy"/></div></Section></TicketPlannerLayout>;
 }
 export function ParkingCards({purchaseButtons=false}:{purchaseButtons?:boolean}){return <div className="wf-card-grid three">{data.parking.map((p,i)=><InfoCard id={'parking-pass-'+i} key={p.name} title={p.name} href={p.href} label="Buy now" linkStyle={purchaseButtons?"button":"inline"}><p className="wf-card-price">{p.price}<small>3-day pass</small></p><p>{p.location}</p><FeatureList items={p.facts}/></InfoCard>)}</div>}
-export function StayContent(){return <><Section kicker="Settle in for the good times" title="Stay close to your kind of fun." description="Make camp at the ranch or find a place in the Detroit Lakes area."><div className="wf-card-grid two"><PhotoLink title="Make camp." text="Standard and electric sites, your festival crew, and the full ranch experience." href="/camping" photo={festivalPhoto("stay-camping")} tag="Stay on the ranch"/><PhotoLink title="Find your home base." text="Hotels, resorts, and vacation rentals around Detroit Lakes." href="/off-site-lodging" photo={festivalPhoto("stay-lodging")} tag="Stay around town"/></div></Section><Section tone="blue"><div className="wf-split"><div><p className="wf-eyebrow">Soo Pass Ranch</p><h2>The heart of your weekend.</h2><p>WE Fest takes over Soo Pass Ranch in Detroit Lakes, Minnesota. Pick your place to stay, then plan your arrival and your route to the music.</p><FestivalButton href="/map-parking">Plan your arrival</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('stay-ranch')} loading="lazy"/></div></Section></>}
+const stayOptions = [
+  {
+    id: "standard",
+    title: data.camping.standard.name,
+    description: "Set up camp at Soo Pass Ranch on a site without an electrical hookup.",
+    href: "/camping#standard-campsite",
+    photo: "stay-camping",
+    icon: Tent,
+  },
+  {
+    id: "electric",
+    title: data.camping.electric.name,
+    description: "Reserve a campsite with a 30-amp or 50-amp electrical hookup.",
+    href: "/camping#electric-campsite",
+    photo: "stay-ranch",
+    icon: Plug,
+  },
+  {
+    id: "lodging",
+    title: "Off-site lodging",
+    description: "Explore hotels, resorts, and vacation rentals around Detroit Lakes.",
+    href: "/off-site-lodging",
+    photo: "stay-lodging",
+    icon: BedDouble,
+  },
+] as const;
+
+export function StayContent() {
+  return (
+    <>
+      <Section>
+        <div className="wf-stay-options" role="group" aria-label="Accommodations">
+          {stayOptions.map(({ id, title, description, href, photo, icon: Icon }) => (
+            <a key={id} className={`wf-stay-card wf-stay-card-${id}`} href={href}>
+              <FestivalImage photo={festivalPhoto(photo)} loading="lazy" />
+              <h2>{title}</h2>
+              <p>{description}</p>
+              <span className="wf-stay-card-action">
+                <Icon aria-hidden="true" />
+                Learn more
+              </span>
+            </a>
+          ))}
+        </div>
+      </Section>
+      <Section tone="blue">
+        <div className="wf-split">
+          <div>
+            <p className="wf-eyebrow">Maps and Parking</p>
+            <h2>Got your tickets. Now what?</h2>
+            <p className="wf-stay-arrival-intro">
+              Get directions to Soo Pass Ranch, use the parking map to find your lot, and see which gate to head to. Check shuttle and drop-off details before festival day.
+            </p>
+            <FestivalButton href="/map-parking">Plan your arrival</FestivalButton>
+          </div>
+          <FestivalImage className="wf-rounded-photo" photo={festivalPhoto("stay-ranch-arrival")} loading="lazy" />
+        </div>
+      </Section>
+    </>
+  );
+}
+
 const lodgingCardDetails = [
   {Icon: Hotel, description: 'A room around town, with a comfortable place to unwind after the shows.'},
   {Icon: Waves, description: 'Make a lakes-country getaway part of your festival weekend.'},
