@@ -351,6 +351,7 @@
   "history": [
     {
       "year": 1983,
+      "headliners": ["Tammy Wynette", "Alabama", "Merle Haggard"],
       "artists": [
         "Tammy Wynette",
         "Alabama",
@@ -370,6 +371,7 @@
     },
     {
       "year": 1984,
+      "headliners": ["Merle Haggard", "Johnny and June Carter Cash", "Mickey Gilley"],
       "artists": [
         "Merle Haggard",
         "Johnny and June Carter Cash",
@@ -386,6 +388,7 @@
     },
     {
       "year": 1985,
+      "headliners": ["Merle Haggard", "Hank Williams Jr", "Charley Pride"],
       "artists": [
         "Merle Haggard",
         "Hank Williams Jr",
@@ -403,6 +406,7 @@
     },
     {
       "year": 1986,
+      "headliners": ["Waylon Jennings", "Conway Twitty", "Ronnie Milsap"],
       "artists": [
         "Waylon Jennings",
         "Conway Twitty",
@@ -418,6 +422,7 @@
     },
     {
       "year": 1987,
+      "headliners": ["The Oak Ridge Boys", "Roy Orbison", "Crystal Gayle"],
       "artists": [
         "The Oak Ridge Boys",
         "Roy Orbison",
@@ -433,6 +438,7 @@
     },
     {
       "year": 1988,
+      "headliners": ["Willie Nelson", "Waylon Jennings", "Tammy Wynette"],
       "artists": [
         "Willie Nelson",
         "Waylon Jennings",
@@ -449,6 +455,7 @@
     },
     {
       "year": 1989,
+      "headliners": ["Tanya Tucker", "Alabama", "Ronnie Milsap"],
       "artists": [
         "Tanya Tucker",
         "Alabama",
@@ -464,6 +471,7 @@
     },
     {
       "year": 1990,
+      "headliners": ["Randy Travis", "Barbara Mandrell", "Dolly Parton"],
       "artists": [
         "Randy Travis",
         "Barbara Mandrell",
@@ -479,6 +487,7 @@
     },
     {
       "year": 1991,
+      "headliners": ["Kenny Rogers", "George Strait", "Reba McEntire"],
       "artists": [
         "Kenny Rogers",
         "George Strait",
@@ -494,6 +503,7 @@
     },
     {
       "year": 1992,
+      "headliners": ["Clint Black", "Alabama", "Kathy Mattea"],
       "artists": [
         "Clint Black",
         "Alabama",
@@ -511,6 +521,7 @@
     },
     {
       "year": 1993,
+      "headliners": ["Vince Gill", "Wynonna Judd", "George Jones"],
       "artists": [
         "Vince Gill",
         "Wynonna Judd",
@@ -528,6 +539,7 @@
     },
     {
       "year": 1994,
+      "headliners": ["Brooks & Dunn", "Tanya Tucker", "Ray Charles"],
       "artists": [
         "Brooks & Dunn",
         "Tanya Tucker",
@@ -546,6 +558,7 @@
     },
     {
       "year": 1995,
+      "headliners": ["Vince Gill", "Clint Black", "John Michael Montgomery"],
       "artists": [
         "Vince Gill",
         "Clint Black",
@@ -564,6 +577,7 @@
     },
     {
       "year": 1996,
+      "headliners": ["Alan Jackson", "The Beach Boys", "Travis Tritt & Marty Stuart"],
       "artists": [
         "Alan Jackson",
         "The Beach Boys",
@@ -581,6 +595,7 @@
     },
     {
       "year": 1997,
+      "headliners": ["Willie Nelson", "John Michael Montgomery", "Vince Gill"],
       "artists": [
         "Willie Nelson",
         "John Michael Montgomery",
@@ -603,6 +618,7 @@
     },
     {
       "year": 1998,
+      "headliners": ["Alan Jackson", "Vince Gill", "Clint Black"],
       "artists": [
         "Alan Jackson",
         "Vince Gill",
@@ -622,6 +638,7 @@
     },
     {
       "year": 1999,
+      "headliners": ["Sawyer Brown", "Brooks & Dunn", "Dwight Yoakam"],
       "artists": [
         "Sawyer Brown",
         "Brooks & Dunn",
@@ -642,6 +659,7 @@
     },
     {
       "year": 2000,
+      "headliners": ["John Michael Montgomery", "Reba McEntire", "Kenny Rogers"],
       "artists": [
         "John Michael Montgomery",
         "Reba McEntire",
@@ -661,6 +679,7 @@
     },
     {
       "year": 2001,
+      "headliners": ["Lonestar", "Sawyer Brown", "Chris LeDoux"],
       "artists": [
         "Lonestar",
         "Sawyer Brown",
@@ -685,6 +704,7 @@
     },
     {
       "year": 2002,
+      "headliners": ["Sawyer Brown", "Alabama", "Toby Keith"],
       "artists": [
         "Sawyer Brown",
         "Alabama",
@@ -710,6 +730,7 @@
     },
     {
       "year": 2003,
+      "headliners": ["Neal McCoy", "Wynonna", "Jo Dee Messina"],
       "artists": [
         "Neal McCoy",
         "Wynonna",
@@ -737,6 +758,7 @@
     },
     {
       "year": 2004,
+      "headliners": ["Kenny Chesney", "Tim McGraw", "George Strait"],
       "artists": [
         "Kenny Chesney",
         "Tim McGraw",
@@ -761,6 +783,7 @@
     },
     {
       "year": 2005,
+      "headliners": ["Toby Keith", "Alan Jackson", "Tim McGraw"],
       "artists": [
         "Toby Keith",
         "Alan Jackson",
@@ -785,6 +808,7 @@
     },
     {
       "year": 2006,
+      "headliners": ["Rascal Flatts", "Brooks & Dunn w/ Cowboy Troy", "Kenny Chesney"],
       "artists": [
         "Rascal Flatts",
         "Brooks & Dunn w/ Cowboy Troy",
@@ -806,6 +830,7 @@
     },
     {
       "year": 2007,
+      "headliners": ["Alan Jackson", "Keith Urban", "Toby Keith"],
       "artists": [
         "Alan Jackson",
         "Keith Urban",
@@ -828,6 +853,7 @@
     },
     {
       "year": 2008,
+      "headliners": ["Rascal Flatts", "Kenny Chesney", "Brad Paisley"],
       "artists": [
         "Rascal Flatts",
         "Kenny Chesney",
@@ -852,6 +878,7 @@
     },
     {
       "year": 2009,
+      "headliners": ["Toby Keith", "Brooks & Dunn w/ Cowboy Troy", "Tim McGraw"],
       "artists": [
         "Toby Keith",
         "Brooks & Dunn w/ Cowboy Troy",
@@ -875,6 +902,7 @@
     },
     {
       "year": 2010,
+      "headliners": ["Keith Urban", "Kid Rock", "Kenny Chesney"],
       "artists": [
         "Keith Urban",
         "Kid Rock",
@@ -896,6 +924,7 @@
     },
     {
       "year": 2011,
+      "headliners": ["Brad Paisley", "Sugarland", "Rascal Flatts"],
       "artists": [
         "Brad Paisley",
         "Sugarland",
@@ -918,6 +947,7 @@
     },
     {
       "year": 2012,
+      "headliners": ["Jason Aldean", "Alabama", "Toby Keith"],
       "artists": [
         "Jason Aldean",
         "Alabama",
@@ -940,6 +970,7 @@
     },
     {
       "year": 2013,
+      "headliners": ["Eric Church", "Keith Urban", "Carrie Underwood"],
       "artists": [
         "Eric Church",
         "Keith Urban",
@@ -962,6 +993,7 @@
     },
     {
       "year": 2014,
+      "headliners": ["Jason Aldean", "Brad Paisley", "Zac Brown Band"],
       "artists": [
         "Jason Aldean",
         "Brad Paisley",
@@ -976,6 +1008,7 @@
     },
     {
       "year": 2015,
+      "headliners": ["Rascal Flatts", "Miranda Lambert", "Blake Shelton"],
       "artists": [
         "Rascal Flatts",
         "Miranda Lambert",
@@ -996,6 +1029,7 @@
     },
     {
       "year": 2016,
+      "headliners": ["Eric Church", "Kid Rock", "Tim McGraw"],
       "artists": [
         "Eric Church",
         "Kid Rock",
@@ -1016,6 +1050,7 @@
     },
     {
       "year": 2017,
+      "headliners": ["Luke Bryan", "Zac Brown Band", "Lady Antebellum"],
       "artists": [
         "Luke Bryan",
         "Zac Brown Band",
@@ -1036,6 +1071,7 @@
     },
     {
       "year": 2018,
+      "headliners": ["Carrie Underwood", "Florida Georgia Line", "Jason Aldean"],
       "artists": [
         "Carrie Underwood",
         "Florida Georgia Line",
@@ -1056,6 +1092,7 @@
     },
     {
       "year": 2019,
+      "headliners": ["Keith Urban", "Brooks & Dunn", "Chris Stapleton"],
       "artists": [
         "Keith Urban",
         "Brooks & Dunn",
@@ -1076,6 +1113,7 @@
     },
     {
       "year": 2021,
+      "headliners": ["Florida Georgia Line", "Dierks Bentley", "Blake Shelton"],
       "artists": [
         "Florida Georgia Line",
         "Dierks Bentley",
@@ -1101,6 +1139,7 @@
     },
     {
       "year": 2022,
+      "headliners": ["Jason Aldean", "Miranda Lambert", "Luke Bryan"],
       "artists": [
         "Jason Aldean",
         "Miranda Lambert",
@@ -1128,6 +1167,7 @@
     },
     {
       "year": 2023,
+      "headliners": ["Morgan Wallen", "Brad Paisley", "Kane Brown"],
       "artists": [
         "Morgan Wallen",
         "Brad Paisley",
@@ -1153,6 +1193,7 @@
     },
     {
       "year": 2024,
+      "headliners": ["Jelly Roll", "Parker McCollum", "Eric Church"],
       "artists": [
         "Jelly Roll",
         "Parker McCollum",

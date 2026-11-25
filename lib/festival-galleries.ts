@@ -54,7 +54,6 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
       'home-story-stage-wide', 'vip-gallery-stage-sunset', 'home-story-ranch-wide'],
   },
   music: {title: 'Live from WE Fest', photos: music},
-  'festival-history': {title: 'Memories from the Main Stage', photos: music},
   experience: {
     title: 'Around the Ranch',
     photos: ['experience-dancing', 'experience-lawn-games', 'experience-karaoke',
