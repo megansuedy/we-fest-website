@@ -49,7 +49,7 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
   camping: {title: 'Camping, Where the Fun happens', photos: camping},
   'off-site-lodging': {title: 'Settle In Near the Ranch', photos: aroundTheRanch},
   'map-parking': {
-    title: 'Get Your Bearings',
+    title: 'Find Your Way to WE Fest',
     photos: ['hero-design-system', 'experience-east-village', 'press-stage',
       'home-story-stage-wide', 'vip-gallery-stage-sunset', 'home-story-ranch-wide'],
   },
