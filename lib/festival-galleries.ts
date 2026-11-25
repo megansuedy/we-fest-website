@@ -72,8 +72,15 @@ export const festivalGalleries: Readonly<Record<string, Gallery | undefined>> = 
   'festival-history': {title: 'Memories from the Main Stage', photos: music},
   experience: {
     title: 'Around the Ranch',
-    photos: ['experience-dancing', 'experience-lawn-games', 'experience-karaoke',
-      'experience-explore', 'experience-themes', 'experience-east-village', 'experience-east-village-card'],
+    photos: [
+      'experience-gallery-hangman',
+      'experience-gallery-dance-contest',
+      'experience-gallery-merch',
+      'experience-gallery-campsite-flamingos',
+      'experience-gallery-drinks-truck',
+      'experience-gallery-neon-saloon',
+      'experience-gallery-camp-cookout',
+    ],
   },
   'festival-info': {title: 'A Look Around WE Fest', photos: festival},
   sponsors: {

@@ -978,5 +978,85 @@
     "width": 1440,
     "height": 960,
     "sha256": "88b61a52010819c89489a2eb7d9cbbcd6b199260818f290c86d743fdfe6bd91a"
+  },
+  "experience-east-village-feature": {
+    "file": "library/experience-east-village-feature.webp",
+    "alt": "An East Village sign invites WE Fest guests to explore food, drinks and games, with vendor tents in the background",
+    "id": "17QyKa7DKLYZOmpiKkASmzO396JwvZsis",
+    "filename": "EastVillage_Vendors_Day2_Aly Goelzer_257A9519.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 960,
+    "sha256": "11c45214a6f44699ba178e0ea833608172eb34dd9647baefe678b36fb8b85a22"
+  },
+  "experience-gallery-hangman": {
+    "file": "library/experience-gallery-hangman.webp",
+    "alt": "Two festivalgoers try the Hangman challenge in the East Village",
+    "id": "14bowsUaUlcfdsieiWm0O_lgQ-kmgR9aq",
+    "filename": "EastVillage_Fans_Day3_AlyGoelzer_257A1432.jpg",
+    "folder": "SATURDAY/PHOTO/Sponsorship/Vendors",
+    "width": 1440,
+    "height": 960,
+    "sha256": "00410a929f12c39970a2329285310b5ef92561881c407327f8de4cf1a3843c57"
+  },
+  "experience-gallery-dance-contest": {
+    "file": "library/experience-gallery-dance-contest.webp",
+    "alt": "A dancer lifts his partner during the WE Fest dance contest",
+    "id": "1aHPi3AFAEyRJE2nt4fGc2yJCd-y-Qo4S",
+    "filename": "Dance Contest_Day3_Aly Goelzer_257A3733.jpg",
+    "folder": "SATURDAY/PHOTO/Fans/Crowd",
+    "width": 1440,
+    "height": 976,
+    "sha256": "dc2e28ee633b2fc79ae29b9f1b43380e10aece468c705e92274d3c6d222f78b7"
+  },
+  "experience-gallery-merch": {
+    "file": "library/experience-gallery-merch.webp",
+    "alt": "Festivalgoers browse the WE Fest merchandise counter",
+    "id": "1zp-mvahfDWgpLbrFd0-2VSI19Hm54rgl",
+    "filename": "Merch_Day1_Aly Goelzer_257A7194.jpg",
+    "folder": "THURSDAY/PHOTO/Staff",
+    "width": 1440,
+    "height": 960,
+    "sha256": "344f4581c60f097950aebbafc037a6dafef6d34ab1ccf13d366eea7e5940d3a0"
+  },
+  "experience-gallery-campsite-flamingos": {
+    "file": "library/experience-gallery-campsite-flamingos.webp",
+    "alt": "A line of colorful lawn flamingos decorates a WE Fest campsite",
+    "id": "1v8-x_5OUWc7UL6C5wjYAtZhsmAEWUfQd",
+    "filename": "CampgroundContest_Day2_Aly Goelzer_257A8416.jpg",
+    "folder": "FRIDAY/PHOTO/Campground Contest",
+    "width": 1440,
+    "height": 810,
+    "sha256": "4bebe4ac08b8de9feda6a40f1731d6a675eecd2996b0064f287227993b59857b"
+  },
+  "experience-gallery-drinks-truck": {
+    "file": "library/experience-gallery-drinks-truck.webp",
+    "alt": "A black drinks truck and its outdoor counter in the East Village",
+    "id": "11EQeeR9b-rDFnH8rwgzuxV1Mv1Bx4-6r",
+    "filename": "EastVillage_Vendors_Day2_Aly Goelzer_257A9478.jpg",
+    "folder": "FRIDAY/PHOTO/Venue",
+    "width": 1440,
+    "height": 965,
+    "sha256": "7916218e3c627070b296d74da9263274da4651a0a49ec80f06ea950a744f0871"
+  },
+  "experience-gallery-neon-saloon": {
+    "file": "library/experience-gallery-neon-saloon.webp",
+    "alt": "Three guests sing karaoke together on the Neon Saloon stage",
+    "id": "1_vklc1w8HkpaP32UQv92Dpr1oTP2uHsN",
+    "filename": "Karaoke_Day1_Aly Goelzer_A58I8260.jpg",
+    "folder": "THURSDAY/PHOTO/Fans/Crowd",
+    "width": 1440,
+    "height": 960,
+    "sha256": "6f4cf99aa37f6633d58779008b0521c7f1693c5416e53a535e2293211463b521"
+  },
+  "experience-gallery-camp-cookout": {
+    "file": "library/experience-gallery-camp-cookout.webp",
+    "alt": "Campers serve sliders and drinks during a WE Fest campground contest",
+    "id": "1FTIBSkmGPqwFfaWejdDfoiUBEzs13gf5",
+    "filename": "CampgroundContest_Day2_Aly Goelzer_257A8424.jpg",
+    "folder": "FRIDAY/PHOTO/Campground Contest",
+    "width": 1440,
+    "height": 960,
+    "sha256": "df65a3856b413eaa1edc5d1a1f524878ade754955c1a9eb6e8d795d34912a1ae"
   }
 }
