@@ -59,6 +59,3 @@ matched-folder-assets.json
 *.key
 *.p12
 *.pfx
-
-# Generated search data
-/public/site-search-index.json

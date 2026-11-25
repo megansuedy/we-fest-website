@@ -29,5 +29,6 @@ for (const page of pages) {
   }
 }
 
-await writeFile('public/site-search-index.json', JSON.stringify(entries) + '\n');
+// Keep the index in public so Vercel can deploy it independently of prerender storage.
+await writeFile('public/site-search-index.json', '[\n' + entries.map(entry => JSON.stringify(entry)).join(',\n') + '\n]\n');
 console.log(`Indexed ${entries.length} pages and sections for site search.`);
