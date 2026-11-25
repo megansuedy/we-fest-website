@@ -736,3 +736,17 @@
 #east-village .wf-rounded-photo {
   border: 2px solid #000;
 }
+
+.wf-wristband-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.wf-wristband-steps p + p { margin-top: 14px; }
+.wf-wristband-steps ol { margin: 16px 0 0; padding-left: 26px; font-size: 21px; line-height: 1.4; }
+.wf-wristband-steps li + li { margin-top: 8px; }
+.wf-wristband-steps p + .wf-text-link { margin-top: 16px; }
+#cashless-setup { scroll-margin-top: calc(var(--header) + 24px); }
+.wf-wristband-cash { margin-top: 36px; padding-top: 24px; border-top: 1px solid #ffffff60; }
+.wf-wristband-cash p { max-width: 92ch; margin-top: 12px; }
+.wf-wristband-tips > img { width: min(100%, 440px); height: auto; justify-self: center; }
+
+@media (max-width: 760px) {
+  .wf-wristband-steps { grid-template-columns: 1fr; }
+}
