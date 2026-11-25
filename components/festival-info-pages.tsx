@@ -258,7 +258,7 @@ export function WristbandContent() {
       </div>
       <div className="wf-wristband-cash">
         <h3>Loading your wristband with cash?</h3>
-        <p><strong>Vendors don’t accept cash directly under the published guide.</strong> Visit an RFID cashier inside the Concert Bowl to load cash onto your wristband.</p>
+        <p><strong>Vendors don’t accept cash.</strong> Visit an RFID cashier inside the Concert Bowl to load cash onto your wristband.</p>
         <p>For unused cash, the guide says to return to the tent where you loaded it before 11 p.m. during the festival. It lists Sunday from 9 a.m. to noon at the Ranch House as the final refund window. Check with WE Fest for 2027 refund hours and locations.</p>
       </div>
     </Section>
