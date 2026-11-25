@@ -210,8 +210,6 @@ export function AppContent() {
     </Section>
   );
 }
-const officialWristbandGuide = 'https://wefest.com/wristband-activation/';
-
 const wristbandRegistration2026 = 'https://registration.frontgatetickets.com/#/2026wefest/';
 const wristbandBillfold2026 = 'https://www.billfold.app/auth?redirect=/event/8256fb22-3270-4525-a6cd-ea6b83f5bc13';
 
@@ -224,7 +222,7 @@ export function WristbandContent() {
           <h2>Register and activate your wristband</h2>
           <p>Your WE Fest wristband is your admission ticket. Register it as soon as registration opens so you can prove it belongs to you if it needs to be replaced.</p>
           <p>Sign up for cashless payments when you register to securely link a credit or debit card and pay with your wristband. RFID-only checkout lanes help keep lines moving.</p>
-          <Note>2027 registration is pending. Check the <a className="wf-text-link" href={officialWristbandGuide}>official activation page</a> for the announcement.</Note>
+          <Note>2027 registration is pending</Note>
           <FestivalButton href="/tickets-passes">Get your wristband</FestivalButton>
         </div>
         <FestivalImage className="wf-rounded-photo" photo={festivalPhoto('wristband-entry')} loading="lazy"/>
