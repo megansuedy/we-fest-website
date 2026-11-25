@@ -1223,22 +1223,38 @@
     {
       "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Straight-Church-1024x384-1.jpeg",
       "local_image": "/assets/inner/history-1.jpeg",
-      "downloaded_bytes": 61637
+      "downloaded_bytes": 61637,
+      "alt": "Two country performances from the WE Fest archive"
     },
     {
       "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Live-Show-Lights-1024x384-1.jpeg",
       "local_image": "/assets/inner/history-2.jpeg",
-      "downloaded_bytes": 89615
+      "downloaded_bytes": 89615,
+      "alt": "Golden stage lights radiate over a WE Fest concert crowd"
     },
     {
       "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Live-Crowd-1024x384-1.jpeg",
       "local_image": "/assets/inner/history-3.jpeg",
-      "downloaded_bytes": 101927
+      "downloaded_bytes": 101927,
+      "alt": "A view from behind the band toward a packed WE Fest crowd"
     },
     {
       "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Tim-McGraw-Kid-Rock-1024x384-1.jpeg",
       "local_image": "/assets/inner/history-4.jpeg",
-      "downloaded_bytes": 75227
+      "downloaded_bytes": 75227,
+      "alt": "Tim McGraw and Kid Rock on stage at WE Fest"
+    },
+    {
+      "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Live-Performance-Stage-1024x384-1.jpeg",
+      "local_image": "/assets/inner/history-5.jpeg",
+      "downloaded_bytes": 105710,
+      "alt": "A band performs under colorful lights on the WE Fest stage"
+    },
+    {
+      "image_url": "https://wefest.com/wp-content/uploads/2021/11/WE-FEST-History-Lady-A-1024x384-1.jpeg",
+      "local_image": "/assets/inner/history-6.jpeg",
+      "downloaded_bytes": 70741,
+      "alt": "Lady A performs together on stage at WE Fest"
     }
   ],
   "artist_page_evidence": [

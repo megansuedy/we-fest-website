@@ -5,7 +5,7 @@ import type photoPlacements from '@/lib/festival-photos.json';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {LineupBrowser} from '@/components/lineup-browser';
 import {useEffect,useRef,useState} from "react";
-import {ArrowUpRight,Music,Play,Search,X} from "lucide-react";
+import {ArrowUpRight,ChevronLeft,ChevronRight,Music,Play,Search,X} from "lucide-react";
 import musicData from "@/lib/music-data.json";
 import info from "@/lib/info-data.json";
 import {FestivalButton} from "@/components/site-chrome";
@@ -59,13 +59,49 @@ function HistoryRecap() {
   );
 }
 
+function HistoryTimeline({year, onYearChange}: {year: number; onYearChange: (year: number) => void}) {
+  const viewport = useRef<HTMLDivElement>(null);
+
+  function scrollYears(direction: number) {
+    const element = viewport.current;
+    if (!element) return;
+    element.scrollBy({
+      left: direction * element.clientWidth * .85,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
+  }
+
+  return (
+    <div className="wf-history-timeline">
+      <button type="button" className="wf-history-timeline-scroll" aria-label="Scroll toward newer years" onClick={() => scrollYears(-1)}>
+        <ChevronLeft aria-hidden="true"/>
+      </button>
+      <div className="wf-history-timeline-viewport" ref={viewport} role="radiogroup" aria-label="Choose a lineup year">
+        <div className="wf-history-timeline-track">
+          {historyYears.map(lineup => (
+            <label className="wf-history-timeline-year" key={lineup.year}>
+              <input className="sr-only" type="radio" name="lineup-year" value={lineup.year}
+                checked={year === lineup.year} onChange={() => onYearChange(lineup.year)}
+                aria-controls="history-lineup"/>
+              <span>{lineup.year}</span>
+            </label>
+          ))}
+        </div>
+      </div>
+      <button type="button" className="wf-history-timeline-scroll" aria-label="Scroll toward older years" onClick={() => scrollYears(1)}>
+        <ChevronRight aria-hidden="true"/>
+      </button>
+    </div>
+  );
+}
+
 export function HistoryContent() {
   const [year, setYear] = useState(historyYears[0].year);
   const [query, setQuery] = useState('');
   const selected = historyYears.find(lineup => lineup.year === year)!;
-  const names = selected.artists
-    .filter(name => name.toLowerCase().includes(query.toLowerCase()))
-    .sort((a, b) => a.localeCompare(b));
+  const normalizedQuery = query.toLowerCase();
+  const matchingArtists = [...selected.artists.entries()]
+    .filter(([, name]) => name.toLowerCase().includes(normalizedQuery));
   const poster = lineupPosters[year];
   const posterPath = `/assets/history/we-fest-${year}-lineup.jpg`;
 
@@ -73,36 +109,34 @@ export function HistoryContent() {
     <Section id="past-lineups" kicker="The songs. The stories. The summers."
       title="A few decades of good company."
       description="Travel through the lineups published in WE Fest's official archive, from the first festival in 1983 through 2024.">
+      <HistoryTimeline year={year} onYearChange={setYear}/>
       <div className="wf-history-controls">
-        <label>Choose a year
-          <select value={year} onChange={event => setYear(Number(event.target.value))}>
-            {historyYears.map(lineup => <option key={lineup.year} value={lineup.year}>{lineup.year}</option>)}
-          </select>
-        </label>
         <SearchField label="Search this year's artists" value={query} onChange={setQuery}
           placeholder={`Search the ${year} lineup…`}/>
       </div>
-      <div className="wf-history-stage">
-        <div className="wf-history-year">{year}<span>WE FEST LINEUP</span></div>
-        {names.length ? (
-          <ul aria-label={`${year} artists`}>
-            {names.map((name, index) => <li key={name + index}>
-              {selected.headliners.includes(name) ? <strong>{name}</strong> : name}
-            </li>)}
-          </ul>
-        ) : <p className="wf-empty">No matching artists in {year}.</p>}
+      <div className={poster ? 'wf-history-stage has-poster' : 'wf-history-stage'}>
+        {poster && (
+          <figure className="wf-history-poster">
+            <a href={posterPath} target="_blank" rel="noreferrer">
+              <img src={posterPath} {...poster} alt={`Open the ${year} WE Fest lineup poster at full size`} loading="lazy"/>
+            </a>
+          </figure>
+        )}
+        <div id="history-lineup" className="wf-history-lineup">
+          <h3 className="wf-history-year">{year}<span>WE Fest Lineup</span></h3>
+          {matchingArtists.length ? (
+            <ul aria-label={`${year} artists`}>
+              {matchingArtists.map(([index, name]) => <li key={index}>
+                {selected.headliners[index] === name ? <strong>{name}</strong> : name}
+              </li>)}
+            </ul>
+          ) : <p className="wf-empty">No matching artists in {year}.</p>}
+        </div>
       </div>
-      {poster && (
-        <figure className="wf-history-poster">
-          <a href={posterPath} target="_blank" rel="noreferrer">
-            <img src={posterPath} {...poster} alt={`Open the ${year} WE Fest lineup poster at full size`} loading="lazy"/>
-          </a>
-          <figcaption>{year} WE Fest lineup poster</figcaption>
-        </figure>
-      )}
     </Section>
     <Section id="our-story" tone="blue" className="wf-history-story">
-      <div className="wf-split">
+      <div className="wf-history-story-intro">
+        <HistoryRecap/>
         <div className="wf-history-story-copy">
           <p className="wf-eyebrow">Since 1983</p>
           <h2>Same ranch. A lifetime of memories.</h2>
@@ -110,11 +144,10 @@ export function HistoryContent() {
           <p>Bring your own chapter to Country Heaven in &apos;27.</p>
           <FestivalButton href="/tickets-passes">Get your tickets</FestivalButton>
         </div>
-        <HistoryRecap/>
       </div>
       <div className="wf-history-gallery">
         {musicData.banners.slice(1).map(banner => <img key={banner.local_image}
-          src={banner.local_image} alt="A moment from the WE Fest performance archive" loading="lazy"/>)}
+          src={banner.local_image} alt={banner.alt} width={1024} height={384} loading="lazy"/>)}
       </div>
     </Section>
     <Signup animateOnScroll={false}/>
