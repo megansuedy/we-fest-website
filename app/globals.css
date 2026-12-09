@@ -211,6 +211,13 @@ button,.cta,.plan-card{border-radius:6px!important}
 .film-corner-controls button:hover,.film-corner-controls a:hover{background:var(--orange);transform:translateY(-2px)}
 .film-corner-controls button:disabled{cursor:default;opacity:.7;transform:none}
 .film-corner-controls svg{width:18px;height:18px}
+.main-footer {
+  --footer-grain-tint: color-mix(in srgb, var(--blue) 44%, transparent);
+  background-image: linear-gradient(var(--footer-grain-tint), var(--footer-grain-tint)), url('/assets/texture.webp');
+  background-position: center;
+  background-size: auto, 1050px auto;
+  background-blend-mode: normal, multiply;
+}
 .main-footer-grid{grid-template-columns:260px minmax(0,1fr);gap:60px}
 .footer-site-map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr) minmax(0,1.55fr);gap:40px 30px}
 .footer-site-map-column{display:grid;align-content:start;gap:32px}
