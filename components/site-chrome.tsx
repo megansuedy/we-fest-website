@@ -3,7 +3,6 @@ import {useEffect,useRef,useState} from "react";
 import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X} from "lucide-react";
 import {Button} from "@/components/ui/button";
 import {HeaderSiteSearch, MenuSiteSearch} from "@/components/site-search";
-
 import {WishlistLink} from "@/components/ticket-wishlist";
 
 export const siteNavigation=[
