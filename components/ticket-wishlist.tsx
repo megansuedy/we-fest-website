@@ -1,6 +1,6 @@
 'use client';
 
-import {useSyncExternalStore} from 'react';
+import {useState, useSyncExternalStore} from 'react';
 import {ArrowRight, ChevronLeft, Heart} from 'lucide-react';
 import {ticketWishlistItems} from '@/lib/ticket-wishlist';
 
@@ -41,6 +41,32 @@ export function saveTicketWishlist(ids: string[]) {
   return writeWishlist(wishlistIds([...wishlistIds(readCookie()), ...ids].join(',')));
 }
 
+function removeTicketWishlist(id: string) {
+  return writeWishlist(wishlistIds(readCookie()).filter(savedId => savedId !== id));
+}
+
+export function WishlistHeart({id}: {id: string}) {
+  const saved = useSyncExternalStore(subscribe, () => wishlistIds(readCookie()).includes(id), () => false);
+  const [failed, setFailed] = useState(false);
+  const item = ticketWishlistItems.get(id);
+  if (!item) return null;
+
+  return (
+    <span className="wf-wishlist-heart-control">
+      <button type="button" className="wf-wishlist-heart"
+        aria-label={`Wishlist: ${item.name}`} aria-pressed={saved}
+        title={saved ? 'Remove from wishlist' : 'Save to wishlist'}
+        onClick={() => {
+          const wasSaved = wishlistIds(readCookie()).includes(id);
+          setFailed(!(wasSaved ? removeTicketWishlist(id) : saveTicketWishlist([id])));
+        }}>
+        <Heart aria-hidden="true" />
+      </button>
+      {failed && <span className="wf-wishlist-heart-error" role="status">Could not update your wishlist. Check whether cookies are enabled.</span>}
+    </span>
+  );
+}
+
 export function WishlistLink() {
   const count = wishlistIds(useWishlist()).length;
   return (
@@ -61,7 +87,7 @@ export function WishlistContents() {
     return (
       <div className="wf-wishlist-empty">
         <h2>Your wishlist is empty</h2>
-        <p>Use the ticket finder to build a weekend plan and save it here.</p>
+        <p>Save individual items from Tickets &amp; Passes or save a full plan from the ticket finder.</p>
         <a className="cta" href="/tickets-passes#perfect-fit">Find my tickets <ArrowRight aria-hidden="true" /></a>
       </div>
     );
@@ -81,7 +107,7 @@ export function WishlistContents() {
             <div className="wf-wishlist-item-actions">
               <strong className="wf-wishlist-price">{item.price}</strong>
               <a className="cta" href={item.href} aria-label={`Purchase now: ${item.name}`}>Purchase now <ArrowRight aria-hidden="true" /></a>
-              <button type="button" onClick={() => writeWishlist(wishlistIds(readCookie()).filter(id => id !== item.id))}
+              <button type="button" onClick={() => removeTicketWishlist(item.id)}
                 aria-label={`Remove ${item.name} from wishlist`}>Remove</button>
             </div>
           </li>
