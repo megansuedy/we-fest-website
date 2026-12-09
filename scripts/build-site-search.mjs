@@ -22,7 +22,7 @@ for (const page of pages) {
 
   entries.push({title: page.title, page: page.title, href, text: cleanText(main)});
   for (const block of main.querySelectorAll('section[id], article[id]')) {
-    const heading = block.querySelector('h2, h3');
+    const heading = block.querySelector('h2, h3, .wf-ticket-card-title');
     const title = cleanText(heading);
     if (!title) continue;
     entries.push({title, page: page.title, href: href + '#' + block.id, text: cleanText(block)});
