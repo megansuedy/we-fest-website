@@ -6,6 +6,7 @@
 @import "./camping.css";
 @import "./festival-gallery.css";
 @import "./vip-page.css";
+@import "./ticket-wishlist.css";
 @font-face{font-family:'Barlow Condensed';src:url('/fonts/barlow-regular.ttf') format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:'Barlow Condensed';src:url('/fonts/barlow-extra-bold.ttf') format('truetype');font-weight:800;font-display:swap}
 @font-face{font-family:'Montagu Slab';src:url('/fonts/montagu-bold.ttf') format('truetype');font-weight:700;font-display:swap}
@@ -318,4 +319,32 @@ select:not([multiple]):not([size]):not([data-slot="native-select"]),select[size=
 }
 @media (max-width: 380px) {
   .header-brand > img { width: 112px; }
+}
+
+@media (max-width: 1320px) {
+  .site-header { column-gap: 14px; }
+  .header-brand { position: static; transform: none; margin: 0 auto 0 0; }
+}
+@media (max-width: 900px) {
+  .site-header { padding-inline: 18px; }
+  .header-brand > span { display: none; }
+  .header-brand > img { width: 155px; }
+}
+@media (max-width: 580px) {
+  :root { --header: 106px; }
+  .site-header {
+    display: grid;
+    grid-template-columns: 40px 1fr 40px;
+    grid-template-rows: 54px 52px;
+    justify-items: center;
+    padding-inline: 12px;
+  }
+  .site-header .menu-toggle { grid-area: 1 / 1; }
+  .header-brand { grid-area: 1 / 2; margin: 0; }
+  .header-brand > img { width: 136px; }
+  .wf-header-actions { grid-area: 2 / 1 / auto / -1; gap: 8px; }
+  .wf-header-find, .wf-header-wishlist { min-height: 40px; }
+  .wf-header-find { font-size: 15px; }
+  .wf-header-wishlist { width: 40px; }
+  .wf-header-actions > .cta { font-size: 12px !important; }
 }
