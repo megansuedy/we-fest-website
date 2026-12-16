@@ -2,6 +2,7 @@
 
 import {useState, useSyncExternalStore} from 'react';
 import {ArrowRight, ChevronLeft, Heart} from 'lucide-react';
+import {Tooltip, TooltipContent, TooltipProvider, TooltipTrigger} from '@/components/ui/tooltip';
 import {ticketWishlistItems} from '@/lib/ticket-wishlist';
 
 const cookieName = 'wefest_ticket_wishlist_v1';
@@ -53,15 +54,23 @@ export function WishlistHeart({id}: {id: string}) {
 
   return (
     <span className="wf-wishlist-heart-control">
-      <button type="button" className="wf-wishlist-heart"
-        aria-label={`Wishlist: ${item.name}`} aria-pressed={saved}
-        title={saved ? 'Remove from wishlist' : 'Save to wishlist'}
-        onClick={() => {
-          const wasSaved = wishlistIds(readCookie()).includes(id);
-          setFailed(!(wasSaved ? removeTicketWishlist(id) : saveTicketWishlist([id])));
-        }}>
-        <Heart aria-hidden="true" />
-      </button>
+      <TooltipProvider delayDuration={250}>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <button type="button" className="wf-wishlist-heart"
+              aria-label={`Wishlist: ${item.name}`} aria-pressed={saved}
+              onClick={() => {
+                const wasSaved = wishlistIds(readCookie()).includes(id);
+                setFailed(!(wasSaved ? removeTicketWishlist(id) : saveTicketWishlist([id])));
+              }}>
+              <Heart aria-hidden="true" />
+            </button>
+          </TooltipTrigger>
+          <TooltipContent sideOffset={8} className="text-sm">
+            {saved ? 'Remove from wishlist' : 'Add to wishlist'}
+          </TooltipContent>
+        </Tooltip>
+      </TooltipProvider>
       {failed && <span className="wf-wishlist-heart-error" role="status">Could not update your wishlist. Check whether cookies are enabled.</span>}
     </span>
   );
