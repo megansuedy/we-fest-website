@@ -1,16 +1,17 @@
 import type {Metadata} from 'next';
 import {ArrowUpRight} from 'lucide-react';
-import {FeatureList, InfoCard, Note, Section} from '@/components/inner-ui';
+import {InfoCard, InnerHero, Section} from '@/components/inner-ui';
 import {FoodVendors} from '@/components/music-experience-pages';
 import {FestivalButton, InnerFestivalBanner, SiteFooter, SiteHeader} from '@/components/site-chrome';
 import {PerfectFestFit, TicketPlannerLayout} from '@/components/ticket-planner';
-import {ParkingCards, TicketAddOnCards} from '@/components/tickets-travel-pages';
-import {WishlistHeart} from '@/components/ticket-wishlist';
+import {CampsiteCards, ParkingCards, TicketAddOnCards} from '@/components/tickets-travel-pages';
+import {FestivalImage} from '@/components/festival-image';
+import {festivalPhoto} from '@/lib/festival-photos';
 import festivalInfo from '@/lib/info-data.json';
 import ticketData from '@/lib/ticket-data.json';
 
 export const metadata: Metadata = {
-  title: 'Planning Guide — WE Fest 2027',
+  title: 'Good Time Guide — WE Fest 2027',
   description: 'Plan your WE Fest weekend with the ticket finder, campground and parking passes, festival activities, and food options.',
 };
 
@@ -26,12 +27,10 @@ export default function PlanningGuidePage() {
     <div className="wf-inner-page">
       <SiteHeader />
       <main id="main">
-        <Section className="wf-planning-intro">
-          <p className="wf-eyebrow">August 4–7, 2027 · Soo Pass Ranch</p>
-          <h1>Planning Guide</h1>
-          <p>Find the right ticket, pick a place to stay, and explore what to do and eat at WE Fest.</p>
-          <FestivalButton href="#ticket-finder">Start with the ticket finder</FestivalButton>
-        </Section>
+        <InnerHero slug="planning-guide" title="Good Time" accent="Guide" kicker="Find what you need for WE Fest"
+          description="Find the right ticket, pick a place to stay, and explore what to do and eat at WE Fest."
+          action="Start with the ticket finder" actionHref="#ticket-finder" photoCaption="Your WE Fest weekend"
+          artwork={<div className="wf-hero-photo"><FestivalImage photo={festivalPhoto('good-time-guide-hero')} /></div>} />
         <TicketPlannerLayout planning>
           <PerfectFestFit />
           <Section id="ticket-options" title="Ticket options"
@@ -50,18 +49,7 @@ export default function PlanningGuidePage() {
             </div>
           </Section>
           <Section id="camping-passes" title="Camping and lodging" description="Choose a standard or electric campsite at Soo Pass Ranch, or stay off-site near Detroit Lakes.">
-            <div id="camp-purchase-note">
-              <Note>A campsite, campground access wristband, and concert ticket are separate purchases. Each person entering a campground needs a wristband.</Note>
-            </div>
-            <div className="wf-card-grid two">
-              {[ticketData.camping.standard, ticketData.camping.electric].map((site, index) => (
-                <InfoCard key={site.name} id={'camp-pass-'+index} title={site.name} href={site.href}
-                  label="Buy now" linkStyle="button" headingAction={<WishlistHeart id={'camp-pass-'+index}/>}>
-                  <p className="wf-card-price">{site.price}</p>
-                  <FeatureList items={site.facts} />
-                </InfoCard>
-              ))}
-            </div>
+            <CampsiteCards />
             <div className="wf-actions">
               <a className="wf-inline-link" href="/camping">Compare campgrounds and see arrival details<ArrowUpRight aria-hidden="true" /></a>
               <a className="wf-inline-link" href="/off-site-lodging">Find off-site lodging<ArrowUpRight aria-hidden="true" /></a>

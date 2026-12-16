@@ -226,6 +226,15 @@
     }
   ],
   "camping": {
+    "mapPrices": {
+      "vip": {"standard": 289, "electric30": 695, "electric50": 725},
+      "sallie": {"standard": 137, "electric30": 445, "electric50": 498},
+      "northwoods": {"standard": 137, "electric30": 445},
+      "oatfield": {"standard": 137},
+      "blueox": {"standard": 137, "electric30": 445, "electric50": 498},
+      "viking": {"standard": 137},
+      "accessible": {"standard": 137, "electric30": 445}
+    },
     "standard": {
       "name": "Standard Campsite",
       "price": "$137–$289",

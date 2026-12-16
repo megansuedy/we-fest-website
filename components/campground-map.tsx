@@ -1,8 +1,42 @@
 "use client";
 
 import {useLayoutEffect, useRef, useState} from 'react';
-import {ArrowDown, X} from 'lucide-react';
+import {ArrowDown, ArrowUpRight, X} from 'lucide-react';
 import {campgrounds, officialCampgroundMap} from '@/lib/camping-page';
+import ticketData from '@/lib/ticket-data.json';
+
+const {mapPrices, standard, electric} = ticketData.camping;
+const accessPass = ticketData.addOns.find(addOn => addOn.id === 'camp-access')!;
+const campsiteOptions = [
+  {key: 'standard', name: 'Standard campsite', href: standard.href},
+  {key: 'electric30', name: '30-amp electric campsite', href: electric.href},
+  {key: 'electric50', name: '50-amp electric campsite', href: electric.href},
+] as const;
+
+function CampsitePricing({id, pinned}: {id: string; pinned: boolean}) {
+  const prices: Partial<Record<typeof campsiteOptions[number]['key'], number>> | undefined =
+    mapPrices[id as keyof typeof mapPrices];
+  if (!prices) return null;
+
+  return <>
+    <ul className="wf-camp-map-pricing" aria-label="Campsite prices">
+      {campsiteOptions.map(({key, name, href}) => {
+        const price = prices[key];
+        if (!price) return null;
+        return <li key={key}>
+          {pinned ? <a href={href} target="_blank" rel="noreferrer" aria-label={'Buy ' + name.toLowerCase()}>
+            {name}<ArrowUpRight aria-hidden="true" />
+          </a> : <span>{name}</span>}
+          <strong>${price}</strong>
+        </li>;
+      })}
+    </ul>
+    <p className="wf-camp-map-checkout">Check current prices and availability at Front Gate Tickets.</p>
+    {pinned && <a className="wf-camp-map-pass-link" href={accessPass.href} target="_blank" rel="noreferrer">
+      Buy campground access pass · {accessPass.price} per person<ArrowUpRight aria-hidden="true" />
+    </a>}
+  </>;
+}
 
 const areas: Record<string, {shape: string; x: number; y: number; fill: string}> = {
   vip: {shape: 'M191 238 264 237 325 253 377 278 326 334 232 337 176 303Z', x: 276, y: 283, fill: '#edb7a9'},
@@ -284,6 +318,7 @@ export function CampgroundMap({onCampgroundLink, campgroundPath = '', highlightA
             {camp && <>
               <p>{camp.detail}</p>
               <p className="wf-camp-map-facts">{camp.concerts} <span aria-hidden="true">·</span> {camp.power}</p>
+              <CampsitePricing id={camp.id} pinned={!!selected} />
               {selected && <a className="wf-camp-map-details-link" href={campgroundPath + '#campground-' + camp.id}
                 onClick={() => { dismiss(); onCampgroundLink?.(camp.id); }}>See campground details <ArrowDown aria-hidden="true"/></a>}
             </>}
@@ -296,7 +331,7 @@ export function CampgroundMap({onCampgroundLink, campgroundPath = '', highlightA
             <svg viewBox="-15 -15 30 30" aria-hidden="true"><MapSymbol kind={kind}/></svg>{symbolStyles[kind].label}
           </li>)}
         </ul>
-        <p>Hover over or select a campground or amenity to see its details. Locations are approximate. Restrooms are available in every campground.</p>
+        <p>Hover over a marker for details. Select a campground to see purchase links. Locations are approximate. Restrooms are available in every campground.</p>
         <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>
       </div>
     </div>

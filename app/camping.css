@@ -121,6 +121,29 @@
 .wf-camp-map-popup.is-pinned h4 { margin-right: 44px; }
 .wf-camp-map-facts { color: var(--blue); font-weight: 700; }
 
+.wf-ticket-camp-map { margin-top: 36px; }
+.wf-ticket-camp-map > h3 { margin-bottom: 16px; }
+
+.wf-camp-map-pricing {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--wf-border);
+}
+.wf-camp-map-pricing li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 3px 0;
+  font-size: 16px;
+}
+.wf-camp-map-pricing a { text-decoration: underline; text-underline-offset: 2px; }
+.wf-camp-map-pricing svg { display: inline; width: 12px; height: 12px; margin-left: 4px; }
+.wf-camp-map-pricing strong { color: var(--rust); white-space: nowrap; }
+.wf-seat-popup.wf-camp-map-popup .wf-camp-map-checkout { font-size: 14px !important; }
+.wf-camp-map-pass-link svg { flex-shrink: 0; }
+
 .wf-camp-map-swatch {
   width: 15px;
   height: 15px;
