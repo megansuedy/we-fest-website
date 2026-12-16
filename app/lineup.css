@@ -42,7 +42,9 @@
   font-size: 19px;
   line-height: 1.2;
 }
-.wf-agenda-stage li a { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.wf-agenda-act { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.wf-agenda-portrait { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; object-position: center 28%; }
+.wf-agenda-portrait-placeholder { display: grid; place-items: center; background: #37536514; color: var(--blue); }
 .wf-agenda-stage li a:hover { color: var(--rust); text-decoration: underline; text-underline-offset: 3px; }
 .wf-agenda-stage li svg { width: 16px; height: 16px; flex: none; }
 .wf-agenda-stage li small { display: block; color: var(--blue); margin-top: 4px; }

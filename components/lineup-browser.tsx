@@ -127,10 +127,13 @@ function LineupAgenda({sets, onArtistClick}: {sets: Performance[]; onArtistClick
          const act = actBySlug.get(set.slug)!;
          const {artist} = act;
          return <li key={set.slug}>
-          {artist ? <a href={'/music?artist=' + artist.slug} onClick={event => onArtistClick(event, artist)}>
-           {act.name}<ArrowRight aria-hidden="true"/>
-          </a> : <span>{act.name}</span>}
-          {set.afterHours && <small>After-hours</small>}
+          {artist ? <a className="wf-agenda-act" href={'/music?artist=' + artist.slug} onClick={event => onArtistClick(event, artist)}>
+           <img className="wf-agenda-portrait" src={artist.local_image} alt="" width={44} height={44} loading="lazy" decoding="async"/>
+           <span>{act.name}</span><ArrowRight aria-hidden="true"/>
+          </a> : <div className="wf-agenda-act">
+           <span className="wf-agenda-portrait wf-agenda-portrait-placeholder" aria-hidden="true"><Headphones/></span>
+           <span>{act.name}{set.afterHours && <small>After-hours</small>}</span>
+          </div>}
          </li>;
         })}
        </ul>
