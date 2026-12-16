@@ -35,11 +35,21 @@
       "General Admission +",
       "Ticket Add Ons",
       "Camping Passes",
+      "Campground Map",
       "Camping Add ons",
       "Parking Passes",
       "Accessible Seats",
       "Group Ticket Sales"
     ]
+  },
+  {
+    "slug": "planning-guide",
+    "title": "The Buyers Guide",
+    "parent": "experience",
+    "group": "Experience",
+    "description": "Plan your WE Fest weekend with tickets, camping, parking, activities, and food.",
+    "photo": "library/good-time-guide-hero.webp",
+    "sections": ["Ticket finder", "Ticket options", "Camping and lodging", "Camping add-ons", "Parking passes", "Festival activities", "Food vendors", "Before you go"]
   },
   {
     "slug": "vip-experience",

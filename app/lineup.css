@@ -9,3 +9,50 @@
 #music-tickets .wf-callout { border: 2px solid #141414; }
 
 #music-tickets .wf-callout > div { padding-top: clamp(46px, 5vw, 76px); }
+
+.wf-lineup-view { margin-left: auto !important; }
+.wf-lineup-view button { display: inline-flex; align-items: center; gap: 8px; }
+.wf-lineup-view svg { width: 18px; height: 18px; }
+.wf-lineup-browser #schedule-note a { text-decoration: underline; text-underline-offset: 3px; }
+.wf-lineup-copy > small { display: block; margin-bottom: 4px; }
+.wf-lineup-dj-icon {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--cream);
+}
+.wf-lineup-agenda { display: grid; gap: 30px; }
+.wf-agenda-day {
+  overflow: hidden;
+  border: 1px solid var(--wf-border);
+  border-radius: 14px;
+  background: #fffaf0;
+}
+.wf-agenda-day > h3 { padding: 18px 24px; background: var(--blue); color: var(--cream); }
+.wf-agenda-stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr)); }
+.wf-agenda-stage { padding: 22px 24px; min-width: 0; box-shadow: inset -1px -1px var(--wf-border); }
+.wf-agenda-stage h4 { font-size: 20px; color: var(--blue); margin-bottom: 10px; }
+.wf-agenda-stage ul, .wf-profile-performances { list-style: none; padding: 0; margin: 0; }
+.wf-agenda-stage li {
+  padding-block: 10px;
+  border-top: 1px solid var(--wf-border);
+  font-size: 19px;
+  line-height: 1.2;
+}
+.wf-agenda-act { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 10px; }
+.wf-agenda-portrait { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; object-position: center 28%; }
+.wf-agenda-portrait-placeholder { display: grid; place-items: center; background: #37536514; color: var(--blue); }
+.wf-agenda-stage li a:hover { color: var(--rust); text-decoration: underline; text-underline-offset: 3px; }
+.wf-agenda-stage li svg { width: 16px; height: 16px; flex: none; }
+.wf-agenda-stage li small { display: block; color: var(--blue); margin-top: 4px; }
+.wf-profile-performances { display: grid; gap: 8px; margin-bottom: 10px; }
+.wf-profile-performances li { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 19px; }
+.wf-profile-performances time { font-weight: 700; }
+
+@media (max-width: 760px) {
+  .wf-lineup-view { margin-left: 0 !important; }
+  .wf-agenda-stage-grid { grid-template-columns: minmax(0, 1fr); }
+}

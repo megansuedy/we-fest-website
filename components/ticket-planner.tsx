@@ -4,16 +4,14 @@ import {Ticket,PlusCircle,Tent,CarFront,Map,Users,Route,Bus,Armchair,Footprints,
 import data from '@/lib/ticket-data.json';
 import {Section} from '@/components/inner-ui';
 import {saveTicketWishlist} from '@/components/ticket-wishlist';
-type NavItem={label:string;href:string;Icon:LucideIcon;step?:number};
-const planSteps = [
- { id: 'perfect-fit', label: 'Find your ticket', Icon: Ticket },
- { id: 'addons', label: 'Choose your add-ons', Icon: PlusCircle },
- { id: 'camping-passes', label: 'Choose your campsite', Icon: Tent },
- { id: 'parking', label: 'Pick your parking', Icon: CarFront },
-];
+type NavItem={label:string;href:string;Icon:LucideIcon};
 const ticketLinks: NavItem[] = [
- { label: 'Compare all tickets', href: '#admission', Icon: Ticket },
  { label: 'Seating map', href: '#seating', Icon: Map },
+ { label: 'Compare all tickets', href: '#admission', Icon: Ticket },
+ { label: 'Concert add-ons', href: '#addons', Icon: PlusCircle },
+ { label: 'Campsite tickets', href: '#camping-passes', Icon: Tent },
+ { label: 'Camping add-ons', href: '#camping-addons', Icon: PlusCircle },
+ { label: 'Parking passes', href: '#parking', Icon: CarFront },
  { label: 'Group tickets', href: '#groups', Icon: Users },
 ];
 const travelLinks: NavItem[] = [
@@ -24,23 +22,17 @@ const travelLinks: NavItem[] = [
 ];
 
 export function TicketPlannerLayout({children,travel=false}:{children:ReactNode;travel?:boolean}){
+ const links = travel ? travelLinks : [...ticketLinks, {label:'The Buyers Guide',href:'/planning-guide',Icon:Route}];
  const layout = useRef<HTMLDivElement>(null);
  const sidebar = useRef<HTMLElement>(null);
- const [active,setActive] = useState(travel ? 'directions' : 'perfect-fit');
- const items = planSteps.map(({id,label,Icon},index) => ({
-  label, href: '#' + id, Icon, step: index + 1,
- }));
- const links = travel ? travelLinks : ticketLinks;
+ const [active,setActive] = useState(travel ? 'directions' : 'seating');
 
  useEffect(() => {
   const container = layout.current;
   const nav = sidebar.current;
   if (!container || !nav) return;
 
-  const ids = new Set([
-   ...(travel ? [] : planSteps.map(({id}) => id)),
-   ...(travel ? travelLinks : ticketLinks).map(({href}) => href.slice(1)),
-  ]);
+  const ids = new Set((travel ? travelLinks : ticketLinks).map(({href}) => href.slice(1)));
   const sections = Array.from(container.querySelectorAll<HTMLElement>('.wf-planner-content [id]'))
    .filter(section => ids.has(section.id));
   const phone = matchMedia('(max-width: 760px)');
@@ -89,7 +81,18 @@ export function TicketPlannerLayout({children,travel=false}:{children:ReactNode;
   section.focus({preventScroll:true});
   setActive(section.id);
  }
- return <>{!travel&&<section id="ticket-finder" className="wf-ticket-finder-intro" aria-labelledby="ticket-finder-title"><h2 id="ticket-finder-title">Find what you need for your WE Fest weekend.</h2><p>Use our ticket finder to tell you exactly what you need to purchase for your WE Fest trip.</p></section>}<div ref={layout} className="wf-planner-layout"><aside ref={sidebar} className={travel ? "wf-planner-sidebar wf-travel-sidebar" : "wf-planner-sidebar"}><nav aria-label={travel ? "Map and parking sections" : "Plan your WE Fest weekend"}>{travel ? <h2>Plan your arrival</h2> : <><p className="wf-eyebrow">Make it your weekend</p><h2>Your WE Fest plan.</h2><ol>{items.map(({label,href,Icon,step})=><li key={href}><a href={href} onClick={event=>openSection(event,href)} aria-current={href==='#'+active?'step':undefined}><span className="wf-plan-number">0{step}</span><Icon aria-hidden="true"/><span>{label}</span></a></li>)}</ol></>}<div className="wf-plan-quick-links">{links.map(({label,href,Icon})=><a key={href} href={href} onClick={event=>openSection(event,href)} aria-current={href==='#'+active?'location':undefined}><Icon aria-hidden="true"/>{label}</a>)}</div></nav></aside><div className="wf-planner-content">{children}</div></div></>;
+ return <div ref={layout} className="wf-planner-layout">
+  <aside ref={sidebar} className={travel ? "wf-planner-sidebar wf-travel-sidebar" : "wf-planner-sidebar"}>
+   <nav aria-label={travel ? "Map and parking sections" : "Ticket options"}>
+    <h2>{travel ? 'Plan your arrival' : 'Tickets & seating'}</h2>
+    <div className="wf-plan-quick-links">
+     {links.map(({label,href,Icon})=><a key={href} href={href} onClick={event=>openSection(event,href)}
+       aria-current={href==='#'+active?'location':undefined}><Icon aria-hidden="true"/>{label}</a>)}
+    </div>
+   </nav>
+  </aside>
+  <div className="wf-planner-content">{children}</div>
+ </div>;
 }
 type Choice={value:string;title:string;text:string;Icon?:LucideIcon};
 function Choices({legend,name,value,onChange,options}:{legend:string;name:string;value:string;onChange:(value:string)=>void;options:Choice[]}){return <fieldset className="wf-fit-fieldset"><legend>{legend}</legend><div className="wf-fit-options">{options.map(({value:v,title,text,Icon})=><label key={v} className={value===v?'is-chosen':''}><input type="radio" name={name} value={v} checked={value===v} onChange={()=>onChange(v)}/>{Icon&&<Icon aria-hidden="true"/>}<span><strong>{title}</strong><small>{text}</small></span>{value===v&&<Check className="wf-fit-check" aria-hidden="true"/>}</label>)}</div></fieldset>}
@@ -100,14 +103,14 @@ export function PerfectFestFit(){
  const ticket=data.tickets.find(t=>t.id===admissionId);
  const campsite=camp==='standard'?data.camping.standard:camp==='electric'?data.camping.electric:null;
  const parkingPass=parking==='extra'?data.addOns.find(a=>a.id==='extra-vehicle'):parking==='none'?null:data.parking[Number(parking)];
- const needs:{name:string;price:string;detail:string;href:string}[]=[];
- if(ticket)needs.push({name:ticket.name,price:ticket.price,detail:'Your concert admission',href:'#'+ticket.id});
- if(experience==='standing'&&pit){const a=data.addOns.find(a=>a.id==='pit')!;needs.push({name:a.name,price:a.price,detail:'Add-on, concert admission also required',href:'#addon-pit'})}
- if(campsite){needs.push({name:campsite.name,price:campsite.price,detail:'Campsite purchase, separate from admission',href:'#camp-pass-'+(camp==='standard'?0:1)});const a=data.addOns.find(a=>a.id==='camp-access')!;needs.push({name:a.name,price:a.price,detail:'One wristband per person entering camp',href:'#addon-camp-access'})}
- if(parkingPass)needs.push({name:parkingPass.name,price:parkingPass.price,detail:parking==='extra'?'One pass per extra camper vehicle':'Parking pass, separate from admission',href:parking==='extra'?'#addon-extra-vehicle':'#parking-pass-'+parking});
- const wishlistIds=needs.map(item=>item.href.slice(1));
+ const needs:{name:string;price:string;detail:string;id:string;page?:string}[]=[];
+ if(ticket)needs.push({name:ticket.name,price:ticket.price,detail:'Your concert admission',id:ticket.id,page:'/tickets-passes'});
+ if(experience==='standing'&&pit){const a=data.addOns.find(a=>a.id==='pit')!;needs.push({name:a.name,price:a.price,detail:'Add-on, concert admission also required',id:'addon-pit',page:'/tickets-passes'})}
+ if(campsite){needs.push({name:campsite.name,price:campsite.price,detail:'Campsite purchase, separate from admission',id:'camp-pass-'+(camp==='standard'?0:1)});const a=data.addOns.find(a=>a.id==='camp-access')!;needs.push({name:a.name,price:a.price,detail:'One wristband per person entering camp',id:'addon-camp-access'})}
+ if(parkingPass)needs.push({name:parkingPass.name,price:parkingPass.price,detail:parking==='extra'?'One pass per extra camper vehicle':'Parking pass, separate from admission',id:parking==='extra'?'addon-extra-vehicle':'parking-pass-'+parking});
+ const wishlistIds=needs.map(item=>item.id);
  const selection=wishlistIds.join(',');
- return <Section id="perfect-fit" className="wf-fit-tool"><div className="wf-fit-layout"><div className="wf-fit-questions"><Choices legend="01 / Find your place in the crowd" name="fest-experience" value={experience} onChange={setExperience} options={[{value:'seat',title:'I want a seat',text:'Choose a reserved seat or the VIP experience.',Icon:Armchair},{value:'standing',title:'I’m here to stand & dance',text:'General Admission, with an optional Pit Pass.',Icon:Footprints},{value:'chair',title:'Lawn chair life',text:'Reserve a chair or bring your own.',Icon:Armchair}]}/>{experience==='seat'&&<Choices legend="Your seating preference" name="fest-seat" value={seat} onChange={setSeat} options={[{value:'reserved',title:'Reserved seating',text:'An assigned stadium-style seat.'},{value:'vip',title:'VIP reserved seating',text:'Assigned seating with VIP hospitality.'},{value:'lower-grandstand',title:'Lower grandstand',text:'An assigned seat with full shade.'},{value:'grandstand-deck',title:'Grandstand deck',text:'Shared seating and standing space. Stairs only.'},{value:'accessible-seats',title:'Accessible seating',text:'Explore accessible ticket options.'}]}/>} {experience==='chair'&&<Choices legend="Who’s bringing the chair?" name="fest-chair" value={chair} onChange={setChair} options={[{value:'provided',title:'Have a chair waiting for me',text:'Reserved Lawn Chair, with an assigned spot.'},{value:'own',title:'I’ll bring my own',text:'General Admission lawn-chair area.'}]}/>} {experience==='standing'&&<label className="wf-fit-checkbox"><input type="checkbox" checked={pit} onChange={e=>setPit(e.target.checked)}/><span><strong>Add a Main Stage Pit Pass</strong><small>Standing directly in front of the stage. Requires separate concert admission; contact ticketing for accessible alternatives.</small></span></label>}<Choices legend="02 / Make it a camping weekend?" name="fest-camp" value={camp} onChange={value=>{setCamp(value);if(value==='none'&&parking==='extra')setParking('none')}} options={[{value:'none',title:'No campsite needed',text:'I’m staying elsewhere.'},{value:'standard',title:'Standard campsite',text:'No electrical hookup.',Icon:Tent},{value:'electric',title:'Electric campsite',text:'Electrical access at your purchased site.',Icon:Tent}]}/><Choices legend="03 / Pick your parking" name="fest-parking" value={parking} onChange={setParking} options={[{value:'none',title:'No separate parking pass',text:camp==='none'?'I’m using a ride or shuttle.':'I’m parking within my campsite’s vehicle allowance.'},{value:'0',title:'Premium parking',text:'Walk to the East Gates.',Icon:CarFront},{value:'1',title:'Hilltop parking',text:'Free shuttle to the West Gate.',Icon:Bus},{value:'2',title:'Accessible parking',text:'Disability plate or placard required.',Icon:CarFront},...(camp!=='none'?[{value:'extra',title:'Extra camper vehicle',text:'A separate lot for an extra vehicle. No in-and-out.',Icon:CarFront}]:[])]}/></div><aside className="wf-fit-result" aria-label="Your recommended ticket checklist"><p className="wf-eyebrow">Made for your kind of weekend</p><h3>Your WE Fest fit.</h3>{!needs.length?<p className="wf-fit-start">Choose a ticket, campsite, or parking option to start your checklist.</p>:<><p className="wf-fit-count" role="status">{needs.length} {needs.length===1?'item':'items'} in your weekend plan</p><ul>{needs.map(n=><li key={n.name}><Check aria-hidden="true"/><div><strong>{n.name}</strong><span>{n.price}</span><small>{n.detail}</small><a href={n.href} onClick={()=>window.dispatchEvent(new Event('wf-show-all-tickets'))}>View details</a></div></li>)}</ul><p className="wf-fit-footnote">This is a planning checklist. Admission, campsite, camp access, and parking are separate purchases. Prices, fees, and availability are confirmed at checkout.</p><div className="wf-fit-wishlist-actions">
+ return <Section id="perfect-fit" className="wf-fit-tool" title="Ticket finder"><div className="wf-fit-layout"><div className="wf-fit-questions"><div><Choices legend="01 / Find your place in the crowd" name="fest-experience" value={experience} onChange={setExperience} options={[{value:'seat',title:'I want a seat',text:'Choose a reserved seat or the VIP experience.',Icon:Armchair},{value:'standing',title:'I’m here to stand & dance',text:'General Admission, with an optional Pit Pass.',Icon:Footprints},{value:'chair',title:'Lawn chair life',text:'Reserve a chair or bring your own.',Icon:Armchair}]}/>{experience==='seat'&&<Choices legend="Your seating preference" name="fest-seat" value={seat} onChange={setSeat} options={[{value:'reserved',title:'Reserved seating',text:'An assigned stadium-style seat.'},{value:'vip',title:'VIP reserved seating',text:'Assigned seating with VIP hospitality.'},{value:'lower-grandstand',title:'Lower grandstand',text:'An assigned seat with full shade.'},{value:'grandstand-deck',title:'Grandstand deck',text:'Shared seating and standing space. Stairs only.'},{value:'accessible-seats',title:'Accessible seating',text:'Explore accessible ticket options.'}]}/>} {experience==='chair'&&<Choices legend="Who’s bringing the chair?" name="fest-chair" value={chair} onChange={setChair} options={[{value:'provided',title:'Have a chair waiting for me',text:'Reserved Lawn Chair, with an assigned spot.'},{value:'own',title:'I’ll bring my own',text:'General Admission lawn-chair area.'}]}/>} {experience==='standing'&&<label className="wf-fit-checkbox"><input type="checkbox" checked={pit} onChange={e=>setPit(e.target.checked)}/><span><strong>Add a Main Stage Pit Pass</strong><small>Standing directly in front of the stage. Requires separate concert admission; contact ticketing for accessible alternatives.</small></span></label>}</div><Choices legend="02 / Make it a camping weekend?" name="fest-camp" value={camp} onChange={value=>{setCamp(value);if(value==='none'&&parking==='extra')setParking('none')}} options={[{value:'none',title:'No campsite needed',text:'I’m staying elsewhere.'},{value:'standard',title:'Standard campsite',text:'No electrical hookup.',Icon:Tent},{value:'electric',title:'Electric campsite',text:'Electrical access at your purchased site.',Icon:Tent}]}/><Choices legend="03 / Pick your parking" name="fest-parking" value={parking} onChange={setParking} options={[{value:'none',title:'No separate parking pass',text:camp==='none'?'I’m using a ride or shuttle.':'I’m parking within my campsite’s vehicle allowance.'},{value:'0',title:'Premium parking',text:'Walk to the East Gates.',Icon:CarFront},{value:'1',title:'Hilltop parking',text:'Free shuttle to the West Gate.',Icon:Bus},{value:'2',title:'Accessible parking',text:'Disability plate or placard required.',Icon:CarFront},...(camp!=='none'?[{value:'extra',title:'Extra camper vehicle',text:'A separate lot for an extra vehicle. No in-and-out.',Icon:CarFront}]:[])]}/></div><aside className="wf-fit-result" aria-labelledby="wf-ticket-checklist-title"><h3 id="wf-ticket-checklist-title">The Road to WE Fest</h3>{!needs.length?<p className="wf-fit-start">Choose a ticket, campsite, or parking option to start your checklist.</p>:<><p className="wf-fit-count" role="status">{needs.length} {needs.length===1?'item':'items'} in your weekend plan</p><ul>{needs.map(n=><li key={n.name}><Check aria-hidden="true"/><div><strong>{n.name}</strong><span>{n.price}</span><small>{n.detail}</small><a href={(n.page ?? '')+'#'+n.id}>View details</a></div></li>)}</ul><p className="wf-fit-footnote">This is a planning checklist. Admission, campsite, camp access, and parking are separate purchases. Prices, fees, and availability are confirmed at checkout.</p><div className="wf-fit-wishlist-actions">
    <button type="button" className="wf-fit-wishlist-save" onClick={()=>{
     const saved=saveTicketWishlist(wishlistIds);
     setSaveStatus({selection,message:saved?'Saved to your wishlist.':'Could not save. Check whether cookies are enabled.'});

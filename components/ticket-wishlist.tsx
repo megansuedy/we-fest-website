@@ -2,6 +2,7 @@
 
 import {useState, useSyncExternalStore} from 'react';
 import {ArrowRight, ChevronLeft, Heart} from 'lucide-react';
+import {Tooltip, TooltipContent, TooltipProvider, TooltipTrigger} from '@/components/ui/tooltip';
 import {ticketWishlistItems} from '@/lib/ticket-wishlist';
 
 const cookieName = 'wefest_ticket_wishlist_v1';
@@ -53,15 +54,23 @@ export function WishlistHeart({id}: {id: string}) {
 
   return (
     <span className="wf-wishlist-heart-control">
-      <button type="button" className="wf-wishlist-heart"
-        aria-label={`Wishlist: ${item.name}`} aria-pressed={saved}
-        title={saved ? 'Remove from wishlist' : 'Save to wishlist'}
-        onClick={() => {
-          const wasSaved = wishlistIds(readCookie()).includes(id);
-          setFailed(!(wasSaved ? removeTicketWishlist(id) : saveTicketWishlist([id])));
-        }}>
-        <Heart aria-hidden="true" />
-      </button>
+      <TooltipProvider delayDuration={250}>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <button type="button" className="wf-wishlist-heart"
+              aria-label={`Wishlist: ${item.name}`} aria-pressed={saved}
+              onClick={() => {
+                const wasSaved = wishlistIds(readCookie()).includes(id);
+                setFailed(!(wasSaved ? removeTicketWishlist(id) : saveTicketWishlist([id])));
+              }}>
+              <Heart aria-hidden="true" />
+            </button>
+          </TooltipTrigger>
+          <TooltipContent sideOffset={8} className="text-sm">
+            {saved ? 'Remove from wishlist' : 'Add to wishlist'}
+          </TooltipContent>
+        </Tooltip>
+      </TooltipProvider>
       {failed && <span className="wf-wishlist-heart-error" role="status">Could not update your wishlist. Check whether cookies are enabled.</span>}
     </span>
   );
@@ -88,7 +97,7 @@ export function WishlistContents() {
       <div className="wf-wishlist-empty">
         <h2>Your wishlist is empty</h2>
         <p>Save individual items from Tickets &amp; Passes or save a full plan from the ticket finder.</p>
-        <a className="cta" href="/tickets-passes#perfect-fit">Find my tickets <ArrowRight aria-hidden="true" /></a>
+        <a className="cta" href="/planning-guide#ticket-finder">Find my tickets <ArrowRight aria-hidden="true" /></a>
       </div>
     );
   }
@@ -117,7 +126,7 @@ export function WishlistContents() {
         <h2 id="wishlist-summary-title">Your saved plan</h2>
         <p role="status">{items.length} saved {items.length === 1 ? 'item' : 'items'}</p>
         <p>Saved in this browser. Purchase items through their Front Gate Tickets links. Final prices, fees, and availability are confirmed at checkout.</p>
-        <a href="/tickets-passes#perfect-fit"><ChevronLeft aria-hidden="true" /> Back to the ticket finder</a>
+        <a href="/planning-guide#ticket-finder"><ChevronLeft aria-hidden="true" /> Back to the ticket finder</a>
       </aside>
     </div>
   );

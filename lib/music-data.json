@@ -12,7 +12,6 @@
   ],
   "notes": [
     "Current official listing contains Brooklyn Marie in addition to the first-draft homepage roster.",
-    "Do not infer dates or stages from artist ordering.",
     "Official history currently ends at 2024. No 2025 or 2026 lineups should be fabricated.",
     "Historical spellings and repeat entries are preserved as published by the official source."
   ],
@@ -23,9 +22,6 @@
       "official_url": "https://wefest.com/artists/tim-mcgraw/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Tim-McGraw.jpg",
       "local_image": "/assets/inner/artist-tim-mcgraw.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 114448
     },
     {
@@ -34,9 +30,6 @@
       "official_url": "https://wefest.com/artists/the-red-clay-strays/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-The-Red-Clay-Strays.jpg",
       "local_image": "/assets/inner/artist-the-red-clay-strays.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 212268
     },
     {
@@ -45,9 +38,6 @@
       "official_url": "https://wefest.com/artists/riley-green/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Riley-Green.jpg",
       "local_image": "/assets/inner/artist-riley-green.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 135934
     },
     {
@@ -56,9 +46,6 @@
       "official_url": "https://wefest.com/artists/sam-barber/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Sam-Barber.jpg",
       "local_image": "/assets/inner/artist-sam-barber.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 156759
     },
     {
@@ -67,9 +54,6 @@
       "official_url": "https://wefest.com/artists/russell-dickerson/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Russell-Dickerson-27.jpg",
       "local_image": "/assets/inner/artist-russell-dickerson.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 94663
     },
     {
@@ -78,9 +62,6 @@
       "official_url": "https://wefest.com/artists/dustin-lynch/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Dustin-Lynch.jpg",
       "local_image": "/assets/inner/artist-dustin-lynch.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 113465
     },
     {
@@ -89,9 +70,6 @@
       "official_url": "https://wefest.com/artists/midland/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Midland.jpg",
       "local_image": "/assets/inner/artist-midland.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 158703
     },
     {
@@ -100,9 +78,6 @@
       "official_url": "https://wefest.com/artists/ole-60/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Ole-60.jpg",
       "local_image": "/assets/inner/artist-ole-60.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 181772
     },
     {
@@ -111,9 +86,6 @@
       "official_url": "https://wefest.com/artists/waylon-wyatt/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Waylon-Wyatt.jpg",
       "local_image": "/assets/inner/artist-waylon-wyatt.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 214271
     },
     {
@@ -122,9 +94,6 @@
       "official_url": "https://wefest.com/artists/braxton-keith/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Braxton-Keith.jpg",
       "local_image": "/assets/inner/artist-braxton-keith.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 107199
     },
     {
@@ -133,9 +102,6 @@
       "official_url": "https://wefest.com/artists/george-birge/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-George-Birge.jpg",
       "local_image": "/assets/inner/artist-george-birge.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 116068
     },
     {
@@ -144,9 +110,6 @@
       "official_url": "https://wefest.com/artists/neal-mccoy/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Neal-McCoy-27jpg.jpg",
       "local_image": "/assets/inner/artist-neal-mccoy.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 106941
     },
     {
@@ -155,9 +118,6 @@
       "official_url": "https://wefest.com/artists/tracy-byrd/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Tracy-Byrd.jpg",
       "local_image": "/assets/inner/artist-tracy-byrd.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 126362
     },
     {
@@ -166,9 +126,6 @@
       "official_url": "https://wefest.com/artists/kassi-ashton/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Kassi-Ashton.jpg",
       "local_image": "/assets/inner/artist-kassi-ashton.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 115492
     },
     {
@@ -177,9 +134,6 @@
       "official_url": "https://wefest.com/artists/tyce-delk/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Tyce-Delk.jpg",
       "local_image": "/assets/inner/artist-tyce-delk.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 147868
     },
     {
@@ -188,9 +142,6 @@
       "official_url": "https://wefest.com/artists/sela-campbell/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Sela-Campbell.jpg",
       "local_image": "/assets/inner/artist-sela-campbell.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 118525
     },
     {
@@ -199,9 +150,6 @@
       "official_url": "https://wefest.com/artists/colton-bowlin/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Colton-Bowlin.jpg",
       "local_image": "/assets/inner/artist-colton-bowlin.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 116113
     },
     {
@@ -210,9 +158,6 @@
       "official_url": "https://wefest.com/artists/just-jayne/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Just-Jayne.jpg",
       "local_image": "/assets/inner/artist-just-jayne.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 138517
     },
     {
@@ -221,9 +166,6 @@
       "official_url": "https://wefest.com/artists/landon-wilks/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Landon-Wilks.jpg",
       "local_image": "/assets/inner/artist-landon-wilks.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 190706
     },
     {
@@ -232,9 +174,6 @@
       "official_url": "https://wefest.com/artists/rob-langdon/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Rob-Langdon-27.jpg",
       "local_image": "/assets/inner/artist-rob-langdon.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 172232
     },
     {
@@ -243,9 +182,6 @@
       "official_url": "https://wefest.com/artists/chris-tungseth/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/09/WE-Fest-Artist-Chris-Tungseth.jpg",
       "local_image": "/assets/inner/artist-chris-tungseth.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 88607
     },
     {
@@ -254,9 +190,6 @@
       "official_url": "https://wefest.com/artists/the-mighty-pines/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-The-Mighty-Pines.jpg",
       "local_image": "/assets/inner/artist-the-mighty-pines.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 201488
     },
     {
@@ -265,9 +198,6 @@
       "official_url": "https://wefest.com/artists/slamabama/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Slamabama.jpg",
       "local_image": "/assets/inner/artist-slamabama.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 108947
     },
     {
@@ -276,9 +206,6 @@
       "official_url": "https://wefest.com/artists/van-the-free-candies/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Van-and-the-Free-Candies.jpg",
       "local_image": "/assets/inner/artist-van-the-free-candies.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 166362
     },
     {
@@ -287,9 +214,6 @@
       "official_url": "https://wefest.com/artists/the-woodland-spring/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-The-Woodland-Spring.jpg",
       "local_image": "/assets/inner/artist-the-woodland-spring.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 107693
     },
     {
@@ -298,9 +222,6 @@
       "official_url": "https://wefest.com/artists/jamie-hansen/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Jamie-Hansen.jpg",
       "local_image": "/assets/inner/artist-jamie-hansen.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 124270
     },
     {
@@ -309,9 +230,6 @@
       "official_url": "https://wefest.com/artists/49th-parallel/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-49th-Parallel.jpg",
       "local_image": "/assets/inner/artist-49th-parallel.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 131292
     },
     {
@@ -320,9 +238,6 @@
       "official_url": "https://wefest.com/artists/brady-robertson/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Brady-Robertson.jpg",
       "local_image": "/assets/inner/artist-brady-robertson.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 105845
     },
     {
@@ -331,9 +246,6 @@
       "official_url": "https://wefest.com/artists/elija-osullivan/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Elija-O-Sullivan.jpg",
       "local_image": "/assets/inner/artist-elija-osullivan.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 101287
     },
     {
@@ -342,9 +254,6 @@
       "official_url": "https://wefest.com/artists/brooklyn-marie/",
       "image_url": "https://wefest.com/wp-content/uploads/2026/11/WE-Fest-Artist-Brooklyn-Marie.jpg",
       "local_image": "/assets/inner/artist-brooklyn-marie.jpg",
-      "day": null,
-      "stage": null,
-      "day_stage_note": "The 2027 lineup listing does not assign performance dates, set times, or stages. Do not infer these from lineup order.",
       "downloaded_bytes": 134951
     }
   ],

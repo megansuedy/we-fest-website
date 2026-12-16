@@ -10,14 +10,14 @@ const navigation={
  stay:{Icon:Tent,title:'Stay',href:'/stay',links:[['Camping','/camping'],['Off Site Lodging','/off-site-lodging']]},
  arrival:{Icon:MapPin,title:'Getting There',href:'/map-parking',links:[]},
  music:{Icon:Music2,title:'Music',href:'/music',links:[['Our Lineup','/music'],['Festival History','/festival-history']]},
- experience:{Icon:Sparkles,title:'Experience',href:'/experience',links:[]},
+ experience:{Icon:Sparkles,title:'Experience',href:'/experience',links:[['The Buyers Guide','/planning-guide']]},
  info:{Icon:Info,title:'Festival Info',href:'/festival-info',links:[['General Info','/festival-info'],['Sponsors','/sponsors'],['Work at WEFest','/work-at-wefest'],['Volunteering','/volunteering'],['Accessibility Information','/accessibility-information'],['Press Resources','/press-resources'],['Festival App','/festival-app'],['FAQs','/faqs'],['Wristband Activation','/wristband-activation'],['Contact Us','/contact-us']]},
 };
 const siteNavigation = Object.values({
  ...navigation,
  tickets: {
   ...navigation.tickets,
-  links: [['Find Your Ticket', '/tickets-passes#ticket-finder'], ...navigation.tickets.links],
+  links: [['Find Your Ticket', navigation.tickets.href], ...navigation.tickets.links],
  },
 });
 const footerColumns = [
