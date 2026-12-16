@@ -1,7 +1,7 @@
 import {getOwner} from '@/lib/owner-auth';
 import {getDb, trackerDatabaseConfigured} from '@/db';
 import {pageProgress,pageHistory} from '@/db/schema';
-import {archivedProgress, statuses} from '@/lib/page-tracker';
+import {publishedProgress, statuses} from '@/lib/page-tracker';
 import registry from '@/lib/page-registry.json';
 import {desc,eq} from 'drizzle-orm';
 export const dynamic = 'force-dynamic';
@@ -14,7 +14,7 @@ export async function GET(request: Request) {
  }
 
  try {
-  if (!user && !trackerDatabaseConfigured()) return Response.json(archivedProgress, options);
+  if (!user && !trackerDatabaseConfigured()) return Response.json(publishedProgress, options);
   const db = getDb();
   if (slug) {
    const history = await db.select().from(pageHistory).where(eq(pageHistory.slug, slug))

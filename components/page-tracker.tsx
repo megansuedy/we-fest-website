@@ -17,7 +17,7 @@ function progressError(error: unknown) {
  return error instanceof Error ? error.message : 'Unable to load tracker.';
 }
 export function PageTracker({canEdit}: {canEdit: boolean}){
- const [archiveDate,setArchiveDate]=useState('');
+ const [snapshotDate,setSnapshotDate]=useState('');
  const [view,setView]=useState<'sitemap'|'list'>('sitemap');
  const [rows,setRows]=useState<TrackerRow[]>([]),[loading,setLoading]=useState(true),[error,setError]=useState(''),[query,setQuery]=useState(''),[filter,setFilter]=useState('All pages'),[group,setGroup]=useState('All sections'),[draft,setDraft]=useState<Progress|null>(null),[saving,setSaving]=useState(false),[message,setMessage]=useState(''),[history,setHistory]=useState<Progress[]>([]),[historyLoading,setHistoryLoading]=useState(false),[historyError,setHistoryError]=useState('');
  useEffect(() => {
@@ -26,7 +26,7 @@ export function PageTracker({canEdit}: {canEdit: boolean}){
    .then(({pages, asOf}) => {
     if (!controller.signal.aborted) {
      setRows(pages);
-     setArchiveDate(asOf ?? '');
+     setSnapshotDate(asOf ?? '');
     }
    })
    .catch(error => { if (!controller.signal.aborted) setError(progressError(error)); })
@@ -39,7 +39,7 @@ export function PageTracker({canEdit}: {canEdit: boolean}){
   try {
    const {pages, asOf} = await fetchProgress();
    setRows(pages);
-   setArchiveDate(asOf ?? '');
+   setSnapshotDate(asOf ?? '');
   } catch (error) {
    setError(progressError(error));
   } finally {
@@ -50,7 +50,7 @@ export function PageTracker({canEdit}: {canEdit: boolean}){
  async function save(e:React.FormEvent){e.preventDefault();if(!draft)return;setSaving(true);setMessage('');try{const r=await fetch('/api/page-tracker',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(draft)});const d=await r.json() as {error?:string;pages:Progress[];history:Progress[];page:Progress};if(!r.ok)throw Error(d.error);setRows(prev=>[...prev.filter(p=>p.slug!==d.page.slug),d.page]);setDraft(null);setMessage('Page update saved.')}catch(e){setMessage(e instanceof Error?e.message:'Unable to save.')}finally{setSaving(false)}}
  const pages=registry.map(p=>({...p,...empty(p.slug),...rows.find(r=>r.slug===p.slug)}));
  const visible=pages.filter(p=>(filter==='All pages'||p.status===filter)&&(group==='All sections'||p.group===group)&&`${p.title} ${p.owner} ${p.contentNeeds} ${p.notes}`.toLowerCase().includes(query.toLowerCase()));
- return <><div className="tracker-summary">{['All pages','In progress','Needs content','Approved'].map(s=><button key={s} onClick={()=>setFilter(s)} aria-pressed={filter===s}><strong>{s==='All pages'?pages.length:pages.filter(p=>p.status===s).length}</strong><span>{s}</span></button>)}</div>{archiveDate && <p className="tracker-help">Archived progress from {archiveDate}.</p>}<div className="tracker-view-switch" role="group" aria-label="Tracker view">
+ return <><div className="tracker-summary">{['All pages','In progress','Needs content','Approved'].map(s=><button key={s} onClick={()=>setFilter(s)} aria-pressed={filter===s}><strong>{s==='All pages'?pages.length:pages.filter(p=>p.status===s).length}</strong><span>{s}</span></button>)}</div>{snapshotDate && <p className="tracker-help">Status snapshot from {snapshotDate}.</p>}<div className="tracker-view-switch" role="group" aria-label="Tracker view">
   <button type="button" aria-pressed={view==='sitemap'} onClick={()=>setView('sitemap')}>Site map view</button>
   <button type="button" aria-pressed={view==='list'} onClick={()=>setView('list')}>List view</button>
  </div><div className="tracker-tools"><label>Search pages<input value={query} onChange={e=>setQuery(e.target.value)} placeholder={canEdit ? "Page, owner, or content need" : "Search by page name"} type="search"/></label><label>Status<select value={filter} onChange={e=>setFilter(e.target.value)}>{['All pages',...statuses].map(s=><option key={s}>{s}</option>)}</select></label><label>Section<select value={group} onChange={e=>setGroup(e.target.value)}>{['All sections',...new Set(registry.map(p=>p.group))].map(g=><option key={g}>{g}</option>)}</select></label></div><p role="status" className="tracker-message">{message}</p>{loading?<p>Loading page progress…</p>:error?<div role="alert"><p>{error}</p><button className="tracker-button" onClick={retryLoad}>Try again</button></div>:<><p className="tracker-count">Showing {visible.length} of {pages.length} pages</p>{!visible.length ? <p className="tracker-count">No pages match these filters.</p>

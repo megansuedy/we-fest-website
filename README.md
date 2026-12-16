@@ -34,7 +34,7 @@ Copy `.env.example` to `.env.local` for local owner-tool development. Enter depl
 
 The previous Sites runtime supplied ChatGPT identity headers, D1 and R2 Worker bindings. Native Next.js uses verified Google sessions, Drizzle over libSQL, and S3-compatible R2 requests. Owner-only pages remain gated when credentials are missing. Approval-only photo responses are private and uncached. The export includes the photo registry and source links. R2 objects and D1 rows require access to their original storage.
 
-The public Page Tracker shows page status only. Tracker notes and history require the owner account. Without a tracker database, the public tracker shows the dated status snapshot from the migration export.
+The public Page Tracker shows page status only. Tracker notes and history require the owner account. Without a tracker database, the public tracker shows a dated snapshot of published statuses.
 
 For a fresh tracker database, run `npm run db:setup`. To retain existing status and history, export the two D1 tables with schema and data to a private SQL file. Run `npm run db:setup -- /absolute/path/to/tracker-export.sql` against an empty destination, then compare both reported row counts with the source and spot-check page status and history after signing in. Keep the export outside Git. This is a point-in-time copy. If the Sites tracker is still being edited, schedule a final export with its owner before relying on the replacement.
 

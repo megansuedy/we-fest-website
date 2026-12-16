@@ -4,7 +4,34 @@ export const trackerEditorEmail = 'megan@spotlightmediafargo.com';
 
 export type PublicProgress = Pick<Progress, 'slug' | 'status'>;
 
-export const archivedProgress: {asOf: string; pages: PublicProgress[]} = {
-  asOf: 'November 24, 2026',
-  pages: [{slug: 'home', status: 'Ready for review'}],
+// These are the pages included in this publication. New routes start as Not started.
+const readyForReview = [
+  'home',
+  'tickets-passes',
+  'planning-guide',
+  'vip-experience',
+  'stay',
+  'camping',
+  'off-site-lodging',
+  'map-parking',
+  'music',
+  'festival-history',
+  'experience',
+  'festival-info',
+  'sponsors',
+  'work-at-wefest',
+  'volunteering',
+  'accessibility-information',
+  'press-resources',
+  'festival-app',
+  'faqs',
+  'wristband-activation',
+  'contact-us',
+  'design-system',
+  'privacy-policy',
+];
+
+export const publishedProgress: {asOf: string; pages: PublicProgress[]} = {
+  asOf: 'December 16, 2026',
+  pages: readyForReview.map(slug => ({slug, status: 'Ready for review'})),
 };
