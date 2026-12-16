@@ -34,7 +34,7 @@ export function TicketPlannerLayout({children,travel=false,planning=false}:{chil
  const links = travel ? travelLinks : planning
   ? ticketLinks.filter(link => !planSteps.some(step => '#'+step.id === link.href))
     .map(link => ({...link,href:'/tickets-passes'+link.href}))
-  : [...ticketLinks, {label:'Good Time Guide',href:'/planning-guide',Icon:Route}];
+  : [...ticketLinks, {label:'Good Times Guide',href:'/planning-guide',Icon:Route}];
  const layout = useRef<HTMLDivElement>(null);
  const sidebar = useRef<HTMLElement>(null);
  const [active,setActive] = useState(travel ? 'directions' : planning ? 'perfect-fit' : 'seating');

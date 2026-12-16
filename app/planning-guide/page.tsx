@@ -11,7 +11,7 @@ import festivalInfo from '@/lib/info-data.json';
 import ticketData from '@/lib/ticket-data.json';
 
 export const metadata: Metadata = {
-  title: 'Good Time Guide — WE Fest 2027',
+  title: 'Good Times Guide — WE Fest 2027',
   description: 'Plan your WE Fest weekend with the ticket finder, campground and parking passes, festival activities, and food options.',
 };
 
@@ -27,7 +27,7 @@ export default function PlanningGuidePage() {
     <div className="wf-inner-page">
       <SiteHeader />
       <main id="main">
-        <InnerHero slug="planning-guide" title="Good Time" accent="Guide"
+        <InnerHero slug="planning-guide" title="Good Times" accent="Guide"
           description="Find the right ticket, pick a place to stay, and explore what to do and eat at WE Fest."
           action="Start with the ticket finder" actionHref="#ticket-finder" photoCaption="Your WE Fest weekend"
           artwork={<div className="wf-hero-photo"><FestivalImage photo={festivalPhoto('good-time-guide-hero')} /></div>} />
