@@ -779,3 +779,20 @@
 .wf-planning-ticket-list a { text-decoration: underline; text-underline-offset: 3px; }
 .wf-planning-ticket-list a svg { display: inline-block; width: 16px; height: 16px; margin-left: 8px; }
 .wf-planning-ticket-list strong { white-space: nowrap; }
+
+.wf-guide-options .wf-filter-bar { margin-block: 24px 12px; }
+.wf-guide-options-toggle {
+  min-height: 54px;
+  padding: 8px 16px;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  color: var(--blue);
+  font-size: 18px;
+}
+.wf-guide-options-toggle:hover { background: #37536512; }
+.wf-guide-options .wf-page-search-results ul { max-height: 440px; overflow-y: auto; padding: 3px; }
+.wf-vendor-grid > article[id] { scroll-margin-top: 24px; }
+
+@media (max-width: 760px) {
+  .wf-guide-options .wf-guide-options-toggle { min-height: 44px; }
+}

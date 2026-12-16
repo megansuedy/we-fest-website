@@ -1,4 +1,5 @@
 "use client";
+import {foodVendorId} from '@/lib/food-vendors';
 import {Signup} from '@/components/email-signup';
 import {FestivalImage} from '@/components/festival-image';
 import type photoPlacements from '@/lib/festival-photos.json';
@@ -206,7 +207,7 @@ export function FoodVendors() {
       description="A look at the vendors in the currently published 2026 guide. The 2027 vendor list, menus, locations, and dietary offerings are not confirmed.">
       <SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search by vendor, food, or location…"/>
       <div className="wf-vendor-grid">
-        {vendors.map(vendor => <article key={vendor.name}>
+        {vendors.map(vendor => <article key={vendor.name} id={foodVendorId(vendor.name)}>
           <h3>{vendor.name}</h3>
           <p>{vendor.food}</p>
           <p className="wf-vendor-meta">{vendor.location}{vendor.glutenFree && ' · GF options listed'}</p>
