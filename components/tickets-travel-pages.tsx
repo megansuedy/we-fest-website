@@ -47,9 +47,20 @@ export function TicketsContent(){
    const moved = /^(ticket-finder|perfect-fit|camping-passes|parking|camp-purchase-note|camp-pass-[01]|parking-pass-[0-2]|addon-(camp-access|early-arrival|vip-early-arrival|extra-vehicle))$/;
    if (moved.test(id)) location.replace('/planning-guide' + location.hash);
   }
+  function showAllTickets() {
+   setKind('all');
+   setQuery('');
+   requestAnimationFrame(() => requestAnimationFrame(() => {
+    document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start'});
+   }));
+  }
   openMovedSection();
   window.addEventListener('hashchange', openMovedSection);
-  return () => window.removeEventListener('hashchange', openMovedSection);
+  window.addEventListener('wf-show-all-tickets', showAllTickets);
+  return () => {
+   window.removeEventListener('hashchange', openMovedSection);
+   window.removeEventListener('wf-show-all-tickets', showAllTickets);
+  };
  }, []);
 
  const groups=ticketGroups.filter(group=>kind==='all'||kind===group.key).map(group=>({

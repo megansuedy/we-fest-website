@@ -103,40 +103,23 @@
   overflow: clip;
 }
 
-.wf-camp-map-details {
-  position: sticky;
-  top: calc(var(--header) + 70px);
-  z-index: 2;
-  box-sizing: border-box;
-  block-size: 160px;
+.wf-camp-map-popup {
+  max-height: calc(100% - 20px);
   overflow-y: auto;
-  padding: 14px 24px;
-  background: #fffdf5;
-  border-bottom: 1px solid #37536540;
+  pointer-events: none;
 }
 
-.wf-camp-map-details h4 {
+.wf-camp-map-popup.is-pinned { pointer-events: auto; }
+
+.wf-camp-map-popup h4 {
   display: flex;
   align-items: center;
   gap: 9px;
-  color: var(--ink);
-  font-size: 26px;
-  font-weight: 800;
-  line-height: 1.15;
-  margin: 0 0 6px;
-  padding-right: 44px;
+  margin: 0;
 }
 
-.wf-camp-map-details p {
-  font-size: 18px;
-  line-height: 1.25;
-  margin: 0 0 4px;
-}
-
-.wf-camp-map-details .wf-camp-map-facts {
-  color: var(--blue);
-  font-weight: 700;
-}
+.wf-camp-map-popup.is-pinned h4 { margin-right: 44px; }
+.wf-camp-map-facts { color: var(--blue); font-weight: 700; }
 
 .wf-camp-map-swatch {
   width: 15px;
@@ -146,7 +129,7 @@
   border-radius: 4px;
 }
 
-.wf-camp-map-details h4 svg {
+.wf-camp-map-popup h4 svg {
   width: 30px;
   height: 30px;
   flex: none;
@@ -183,18 +166,6 @@
 
 .wf-camp-map-dismiss:hover { background: #37536514; }
 .wf-camp-map-dismiss svg { width: 21px; height: 21px; }
-
-@media (max-width: 600px) {
-  .wf-camp-map-details {
-    top: calc(var(--header) + 60px);
-    block-size: 232px;
-    padding-inline: 14px;
-  }
-}
-
-@media (max-width: 370px) {
-  .wf-camp-map-details { block-size: 264px; }
-}
 
 .wf-camp-map-foot {
   border-top: 1px solid #37536530;
