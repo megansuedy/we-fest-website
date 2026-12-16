@@ -113,3 +113,43 @@
   .wf-wishlist-item { grid-template-columns: 1fr; }
   .wf-wishlist-item-actions { justify-items: start; }
 }
+
+.wf-info-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.wf-wishlist-heart-control { position: relative; flex: none; }
+.wf-wishlist-heart {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: #fffaf0;
+  color: #9e330a;
+}
+.wf-wishlist-heart svg { width: 20px; height: 20px; }
+.wf-wishlist-heart:hover { background: #fde7d0; }
+.wf-wishlist-heart[aria-pressed="true"] {
+  background: #9e330a;
+  color: #fffaf0;
+  border-color: #9e330a;
+}
+.wf-wishlist-heart[aria-pressed="true"] svg { fill: currentColor; }
+.wf-wishlist-heart-error {
+  position: absolute;
+  z-index: 1;
+  top: calc(100% + 4px);
+  right: 0;
+  width: 170px;
+  padding: 8px;
+  background: #fffaf0;
+  color: var(--ink);
+  border: 1px solid var(--wf-border);
+  border-radius: 6px;
+  font-size: 14px;
+}

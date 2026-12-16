@@ -13,8 +13,7 @@ const placeholderFrames = [
   ...Array.from(wristbandExample, (_, index) => wristbandExample.slice(0, index + 1)),
 ];
 
-function SiteSearchField({demo = false, onNavigate, inputRef}: {
-  demo?: boolean;
+function SiteSearchField({onNavigate, inputRef}: {
   onNavigate: () => void;
   inputRef?: React.Ref<HTMLInputElement>;
 }) {
@@ -35,14 +34,14 @@ function SiteSearchField({demo = false, onNavigate, inputRef}: {
   }, []);
 
   useEffect(() => {
-    if (!demo || focused || query || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (focused || query || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let frame = 0;
     const timer = window.setInterval(() => {
       setExample(placeholderFrames[frame++]);
       if (frame === placeholderFrames.length) window.clearInterval(timer);
     }, 90);
     return () => window.clearInterval(timer);
-  }, [demo, focused, query]);
+  }, [focused, query]);
 
   return (
     <form className="wf-site-search" role="search" aria-label="WE Fest site search" onSubmit={event => {
@@ -56,7 +55,7 @@ function SiteSearchField({demo = false, onNavigate, inputRef}: {
         <label className="sr-only" htmlFor={id}>Search the WE Fest site</label>
         <input id={id} ref={inputRef} type="search" value={query}
           onChange={event => setQuery(event.target.value)} onFocus={() => setFocused(true)}
-          placeholder={demo && !focused && example ? example : 'Search the site…'}
+          placeholder={!focused && example ? example : 'Search the site…'}
           autoComplete="off" />
         <button type="submit" aria-label="Search"><Search aria-hidden="true" /></button>
       </div>
@@ -81,10 +80,6 @@ function SiteSearchField({demo = false, onNavigate, inputRef}: {
       )}
     </form>
   );
-}
-
-export function MenuSiteSearch({onNavigate}: {onNavigate: () => void}) {
-  return <SiteSearchField onNavigate={onNavigate} />;
 }
 
 export function HeaderSiteSearch() {
@@ -115,7 +110,7 @@ export function HeaderSiteSearch() {
         <Search aria-hidden="true" />
       </button>
       <div className="wf-header-search-panel" id={id} hidden={!open}>
-        {open && <SiteSearchField demo onNavigate={() => setOpen(false)} inputRef={input} />}
+        {open && <SiteSearchField onNavigate={() => setOpen(false)} inputRef={input} />}
       </div>
     </div>
   );
