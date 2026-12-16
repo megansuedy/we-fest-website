@@ -47,3 +47,15 @@
  .wf-venue-key{padding:14px 18px}
  .wf-venue-popup{width:min(220px,calc(100% - 24px))}
 }
+
+.wf-ticket-tier-list { font-size: 17px; color: var(--blue); }
+.wf-ticket-tier-list summary { cursor: pointer; }
+.wf-ticket-tier-list ul { display: grid; gap: 3px; list-style: none; padding: 6px 0 0; margin: 0; }
+.wf-ticket-tier-list li { display: flex; align-items: baseline; gap: 8px; padding: 4px 6px; border-radius: 4px; }
+.wf-ticket-tier-list li > span:first-child { flex: 1; }
+.wf-ticket-tier-list li strong { white-space: nowrap; }
+.wf-ticket-tier-list li.is-sold-out, .wf-camp-map-pricing li.is-sold-out { background: #e5e6e4; color: #3e4547; }
+.wf-camp-map-pricing li.is-sold-out strong, .wf-seat-popup .wf-seat-popup-price.is-sold-out { color: #3e4547; }
+.wf-sold-out-tag { display: inline-block; color: #323a3d; background: #d9dcdb; border-radius: 4px; padding: 2px 5px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.wf-seat-popup-price .wf-sold-out-tag { margin-left: 8px; vertical-align: middle; }
+.wf-camp-map .wf-seat-area.is-sold-out image { filter: grayscale(1); }

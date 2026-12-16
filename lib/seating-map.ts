@@ -1,3 +1,5 @@
+import ticketData from '@/lib/ticket-data.json';
+
 export type SeatingVariant='seating'|'vip'|'reserved'|'grandstand-deck'|'lower-grandstand'|'reserved-lawn-chair'|'general-admission'|'ga-plus'|'accessible-seats'|'pit';
 export type SeatingTier={id:string;name:string;detail:string;fill:string;ink:string;pattern?:'lines'|'diagonal'|'dots';ticket:string};
 export const seatingTiers:SeatingTier[]=[
@@ -31,3 +33,6 @@ export const seatingGroups=[
 export const seatingVariants:SeatingVariant[]=['seating','vip','reserved','grandstand-deck','lower-grandstand','reserved-lawn-chair','general-admission','ga-plus','accessible-seats','pit'];
 export const variantSelection=(variant:SeatingVariant)=>variant==='seating'?'all':variant;
 export const seatingMapAssets=new Set(seatingVariants.map(v=>'/assets/inner/map-'+v+'.jpg'));
+
+export const seatingPrices: Readonly<Partial<Record<string, {price: string; name?: string; soldOut?: boolean}>>> =
+ ticketData.seatingPrices;

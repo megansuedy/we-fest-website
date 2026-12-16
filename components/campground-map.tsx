@@ -9,13 +9,17 @@ const {mapPrices, standard, electric} = ticketData.camping;
 const accessPass = ticketData.addOns.find(addOn => addOn.id === 'camp-access')!;
 const campsiteOptions = [
   {key: 'standard', name: 'Standard campsite', href: standard.href},
+  {key: 'electric', name: 'Electric campsite', href: electric.href},
   {key: 'electric30', name: '30-amp electric campsite', href: electric.href},
   {key: 'electric50', name: '50-amp electric campsite', href: electric.href},
 ] as const;
 
+type CampsiteOptionKey = typeof campsiteOptions[number]['key'];
+type CampgroundPrices = Partial<Record<CampsiteOptionKey, number>> & {soldOut?: readonly string[]};
+const campgroundPrices: Readonly<Partial<Record<string, CampgroundPrices>>> = mapPrices;
+
 function CampsitePricing({id, pinned}: {id: string; pinned: boolean}) {
-  const prices: Partial<Record<typeof campsiteOptions[number]['key'], number>> | undefined =
-    mapPrices[id as keyof typeof mapPrices];
+  const prices = campgroundPrices[id];
   if (!prices) return null;
 
   return <>
@@ -23,11 +27,17 @@ function CampsitePricing({id, pinned}: {id: string; pinned: boolean}) {
       {campsiteOptions.map(({key, name, href}) => {
         const price = prices[key];
         if (!price) return null;
-        return <li key={key}>
-          {pinned ? <a href={href} target="_blank" rel="noreferrer" aria-label={'Buy ' + name.toLowerCase()}>
-            {name}<ArrowUpRight aria-hidden="true" />
-          </a> : <span>{name}</span>}
+        const soldOut = prices.soldOut?.includes(key);
+        return <li key={key} className={soldOut ? 'is-sold-out' : undefined}>
+          <span>
+            {pinned && !soldOut
+              ? <a href={href} target="_blank" rel="noreferrer" aria-label={'Buy ' + name.toLowerCase()}>
+                {name}<ArrowUpRight aria-hidden="true" />
+              </a>
+              : name}
+          </span>
           <strong>${price}</strong>
+          {soldOut && <span className="wf-sold-out-tag">Sold out</span>}
         </li>;
       })}
     </ul>
@@ -211,9 +221,11 @@ function CampgroundMarkers(handlers: MapMarkerHandlers) {
   return <>
     {campgrounds.filter(item => item.id !== 'accessible').map(item => {
       const {shape, x, y, fill} = areas[item.id];
+      const prices = campgroundPrices[item.id];
+      const soldOut = !!prices && campsiteOptions.every(({key}) => !prices[key] || prices.soldOut?.includes(key));
       return <g key={item.id}
-        className={'wf-seat-area ' + (selected?.campground && selected.id !== item.id ? 'is-dimmed' : 'is-active')}
-        aria-label={item.name + ' camping'} style={{fill, color: '#172934'}}
+        className={`wf-seat-area ${selected?.campground && selected.id !== item.id ? 'is-dimmed' : 'is-active'}${soldOut ? ' is-sold-out' : ''}`}
+        aria-label={item.name + ' camping' + (soldOut ? ' · Sold out' : '')} style={{fill: soldOut ? '#a6aaab' : fill, color: '#172934'}}
         {...markerEvents({id: item.id, campground: true}, handlers)}>
         <path d={shape} transform="translate(18 18) scale(1 1.095)"/>
         <image href={'/assets/camping/' + item.logo + '.png'} x={x + 18 - 60} y={y * 1.095 + 18 - 45} width="120" height="86"/>

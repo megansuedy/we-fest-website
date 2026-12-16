@@ -4,6 +4,7 @@ import {festivalPhoto} from '@/lib/festival-photos';
 import {useEffect,useState} from "react";
 import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned} from "lucide-react";
 import data from "@/lib/ticket-data.json";
+import {seatingPrices, seatingTiers} from "@/lib/seating-map";
 import {FestivalButton} from "@/components/site-chrome";
 import {FeatureList,InfoCard,MapViewer,Note,SearchField,Section} from "@/components/inner-ui";
 
@@ -30,6 +31,7 @@ const ticketCardLabels: Record<string,string> = {
  'accessible-seats':'Accessible Seating',
 };
 type TicketPageResult={id:string;title:string;category:string;text:string;keywords?:string};
+const ticketPriceNote = 'Prices include the ticket fees listed by Front Gate Tickets. Availability may change. Check Front Gate Tickets for current inventory and any applicable taxes or shipping.';
 const ticketPageIndex:TicketPageResult[]=[
  {id:'main-content',title:'Find your tickets and passes',category:'Page overview',text:'Big-stage moments, a spot for your lawn chair, or the whole VIP experience. Find your ticket to Country Heaven in ’27. August 4–7, 2027, Soo Pass Ranch, Detroit Lakes, Minnesota.'},
  ...data.tickets.map(t=>({id:t.id,title:t.name,category:'Concert tickets',text:[t.price,...t.features,'accessibility' in t?t.accessibility:''].join(' '),keywords:t.id==='general-admission'?'GA':t.id==='ga-plus'?'GA+ GA plus':''})),
@@ -41,9 +43,30 @@ const ticketPageIndex:TicketPageResult[]=[
  {id:'camp-map',title:'Campground map',category:'Maps',text:'Find campsite prices and buy standard and electric campsites at Soo Pass Ranch.',keywords:'camping'},
  {id:'seating',title:'2027 seating map',category:'Maps',text:'Explore the concert bowl: VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas. View full map and seating locations.',keywords:'chart overview stage'},
  {id:'admission',title:'Wednesday kickoff & payment plans',category:'Ticket information',text:'3-day concert tickets include the Wednesday kickoff. Payment plans from $50 down. Four days. Your way. From a lawn chair in the bowl to the full VIP experience, choose how you want to spend your weekend.'},
- {id:'ticket-price-note',title:'Prices, fees & availability',category:'Ticket information',text:'Prices are those listed by WE Fest on November 10, 2026. Ticket tiers and availability can change. The official checkout confirms your final price, fees, and payment-plan terms.'},
+ {id:'ticket-price-note',title:'Prices, fees & availability',category:'Ticket information',text:ticketPriceNote},
  {id:'groups',title:'Group ticket sales',category:'Groups',text:'Buying 10 or more VIP or Reserved seats? Group sales offers personalized seating help and payment-plan options. Ask about group tickets. Bring your people. A whole crew of country fans.'},
 ];
+function TicketTierPrices({ticketId}: {ticketId: string}) {
+ const tiers = seatingTiers
+  .filter(tier => tier.ticket === ticketId)
+  .flatMap(tier => {
+   const price = seatingPrices[tier.id];
+   return price ? [{...price, id: tier.id, name: price.name ?? tier.name}] : [];
+  });
+
+ if (!tiers.length) return null;
+ return <details className="wf-ticket-tier-list">
+  <summary>Prices by seating tier</summary>
+  <ul>
+   {tiers.map(tier => <li key={tier.id} className={tier.soldOut ? 'is-sold-out' : undefined}>
+    <span>{tier.name}</span>
+    <strong>{tier.price}</strong>
+    {tier.soldOut && <span className="wf-sold-out-tag">Sold out</span>}
+   </li>)}
+  </ul>
+ </details>;
+}
+
 const normalizeTicketSearch=(value:string)=>value.toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 export function TicketsContent(){
  const [query,setQuery]=useState(''),[kind,setKind]=useState('all'),[sort,setSort]=useState('featured');
@@ -81,10 +104,10 @@ export function TicketsContent(){
  <div className="wf-ticket-groups">{groups.map(group=>(
   <section key={group.key} className={`wf-ticket-group wf-ticket-category-${group.key}`} aria-labelledby={`ticket-group-${group.key}`}>
    <h3 id={`ticket-group-${group.key}`}>{group.label}</h3>
-   <div className="wf-ticket-grid">{group.tickets.map(t=><article className={`wf-ticket-card ${t.id==='ga-plus'?'wf-ticket-featured':''}`} key={t.id} id={t.id}><div className="wf-ticket-top"><span>{ticketCardLabels[t.id]}</span><WishlistHeart id={t.id}/></div><h4 className="wf-ticket-card-title">{t.name.replace('3-Day ','')}</h4><p className="wf-ticket-price">{t.price}<small>3-day ticket · USD</small></p><FeatureList items={t.features}/>{'accessibility' in t?<p className="wf-small-note">{t.accessibility}</p>:null}<div className="wf-ticket-bottom"><FestivalButton href={t.href}>Buy now</FestivalButton>{t.id==='vip'?<a href="/vip-experience" className="wf-inline-link">Explore VIP<ArrowUpRight/></a>:null}</div><details className="wf-ticket-map"><summary>View seating location</summary><MapViewer src={mapPath(t.id)} title={t.name+' seating map'} compact/></details></article>)}</div>
+   <div className="wf-ticket-grid">{group.tickets.map(t=><article className={`wf-ticket-card ${t.id==='ga-plus'?'wf-ticket-featured':''}`} key={t.id} id={t.id}><div className="wf-ticket-top"><span>{ticketCardLabels[t.id]}</span><WishlistHeart id={t.id}/></div><h4 className="wf-ticket-card-title">{t.name.replace('3-Day ','')}</h4><p className="wf-ticket-price">{t.price}<small>3-day ticket · USD</small></p><TicketTierPrices ticketId={t.id}/><FeatureList items={t.features}/>{'accessibility' in t?<p className="wf-small-note">{t.accessibility}</p>:null}<div className="wf-ticket-bottom"><FestivalButton href={t.href}>Buy now</FestivalButton>{t.id==='vip'?<a href="/vip-experience" className="wf-inline-link">Explore VIP<ArrowUpRight/></a>:null}</div><details className="wf-ticket-map"><summary>View seating location</summary><MapViewer src={mapPath(t.id)} title={t.name+' seating map'} compact/></details></article>)}</div>
   </section>
  ))}</div>
- {!ticketCount&&<div className="wf-empty"><p>No ticket types match that search.</p><button onClick={()=>{setQuery('');setKind('all')}}>Reset filters</button></div>}<div id="ticket-price-note"><Note>Prices are those listed by WE Fest on November 10, 2026. Ticket tiers and availability can change. The official checkout confirms your final price, fees, and payment-plan terms.</Note></div></Section><section id="seating" className="wf-ticket-seating-overview"><MapViewer src={mapPath('seating')} title="2027 seating overview" description="VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas." minimal/></section><Section id="addons" className="wf-ticket-addons" title="Concert add-ons"><TicketAddOnCards camping={false}/></Section><Section id="camping-passes" title="Campsite tickets" description="Choose a standard or electric campsite at Soo Pass Ranch.">
+ {!ticketCount&&<div className="wf-empty"><p>No ticket types match that search.</p><button onClick={()=>{setQuery('');setKind('all')}}>Reset filters</button></div>}<div id="ticket-price-note"><Note>{ticketPriceNote}</Note></div></Section><section id="seating" className="wf-ticket-seating-overview"><MapViewer src={mapPath('seating')} title="2027 seating overview" description="VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas." minimal/></section><Section id="addons" className="wf-ticket-addons" title="Concert add-ons"><TicketAddOnCards camping={false}/></Section><Section id="camping-passes" title="Campsite tickets" description="Choose a standard or electric campsite at Soo Pass Ranch.">
    <CampsiteCards />
    <div id="camp-map" className="wf-ticket-camp-map">
     <h3>Campground map</h3>

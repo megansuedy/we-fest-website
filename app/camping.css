@@ -132,12 +132,12 @@
 }
 .wf-camp-map-pricing li {
   display: flex;
-  justify-content: space-between;
   align-items: baseline;
-  gap: 8px;
-  padding: 3px 0;
+  gap: 5px;
+  padding: 3px 4px;
   font-size: 16px;
 }
+.wf-camp-map-pricing li > span:first-child { flex: 1; }
 .wf-camp-map-pricing a { text-decoration: underline; text-underline-offset: 2px; }
 .wf-camp-map-pricing svg { display: inline; width: 12px; height: 12px; margin-left: 4px; }
 .wf-camp-map-pricing strong { color: var(--rust); white-space: nowrap; }
