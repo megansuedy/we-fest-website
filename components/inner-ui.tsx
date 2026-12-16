@@ -14,7 +14,6 @@ type InnerHeroProps = {
   title: string;
   accent: string;
   description: string;
-  kicker?: string;
   action?: string;
   actionHref?: string;
   secondaryHref?: string;
@@ -25,7 +24,7 @@ type InnerHeroProps = {
 };
 
 export function InnerHero({
-  slug, title, accent, description, kicker, action, actionHref, secondaryHref,
+  slug, title, accent, description, action, actionHref, secondaryHref,
   secondaryLabel, sponsorLogo, artwork, photoCaption,
 }: InnerHeroProps) {
   const page = registry.find(item => item.slug === slug);
@@ -42,7 +41,6 @@ export function InnerHero({
         <div className="wf-hero-grid">
           <div className="wf-hero-copy">
             {sponsorLogo && <FestivalImage className="wf-hero-sponsor-logo" photo={sponsorLogo} />}
-            {kicker && <p className="wf-eyebrow">{kicker}</p>}
             <h1>{title}{" "}<em>{accent}</em></h1>
             <p className="wf-hero-description">{description}</p>
             <div className="wf-actions">

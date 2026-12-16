@@ -17,7 +17,7 @@ const siteNavigation = Object.values({
  ...navigation,
  tickets: {
   ...navigation.tickets,
-  links: [['Find Your Ticket', '/planning-guide#ticket-finder'], ...navigation.tickets.links],
+  links: [['Find Your Ticket', navigation.tickets.href], ...navigation.tickets.links],
  },
 });
 const footerColumns = [

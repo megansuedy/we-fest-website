@@ -27,7 +27,7 @@ export default function PlanningGuidePage() {
     <div className="wf-inner-page">
       <SiteHeader />
       <main id="main">
-        <InnerHero slug="planning-guide" title="Good Time" accent="Guide" kicker="Find what you need for WE Fest"
+        <InnerHero slug="planning-guide" title="Good Time" accent="Guide"
           description="Find the right ticket, pick a place to stay, and explore what to do and eat at WE Fest."
           action="Start with the ticket finder" actionHref="#ticket-finder" photoCaption="Your WE Fest weekend"
           artwork={<div className="wf-hero-photo"><FestivalImage photo={festivalPhoto('good-time-guide-hero')} /></div>} />
