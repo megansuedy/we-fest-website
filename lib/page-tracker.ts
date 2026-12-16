@@ -8,7 +8,6 @@ export type PublicProgress = Pick<Progress, 'slug' | 'status'>;
 const readyForReview = [
   'home',
   'tickets-passes',
-  'planning-guide',
   'vip-experience',
   'stay',
   'camping',
@@ -33,5 +32,8 @@ const readyForReview = [
 
 export const publishedProgress: {asOf: string; pages: PublicProgress[]} = {
   asOf: 'December 16, 2026',
-  pages: readyForReview.map(slug => ({slug, status: 'Ready for review'})),
+  pages: [
+    ...readyForReview.map(slug => ({slug, status: 'Ready for review'})),
+    {slug: 'planning-guide', status: 'In progress'},
+  ],
 };

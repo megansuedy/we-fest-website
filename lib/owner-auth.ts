@@ -25,6 +25,6 @@ export async function getOwner() {
   return { displayName: session.user.name || trackerEditorEmail };
 }
 
-export function ownerSignInPath(returnTo: '/page-tracker' | '/media-library') {
+export function ownerSignInPath(returnTo: '/media-library') {
   return '/api/auth/signin?callbackUrl=' + encodeURIComponent(returnTo);
 }
