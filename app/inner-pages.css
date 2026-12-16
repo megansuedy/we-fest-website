@@ -66,7 +66,18 @@
 .wf-ticket-category-premium{--ticket-color:#a83919}
 .wf-ticket-category-ga{--ticket-color:#356443}
 .wf-ticket-category-accessible{--ticket-color:#665277}
-.wf-ticket-card .wf-ticket-top{margin:calc(-1 * var(--ticket-inset)) calc(-1 * var(--ticket-inset)) 24px;padding:17px var(--ticket-inset);min-height:54px;background:var(--ticket-color);color:var(--cream);font-size:13px;font-weight:800;letter-spacing:.1em;gap:14px}
+.wf-ticket-card .wf-ticket-top {
+  margin: calc(-1 * var(--ticket-inset)) calc(-1 * var(--ticket-inset)) 24px;
+  padding: 8px var(--ticket-inset);
+  min-height: 54px;
+  background: var(--ticket-color);
+  color: var(--cream);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  gap: 14px;
+}
 .wf-ticket-top svg{flex-shrink:0;width:21px;height:21px}
 .wf-ticket-featured{box-shadow:none}
 .wf-planner-content .wf-ticket-card{--ticket-inset:24px}
