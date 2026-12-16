@@ -35,10 +35,14 @@ const ticketPriceNote = 'Prices include the ticket fees listed by Front Gate Tic
 const ticketPageIndex:TicketPageResult[]=[
  {id:'main-content',title:'Find your tickets and passes',category:'Page overview',text:'Big-stage moments, a spot for your lawn chair, or the whole VIP experience. Find your ticket to Country Heaven in ’27. August 4–7, 2027, Soo Pass Ranch, Detroit Lakes, Minnesota.'},
  ...data.tickets.map(t=>({id:t.id,title:t.name,category:'Concert tickets',text:[t.price,...t.features,'accessibility' in t?t.accessibility:''].join(' '),keywords:t.id==='general-admission'?'GA':t.id==='ga-plus'?'GA+ GA plus':''})),
- ...data.addOns.filter(a=>a.id==='pit').map(a=>({id:'addon-'+a.id,title:a.name,category:'Add-ons',text:[a.price,...('facts' in a?a.facts??[]:['Early arrival for VIP campers. Select your arrival option at checkout.'])].join(' ')})),
+ ...data.addOns.map(a=>({id:'addon-'+a.id,title:a.name,category:'Add-ons',text:[a.price,...('facts' in a?a.facts??[]:['Early arrival for VIP campers. Select your arrival option at checkout.'])].join(' ')})),
  ...[data.camping.standard, data.camping.electric].map((site, index) => ({
   id:'camp-pass-'+index, title:site.name, category:'Campsite tickets',
   text:[site.price, ...site.campgrounds, ...site.facts].join(' · '),
+ })),
+ ...data.parking.map((pass, index) => ({
+  id: 'parking-pass-'+index, title: pass.name, category: 'Parking passes',
+  text: [pass.price, pass.location, ...pass.facts].join(' · '),
  })),
  {id:'camp-map',title:'Campground map',category:'Maps',text:'Find campsite prices and buy standard and electric campsites at Soo Pass Ranch.',keywords:'camping'},
  {id:'seating',title:'2027 seating map',category:'Maps',text:'Explore the concert bowl: VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas. View full map and seating locations.',keywords:'chart overview stage'},
@@ -73,7 +77,7 @@ export function TicketsContent(){
  useEffect(() => {
   function openMovedSection() {
    const id = location.hash.slice(1);
-   const moved = /^(ticket-finder|perfect-fit|parking|parking-pass-[0-2]|addon-(camp-access|early-arrival|vip-early-arrival|extra-vehicle))$/;
+   const moved = /^(ticket-finder|perfect-fit)$/;
    if (moved.test(id)) location.replace('/planning-guide' + location.hash);
   }
   function showAllTickets() {
@@ -100,7 +104,7 @@ export function TicketsContent(){
  const ticketCount=groups.reduce((count,group)=>count+group.tickets.length,0);
  const terms=normalizeTicketSearch(query).split(' ').filter(Boolean);const matches=terms.length?ticketPageIndex.filter(entry=>{const text=normalizeTicketSearch([entry.title,entry.category,entry.text,entry.keywords??''].join(' '));return terms.every(term=>text.split(' ').some(word=>word.startsWith(term)))}):[];
  const visitSearchResult=(event:React.MouseEvent<HTMLAnchorElement>,id:string)=>{event.preventDefault();setKind('all');setQuery('');requestAnimationFrame(()=>requestAnimationFrame(()=>{const el=document.getElementById(id);if(el){history.pushState(null,'','#'+id);el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}}));};
- return <TicketPlannerLayout><Section id="admission" kicker="Four days. Your way." title="Compare ticket and pass options" description="From a lawn chair in the bowl to the full VIP experience, choose how you want to spend your weekend."><div className="wf-ticket-facts"><span><CalendarDays/>3-day concert tickets</span><span><Check/>Wednesday kickoff included</span><span><Ticket/>Payment plans from $50 down</span></div><div className="wf-filter-bar"><SearchField label="Search this page" value={query} onChange={setQuery} placeholder="Search tickets, seating, campsites, or add-ons…"/><label>Ticket type<select value={kind} onChange={e=>setKind(e.target.value)}><option value="all">All tickets</option>{ticketGroups.map(group=><option key={group.key} value={group.key}>{group.key==='ga'?'GA (General Admission)':group.label}</option>)}</select></label><label>Sort by<select value={sort} onChange={e=>setSort(e.target.value)}><option value="featured">Featured</option><option value="price">Category price: low to high</option></select></label></div>{query.trim()?<div className="wf-page-search-results" aria-label="Page search results"><div className="wf-search-results-heading"><p role="status">{matches.length} {matches.length===1?'result':'results'} on this page for “{query}”</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>{matches.length?<ul>{matches.map(result=><li key={result.id}><a href={'#'+result.id} onClick={event=>visitSearchResult(event,result.id)}><span>{result.category}</span><h3>{result.title}</h3><p>{result.text}</p><ArrowUpRight aria-hidden="true"/></a></li>)}</ul>:<p>No matches on this page. Try “reserved,” “payment plan,” or “VIP.”</p>}</div>:null}<p className="wf-results" role="status">{ticketCount} ticket {ticketCount===1?'option':'options'}</p>
+ return <TicketPlannerLayout><Section id="admission" kicker="Four days. Your way." title="Compare ticket and pass options" description="From a lawn chair in the bowl to the full VIP experience, choose how you want to spend your weekend."><div className="wf-ticket-facts"><span><CalendarDays/>3-day concert tickets</span><span><Check/>Wednesday kickoff included</span><span><Ticket/>Payment plans from $50 down</span></div><div className="wf-filter-bar"><SearchField label="Search this page" value={query} onChange={setQuery} placeholder="Search tickets, campsites, add-ons, or parking…"/><label>Ticket type<select value={kind} onChange={e=>setKind(e.target.value)}><option value="all">All tickets</option>{ticketGroups.map(group=><option key={group.key} value={group.key}>{group.key==='ga'?'GA (General Admission)':group.label}</option>)}</select></label><label>Sort by<select value={sort} onChange={e=>setSort(e.target.value)}><option value="featured">Featured</option><option value="price">Category price: low to high</option></select></label></div>{query.trim()?<div className="wf-page-search-results" aria-label="Page search results"><div className="wf-search-results-heading"><p role="status">{matches.length} {matches.length===1?'result':'results'} on this page for “{query}”</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>{matches.length?<ul>{matches.map(result=><li key={result.id}><a href={'#'+result.id} onClick={event=>visitSearchResult(event,result.id)}><span>{result.category}</span><h3>{result.title}</h3><p>{result.text}</p><ArrowUpRight aria-hidden="true"/></a></li>)}</ul>:<p>No matches on this page. Try “reserved,” “payment plan,” or “VIP.”</p>}</div>:null}<p className="wf-results" role="status">{ticketCount} ticket {ticketCount===1?'option':'options'}</p>
  <div className="wf-ticket-groups">{groups.map(group=>(
   <section key={group.key} className={`wf-ticket-group wf-ticket-category-${group.key}`} aria-labelledby={`ticket-group-${group.key}`}>
    <h3 id={`ticket-group-${group.key}`}>{group.label}</h3>
@@ -113,7 +117,14 @@ export function TicketsContent(){
     <h3>Campground map</h3>
     <CampgroundMap campgroundPath="/camping" />
    </div>
-  </Section><Section id="groups" tone="blue"><div className="wf-split"><div><p className="wf-eyebrow">Bring your people</p><h2>A whole crew of country fans.</h2><p>Buying 10 or more VIP or Reserved seats? Group sales offers personalized seating help and payment-plan options.</p><FestivalButton href="/contact-us?topic=Tickets">Ask about group tickets</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('tickets-group')} loading="lazy"/></div></Section></TicketPlannerLayout>;
+  </Section>
+  <Section id="camping-addons" className="wf-ticket-addons" title="Camping add-ons">
+   <TicketAddOnCards camping />
+  </Section>
+  <Section id="parking" title="Parking passes">
+   <ParkingCards purchaseButtons wishlistHearts />
+  </Section>
+  <Section id="groups" tone="blue"><div className="wf-split"><div><p className="wf-eyebrow">Bring your people</p><h2>A whole crew of country fans.</h2><p>Buying 10 or more VIP or Reserved seats? Group sales offers personalized seating help and payment-plan options.</p><FestivalButton href="/contact-us?topic=Tickets">Ask about group tickets</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('tickets-group')} loading="lazy"/></div></Section></TicketPlannerLayout>;
 }
 export function CampsiteCards() {
  return <>
@@ -135,7 +146,7 @@ export function CampsiteCards() {
 export function TicketAddOnCards({camping}: {camping: boolean}) {
  return (
   <div className="wf-card-grid three">
-   {data.addOns.filter(addOn => camping ? addOn.id !== 'pit' : addOn.id === 'pit').map(addOn => (
+   {data.addOns.filter(addOn => camping !== addOn.id.startsWith('pit')).map(addOn => (
     <InfoCard key={addOn.id} id={'addon-'+addOn.id} title={addOn.name} href={addOn.href}
       label="Buy now" linkStyle="button" headingAction={<WishlistHeart id={'addon-'+addOn.id}/>}>
      <p className="wf-card-price">{addOn.price}</p>
@@ -146,7 +157,7 @@ export function TicketAddOnCards({camping}: {camping: boolean}) {
  );
 }
 
-export function ParkingCards({purchaseButtons=false,wishlistHearts=false}:{purchaseButtons?:boolean;wishlistHearts?:boolean}){return <div className="wf-card-grid three">{data.parking.map((p,i)=><InfoCard id={'parking-pass-'+i} key={p.name} title={p.name} href={p.href} label="Buy now" linkStyle={purchaseButtons?"button":"inline"} headingAction={wishlistHearts?<WishlistHeart id={'parking-pass-'+i}/>:undefined}><p className="wf-card-price">{p.price}<small>3-day pass</small></p><p>{p.location}</p><FeatureList items={p.facts}/></InfoCard>)}</div>}
+export function ParkingCards({purchaseButtons=false,wishlistHearts=false}:{purchaseButtons?:boolean;wishlistHearts?:boolean}){return <div className="wf-card-grid three">{data.parking.map((p,i)=><InfoCard id={'parking-pass-'+i} key={p.name} title={p.name} href={p.href} label="Buy now" linkStyle={purchaseButtons?"button":"inline"} headingAction={wishlistHearts?<WishlistHeart id={'parking-pass-'+i}/>:undefined}><p className="wf-card-price">{p.price}<small>{p.duration ?? '3-day pass'}</small></p><p>{p.location}</p><FeatureList items={p.facts}/></InfoCard>)}</div>}
 const stayOptions = [
   {
     id: "standard",

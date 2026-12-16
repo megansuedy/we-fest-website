@@ -17,7 +17,10 @@ const planSteps = [
 const ticketLinks: NavItem[] = [
  { label: 'Compare all tickets', href: '#admission', Icon: Ticket },
  { label: 'Seating map', href: '#seating', Icon: Map },
+ { label: 'Concert add-ons', href: '#addons', Icon: PlusCircle },
  { label: 'Campsite tickets', href: '#camping-passes', Icon: Tent },
+ { label: 'Camping add-ons', href: '#camping-addons', Icon: PlusCircle },
+ { label: 'Parking passes', href: '#parking', Icon: CarFront },
  { label: 'Group tickets', href: '#groups', Icon: Users },
 ];
 const travelLinks: NavItem[] = [
@@ -29,7 +32,8 @@ const travelLinks: NavItem[] = [
 
 export function TicketPlannerLayout({children,travel=false,planning=false}:{children:ReactNode;travel?:boolean;planning?:boolean}){
  const links = travel ? travelLinks : planning
-  ? ticketLinks.map(link => ({...link,href:'/tickets-passes'+link.href}))
+  ? ticketLinks.filter(link => !planSteps.some(step => '#'+step.id === link.href))
+    .map(link => ({...link,href:'/tickets-passes'+link.href}))
   : [...ticketLinks, {label:'Good Time Guide',href:'/planning-guide',Icon:Route}];
  const layout = useRef<HTMLDivElement>(null);
  const sidebar = useRef<HTMLElement>(null);

@@ -212,8 +212,14 @@ button,.cta,.plan-card{border-radius:6px!important}
 .film-corner-controls button:disabled{cursor:default;opacity:.7;transform:none}
 .film-corner-controls svg{width:18px;height:18px}
 .main-footer {
-  --footer-grain-tint: color-mix(in srgb, var(--blue) 44%, transparent);
-  background-image: linear-gradient(var(--footer-grain-tint), var(--footer-grain-tint)), url('/assets/texture.webp');
+  --chrome-grain-tint: color-mix(in srgb, var(--blue) 44%, transparent);
+}
+.site-header {
+  --chrome-grain-tint: color-mix(in srgb, var(--blue) 83%, transparent);
+}
+.main-footer,
+.site-header {
+  background-image: linear-gradient(var(--chrome-grain-tint), var(--chrome-grain-tint)), url('/assets/texture.webp');
   background-position: center;
   background-size: auto, 1050px auto;
   background-blend-mode: normal, multiply;

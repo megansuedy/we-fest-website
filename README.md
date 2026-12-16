@@ -27,12 +27,14 @@ Copy `.env.example` to `.env.local` for local owner-tool development. Enter depl
 
 | Feature | Configuration |
 | --- | --- |
-| Owner sign-in for `/page-tracker` and `/media-library` | Set `AUTH_SECRET` to a freshly generated random secret and supply `AUTH_GOOGLE_ID` and `AUTH_GOOGLE_SECRET` from a Google OAuth web client. Register the exact `/api/auth/callback/google` URL for each stable review or production origin and `http://localhost:3000/api/auth/callback/google` for development. The approved account must match the owner email in `lib/page-tracker.ts` and have a Google-verified email. |
+| Tracker editing and Media Library sign-in | Set `AUTH_SECRET` to a freshly generated random secret and supply `AUTH_GOOGLE_ID` and `AUTH_GOOGLE_SECRET` from a Google OAuth web client. Register the exact `/api/auth/callback/google` URL for each stable review or production origin and `http://localhost:3000/api/auth/callback/google` for development. The approved account must match the owner email in `lib/page-tracker.ts` and have a Google-verified email. |
 | Tracker progress and history | Set `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` to a Turso/libSQL database. Use a dedicated database for this app. A local development SQLite file can use `TURSO_DATABASE_URL=file:./tracker.db`. |
 | Photo media library | Set `R2_ENDPOINT` to the bucket’s S3 API endpoint, `R2_BUCKET` to the bucket name, and `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY` to bucket-scoped credentials. The app uses the existing `photos/<id>/web.webp` and `photos/<id>/thumb.webp` keys. Keep the bucket private. If the Sites-managed bucket does not expose S3 access, copy both variants into an accessible private bucket using the same keys. |
 | Photo import | Set `MEDIA_IMPORT_KEY` to a generated secret and allow writes on the target bucket credentials. PUT to `/api/media-library/import?id=<file-id>&variant=web\|thumb` with a Bearer token and a registered WebP body up to 4 MB. |
 
 The previous Sites runtime supplied ChatGPT identity headers, D1 and R2 Worker bindings. Native Next.js uses verified Google sessions, Drizzle over libSQL, and S3-compatible R2 requests. Owner-only pages remain gated when credentials are missing. Approval-only photo responses are private and uncached. The export includes the photo registry and source links. R2 objects and D1 rows require access to their original storage.
+
+The public Page Tracker shows page status only. Tracker notes and history require the owner account. Without a tracker database, the public tracker shows the dated status snapshot from the migration export.
 
 For a fresh tracker database, run `npm run db:setup`. To retain existing status and history, export the two D1 tables with schema and data to a private SQL file. Run `npm run db:setup -- /absolute/path/to/tracker-export.sql` against an empty destination, then compare both reported row counts with the source and spot-check page status and history after signing in. Keep the export outside Git. This is a point-in-time copy. If the Sites tracker is still being edited, schedule a final export with its owner before relying on the replacement.
 

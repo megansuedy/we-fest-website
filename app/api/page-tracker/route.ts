@@ -1,17 +1,34 @@
 import {getOwner} from '@/lib/owner-auth';
-import {getDb} from '@/db';
+import {getDb, trackerDatabaseConfigured} from '@/db';
 import {pageProgress,pageHistory} from '@/db/schema';
-import {statuses} from '@/lib/page-tracker';
+import {archivedProgress, statuses} from '@/lib/page-tracker';
 import registry from '@/lib/page-registry.json';
 import {desc,eq} from 'drizzle-orm';
 export const dynamic = 'force-dynamic';
-export async function GET(request:Request){
- const user=await getOwner();
- if(!user)return Response.json({error:'Sign in with the site owner account to view the tracker.'},{status:403});
- try{const db=getDb(); const slug=new URL(request.url).searchParams.get('slug');
- if(slug)return Response.json({history:await db.select().from(pageHistory).where(eq(pageHistory.slug,slug)).orderBy(desc(pageHistory.id)).limit(50)},{headers:{'Cache-Control':'no-store'}});
- return Response.json({pages:await db.select().from(pageProgress)},{headers:{'Cache-Control':'no-store'}});
- }catch{return Response.json({error:'Unable to load the tracker. Please try again.'},{status:500})}
+export async function GET(request: Request) {
+ const user = await getOwner();
+ const slug = new URL(request.url).searchParams.get('slug');
+ const options = {headers: {'Cache-Control': 'private, no-store'}};
+ if (slug && !user) {
+  return Response.json({error: 'Only the site owner can view update history.'}, {...options, status: 403});
+ }
+
+ try {
+  if (!user && !trackerDatabaseConfigured()) return Response.json(archivedProgress, options);
+  const db = getDb();
+  if (slug) {
+   const history = await db.select().from(pageHistory).where(eq(pageHistory.slug, slug))
+    .orderBy(desc(pageHistory.id)).limit(50);
+   return Response.json({history}, options);
+  }
+
+  const pages = user
+   ? await db.select().from(pageProgress)
+   : await db.select({slug: pageProgress.slug, status: pageProgress.status}).from(pageProgress);
+  return Response.json({pages}, options);
+ } catch {
+  return Response.json({error: 'Unable to load the tracker. Please try again.'}, {...options, status: 500});
+ }
 }
 export async function POST(request:Request){
  const user=await getOwner();

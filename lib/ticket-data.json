@@ -178,11 +178,21 @@
       "href": "https://wefest.frontgatetickets.com/event/r5mmuyxos5ddy257",
       "facts": [
         "Limited-capacity standing area directly in front of Main Stage",
-        "Thursday, Friday, and Saturday single-day Pit Passes are $170 each at Front Gate Tickets",
         "Concert admission required separately",
         "Not an accessible seating location; consult ticketing team for accessible options"
       ],
       "map": "https://wefest.com/wp-content/uploads/2025/09/WE-Fest-Pit-Seating-Chart-091825.jpg"
+    },
+    {
+      "id": "pit-daily",
+      "name": "Single-Day Nicolet Law Main Stage Pit Pass",
+      "price": "$170",
+      "href": "https://wefest.frontgatetickets.com/event/r5mmuyxos5ddy257",
+      "facts": [
+        "Choose Thursday, Friday, or Saturday at checkout",
+        "Standing area in front of the Main Stage",
+        "Concert admission required separately"
+      ]
     },
     {
       "id": "camp-access",
@@ -405,6 +415,17 @@
         "Additional daily accessible parking may be purchased on arrival at Hilltop",
         "One entry per day",
         "No overnight parking; exit by 2:30 AM"
+      ]
+    },
+    {
+      "name": "Single-Day Parking",
+      "price": "$25",
+      "href": "https://wefest.frontgatetickets.com/event/9n3cmdkuifpp2thc",
+      "location": "Soo Pass Ranch",
+      "duration": "One-day pass",
+      "facts": [
+        "Choose Thursday, Friday, or Saturday at checkout",
+        "See Front Gate Tickets for arrival details"
       ]
     }
   ],
