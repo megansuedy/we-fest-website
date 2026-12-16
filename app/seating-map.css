@@ -62,3 +62,5 @@
 
 .wf-seat-popup > .wf-seat-pit-link { color: var(--rust); }
 .wf-seat-pit-link svg { flex-shrink: 0; }
+
+.wf-seating-canvas > .wf-seat-popup { max-height: calc(100% - 24px); overflow-y: auto; }

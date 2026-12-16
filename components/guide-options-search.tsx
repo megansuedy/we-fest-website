@@ -21,14 +21,14 @@ function searchWords(value: string) {
 export function GuideOptionsSearch({options}: {options: readonly GuideOption[]}) {
   const resultsId = useId();
   const [query, setQuery] = useState('');
-  const [category, setCategory] = useState('');
+  const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
   const [browseAll, setBrowseAll] = useState(false);
   const terms = searchWords(query);
   const categories = [...new Set(options.map(option => option.category))];
-  const filtering = Boolean(query.trim() || category);
+  const filtering = Boolean(query.trim() || selectedCategories.length);
   const showResults = filtering || browseAll;
   const results = showResults ? options.filter(option => {
-    if (category && option.category !== category) return false;
+    if (selectedCategories.length && !selectedCategories.includes(option.category)) return false;
     const words = searchWords([option.title, option.category, option.description, option.keywords].join(' '));
     return terms.every(term => words.some(word => word.startsWith(term)));
   }) : [];
@@ -36,7 +36,7 @@ export function GuideOptionsSearch({options}: {options: readonly GuideOption[]})
   function toggleResults() {
     if (filtering) {
       setQuery('');
-      setCategory('');
+      setSelectedCategories([]);
       setBrowseAll(false);
     } else {
       setBrowseAll(open => !open);
@@ -44,15 +44,22 @@ export function GuideOptionsSearch({options}: {options: readonly GuideOption[]})
   }
 
   return <div className="wf-guide-options">
+    <fieldset className="wf-guide-category-filters" aria-controls={resultsId}>
+      <legend>What would you like to see?</legend>
+      <div>
+        {categories.map(name => <label key={name}>
+          <input type="checkbox" checked={selectedCategories.includes(name)}
+            onChange={event => {
+              const checked = event.currentTarget.checked;
+              setSelectedCategories(current => checked ? [...current, name] : current.filter(item => item !== name));
+            }} />
+          {name}
+        </label>)}
+      </div>
+    </fieldset>
     <div className="wf-filter-bar">
       <SearchField label="Search WE Fest options" value={query} onChange={setQuery}
         placeholder="Search tickets, camping, food, and more…" />
-      <label>Category
-        <select value={category} onChange={event => setCategory(event.target.value)}>
-          <option value="">All options</option>
-          {categories.map(name => <option key={name} value={name}>{name}</option>)}
-        </select>
-      </label>
       <button type="button" className="wf-guide-options-toggle" aria-expanded={showResults}
         aria-controls={resultsId} onClick={toggleResults}>
         {filtering ? 'Reset filters' : browseAll ? 'Hide options' : 'Browse all options'}

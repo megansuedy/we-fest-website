@@ -6,7 +6,7 @@ import {foodVendorId} from '@/lib/food-vendors';
 import {campgrounds} from '@/lib/camping-page';
 import {GuideOptionsSearch, type GuideOption} from '@/components/guide-options-search';
 import {FestivalButton, InnerFestivalBanner, SiteFooter, SiteHeader} from '@/components/site-chrome';
-import {PerfectFestFit, TicketPlannerLayout} from '@/components/ticket-planner';
+import {PerfectFestFit} from '@/components/ticket-planner';
 import {CampsiteCards, ParkingCards, TicketAddOnCards} from '@/components/tickets-travel-pages';
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
@@ -14,7 +14,7 @@ import festivalInfo from '@/lib/info-data.json';
 import ticketData from '@/lib/ticket-data.json';
 
 export const metadata: Metadata = {
-  title: 'Good Times Guide — WE Fest 2027',
+  title: 'The Buyers Guide — WE Fest 2027',
   description: 'Plan your WE Fest weekend with the ticket finder, campground and parking passes, festival activities, and food options.',
 };
 
@@ -87,11 +87,16 @@ export default function PlanningGuidePage() {
     <div className="wf-inner-page">
       <SiteHeader />
       <main id="main">
-        <InnerHero slug="planning-guide" title="Good Times" accent="Guide"
+        <InnerHero slug="planning-guide" title="The Buyers" accent="Guide"
           description="Find the right ticket, pick a place to stay, and explore what to do and eat at WE Fest."
           action="Buy tickets" actionHref="/tickets-passes" photoCaption="Your WE Fest weekend"
           artwork={<div className="wf-hero-photo"><FestivalImage photo={festivalPhoto('good-time-guide-hero')} /></div>} />
-        <TicketPlannerLayout planning introExtra={<GuideOptionsSearch options={guideOptions} />}>
+        <section id="ticket-finder" className="wf-ticket-finder-intro" aria-labelledby="ticket-finder-title">
+          <h2 id="ticket-finder-title">The Road to WE Fest</h2>
+          <p>Browse festival options or use the ticket finder to build your weekend checklist.</p>
+          <GuideOptionsSearch options={guideOptions} />
+        </section>
+        <div className="wf-planner-content wf-guide-content">
           <PerfectFestFit />
           <Section id="ticket-options" title="Ticket options"
             description="Choose General Admission or GA+, reserve a seat or lawn chair, or explore VIP and accessible seating.">
@@ -143,7 +148,7 @@ export default function PlanningGuidePage() {
               ))}
             </div>
           </Section>
-        </TicketPlannerLayout>
+        </div>
         <InnerFestivalBanner />
       </main>
       <SiteFooter />
