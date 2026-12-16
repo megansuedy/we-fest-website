@@ -59,3 +59,6 @@
 .wf-sold-out-tag { display: inline-block; color: #323a3d; background: #d9dcdb; border-radius: 4px; padding: 2px 5px; font-size: 13px; font-weight: 700; white-space: nowrap; }
 .wf-seat-popup-price .wf-sold-out-tag { margin-left: 8px; vertical-align: middle; }
 .wf-camp-map .wf-seat-area.is-sold-out image { filter: grayscale(1); }
+
+.wf-seat-popup > .wf-seat-pit-link { color: var(--rust); }
+.wf-seat-pit-link svg { flex-shrink: 0; }

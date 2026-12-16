@@ -15,8 +15,8 @@ const planSteps = [
  { id: 'vendors', label: 'Find food and drinks', Icon: Utensils },
 ];
 const ticketLinks: NavItem[] = [
- { label: 'Compare all tickets', href: '#admission', Icon: Ticket },
  { label: 'Seating map', href: '#seating', Icon: Map },
+ { label: 'Compare all tickets', href: '#admission', Icon: Ticket },
  { label: 'Concert add-ons', href: '#addons', Icon: PlusCircle },
  { label: 'Campsite tickets', href: '#camping-passes', Icon: Tent },
  { label: 'Camping add-ons', href: '#camping-addons', Icon: PlusCircle },
@@ -37,7 +37,7 @@ export function TicketPlannerLayout({children,travel=false,planning=false}:{chil
   : [...ticketLinks, {label:'Good Time Guide',href:'/planning-guide',Icon:Route}];
  const layout = useRef<HTMLDivElement>(null);
  const sidebar = useRef<HTMLElement>(null);
- const [active,setActive] = useState(travel ? 'directions' : planning ? 'perfect-fit' : 'admission');
+ const [active,setActive] = useState(travel ? 'directions' : planning ? 'perfect-fit' : 'seating');
  const items = planSteps.map(({id,label,Icon},index) => ({
   label, href: '#' + id, Icon, step: index + 1,
  }));
