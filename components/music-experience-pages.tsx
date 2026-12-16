@@ -98,23 +98,15 @@ function HistoryTimeline({year, onYearChange}: {year: number; onYearChange: (yea
 
 export function HistoryContent() {
   const [year, setYear] = useState(historyYears[0].year);
-  const [query, setQuery] = useState('');
   const selected = historyYears.find(lineup => lineup.year === year)!;
-  const normalizedQuery = query.toLowerCase();
-  const matchingArtists = [...selected.artists.entries()]
-    .filter(([, name]) => name.toLowerCase().includes(normalizedQuery));
   const poster = lineupPosters[year];
   const posterPath = `/assets/history/we-fest-${year}-lineup.jpg`;
 
   return <>
-    <Section id="past-lineups" kicker="The songs. The stories. The summers."
+    <Section id="past-lineups" className="wf-history-archive" kicker="The songs. The stories. The summers."
       title="A few decades of good company."
       description="Travel through the lineups published in WE Fest's official archive, from the first festival in 1983 through 2024.">
       <HistoryTimeline year={year} onYearChange={setYear}/>
-      <div className="wf-history-controls">
-        <SearchField label="Search this year's artists" value={query} onChange={setQuery}
-          placeholder={`Search the ${year} lineup…`}/>
-      </div>
       <div className={poster ? 'wf-history-stage has-poster' : 'wf-history-stage'}>
         {poster && (
           <figure className="wf-history-poster">
@@ -125,13 +117,11 @@ export function HistoryContent() {
         )}
         <div id="history-lineup" className="wf-history-lineup">
           <h3 className="wf-history-year">{year}<span>WE Fest Lineup</span></h3>
-          {matchingArtists.length ? (
-            <ul aria-label={`${year} artists`}>
-              {matchingArtists.map(([index, name]) => <li key={index}>
-                {selected.headliners[index] === name ? <strong>{name}</strong> : name}
-              </li>)}
-            </ul>
-          ) : <p className="wf-empty">No matching artists in {year}.</p>}
+          <ul aria-label={`${year} artists`}>
+            {selected.artists.map((name, index) => <li key={index}>
+              {selected.headliners[index] === name ? <strong>{name}</strong> : name}
+            </li>)}
+          </ul>
         </div>
       </div>
     </Section>

@@ -455,9 +455,13 @@
   outline-offset: -2px;
 }
 
-.wf-history-controls {
-  max-width: 580px;
-  margin: 0 0 26px;
+.wf-history-archive .wf-section-heading {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.wf-history-archive .wf-section-heading > p {
+  margin-inline: auto;
 }
 
 .wf-history-stage {
@@ -574,6 +578,7 @@
 .wf-history-gallery img {
   width: 100%;
   height: auto;
+  border: 2px solid #000;
   border-radius: 14px;
 }
 
