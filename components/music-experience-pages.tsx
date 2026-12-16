@@ -157,12 +157,6 @@ export function HistoryContent() {
 const experience = info.pages.experience;
 
 export function ExperienceContent() {
-  const [vendorQuery, setVendorQuery] = useState('');
-  const vendors = experience.vendors.filter(vendor =>
-    `${vendor.name} ${vendor.food} ${vendor.location} ${vendor.glutenFree ? 'gluten-free' : ''}`
-      .toLowerCase().includes(vendorQuery.trim().toLowerCase()),
-  );
-
   return <>
     <Section id="activities" kicker="2026 Good Times Guide" title="More than music."
       description="Explore the activities, hours, and locations from the 2026 festival. Check back for the 2027 schedule.">
@@ -196,6 +190,18 @@ export function ExperienceContent() {
         </div>
       </div>
     </Section>
+    <FoodVendors />
+  </>;
+}
+
+export function FoodVendors() {
+  const [vendorQuery, setVendorQuery] = useState('');
+  const vendors = experience.vendors.filter(vendor =>
+    `${vendor.name} ${vendor.food} ${vendor.location} ${vendor.glutenFree ? 'gluten-free' : ''}`
+      .toLowerCase().includes(vendorQuery.trim().toLowerCase()),
+  );
+
+  return (
     <Section id="vendors" kicker="Something good around every corner" title="Food Vendors"
       description="A look at the vendors in the currently published 2026 guide. The 2027 vendor list, menus, locations, and dietary offerings are not confirmed.">
       <SearchField label="Search past vendors" value={vendorQuery} onChange={setVendorQuery} placeholder="Search by vendor, food, or location…"/>
@@ -207,5 +213,5 @@ export function ExperienceContent() {
         </article>)}
       </div>
     </Section>
-  </>;
+  );
 }

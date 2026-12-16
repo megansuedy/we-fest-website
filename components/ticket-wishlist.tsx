@@ -97,7 +97,7 @@ export function WishlistContents() {
       <div className="wf-wishlist-empty">
         <h2>Your wishlist is empty</h2>
         <p>Save individual items from Tickets &amp; Passes or save a full plan from the ticket finder.</p>
-        <a className="cta" href="/tickets-passes#perfect-fit">Find my tickets <ArrowRight aria-hidden="true" /></a>
+        <a className="cta" href="/planning-guide#ticket-finder">Find my tickets <ArrowRight aria-hidden="true" /></a>
       </div>
     );
   }
@@ -126,7 +126,7 @@ export function WishlistContents() {
         <h2 id="wishlist-summary-title">Your saved plan</h2>
         <p role="status">{items.length} saved {items.length === 1 ? 'item' : 'items'}</p>
         <p>Saved in this browser. Purchase items through their Front Gate Tickets links. Final prices, fees, and availability are confirmed at checkout.</p>
-        <a href="/tickets-passes#perfect-fit"><ChevronLeft aria-hidden="true" /> Back to the ticket finder</a>
+        <a href="/planning-guide#ticket-finder"><ChevronLeft aria-hidden="true" /> Back to the ticket finder</a>
       </aside>
     </div>
   );

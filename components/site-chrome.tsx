@@ -1,12 +1,13 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
-import {ArrowRight,ArrowUpRight,ChevronDown,Info,MapPin,Menu,Music2,Sparkles,Tent,Ticket,X} from "lucide-react";
+import {ArrowRight,ArrowUpRight,CalendarDays,ChevronDown,Info,MapPin,Menu,Music2,Sparkles,Tent,Ticket,X} from "lucide-react";
 import {Button} from "@/components/ui/button";
 import {HeaderSiteSearch} from "@/components/site-search";
 import {WishlistLink} from "@/components/ticket-wishlist";
 
 const navigation={
  tickets:{Icon:Ticket,title:'Tickets & Passes',href:'/tickets-passes',links:[['VIP Experience','/vip-experience']]},
+ planning:{Icon:CalendarDays,title:'Planning Guide',href:'/planning-guide',links:[]},
  stay:{Icon:Tent,title:'Stay',href:'/stay',links:[['Camping','/camping'],['Off Site Lodging','/off-site-lodging']]},
  arrival:{Icon:MapPin,title:'Getting There',href:'/map-parking',links:[]},
  music:{Icon:Music2,title:'Music',href:'/music',links:[['Our Lineup','/music'],['Festival History','/festival-history']]},
@@ -17,12 +18,12 @@ const siteNavigation = Object.values({
  ...navigation,
  tickets: {
   ...navigation.tickets,
-  links: [['Find Your Ticket', '/tickets-passes#ticket-finder'], ...navigation.tickets.links],
+  links: [['Find Your Ticket', '/planning-guide#ticket-finder'], ...navigation.tickets.links],
  },
 });
 const footerColumns = [
  [navigation.tickets, navigation.music, navigation.experience, navigation.arrival],
- [navigation.stay],
+ [navigation.planning, navigation.stay],
  [navigation.info],
 ];
 const socialLinks=[['Facebook','facebook','https://www.facebook.com/wefestmn/'],['Instagram','instagram','https://www.instagram.com/wefestmn/'],['X','x','https://x.com/wefestmn'],['YouTube','youtube','https://www.youtube.com/channel/UC4l4mIQVZ75zJxrkhTXWv2g'],['Spotify','spotify','https://open.spotify.com/user/31ewhqpexz2guqzbzgqy7gt4jyrq']];

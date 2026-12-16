@@ -42,6 +42,15 @@
     ]
   },
   {
+    "slug": "planning-guide",
+    "title": "Planning Guide",
+    "parent": "home",
+    "group": "Main",
+    "description": "Plan your WE Fest weekend with tickets, camping, parking, activities, and food.",
+    "photo": "69-755.webp",
+    "sections": ["Ticket finder", "Ticket options", "Camping and lodging", "Camping add-ons", "Parking passes", "Festival activities", "Food vendors", "Before you go"]
+  },
+  {
     "slug": "vip-experience",
     "title": "VIP Experience",
     "parent": "tickets-passes",

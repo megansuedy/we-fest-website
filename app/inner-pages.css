@@ -763,3 +763,23 @@
 @media (max-width: 760px) {
   .wf-wristband-steps { grid-template-columns: 1fr; }
 }
+
+.wf-planning-intro h1 {
+  font-size: clamp(56px, 8vw, 110px);
+  line-height: 1;
+  margin-block: 10px 16px;
+}
+.wf-planning-intro .cta { margin-top: 24px; }
+.wf-planning-ticket-list { list-style: none; padding: 0; margin: 0 0 24px; }
+.wf-planning-ticket-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--wf-border);
+  font-size: 21px;
+}
+.wf-planning-ticket-list a { text-decoration: underline; text-underline-offset: 3px; }
+.wf-planning-ticket-list a svg { display: inline-block; width: 16px; height: 16px; margin-left: 8px; }
+.wf-planning-ticket-list strong { white-space: nowrap; }

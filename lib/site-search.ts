@@ -8,7 +8,7 @@ export type SiteSearchEntry = {
 };
 
 const shortcuts: SiteSearchEntry[] = [
-  {title: 'Camping passes', page: 'Tickets & Passes', href: '/tickets-passes#camping-passes',
+  {title: 'Camping passes', page: 'Planning Guide', href: '/planning-guide#camping-passes',
     text: 'Buy campsite and campground access passes, compare standard and electric sites.'},
   {title: 'Wristband help', page: 'Wristband Activation', href: '/wristband-activation',
     text: 'Register your wristband, set up cashless payments, get a replacement, or reset your PIN.'},
