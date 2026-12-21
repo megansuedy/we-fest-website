@@ -2,12 +2,13 @@
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {useEffect,useState} from "react";
-import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned,Accessibility,Armchair,Crown,UsersRound,type LucideIcon} from "lucide-react";
+import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned,Accessibility,Armchair,CarFront,Crown,PlusCircle,UsersRound,type LucideIcon} from "lucide-react";
 import data from "@/lib/ticket-data.json";
 import {seatingPrices, seatingTiers} from "@/lib/seating-map";
 import {FestivalButton} from "@/components/site-chrome";
 import {FeatureList,InfoCard,MapViewer,Note,SearchField,Section} from "@/components/inner-ui";
 
+import {SeatingMap} from "@/components/seating-map";
 import {CampgroundMap} from "@/components/campground-map";
 import {FestivalMapTabs} from "@/components/festival-map-tabs";
 import {TicketPlannerLayout} from "@/components/ticket-planner";
@@ -154,8 +155,19 @@ export function TicketsContent(){
       </span>
      </label>
     ))}
+    <a href="#addons" className="wf-ticket-type-tile wf-ticket-category-addons">
+     <span><PlusCircle aria-hidden="true"/>Concert Add-ons</span>
+    </a>
    </div>
   </fieldset>
+  <div className="wf-ticket-type-grid wf-ticket-pass-grid">
+   <a href="#camping-passes" className="wf-ticket-type-tile wf-ticket-category-camping">
+    <span><Tent aria-hidden="true"/>Camping Passes</span>
+   </a>
+   <a href="#parking" className="wf-ticket-type-tile wf-ticket-category-parking">
+    <span><CarFront aria-hidden="true"/>Parking Passes</span>
+   </a>
+  </div>
   <label>Sort by<select value={sort} onChange={e=>setSort(e.target.value)}><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></label></div>{query.trim()?<div className="wf-page-search-results" aria-label="Page search results"><div className="wf-search-results-heading"><p role="status">{matches.length} {matches.length===1?'result':'results'} on this page for “{query}”</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>{matches.length?<ul>{matches.map(result=><li key={result.id}><a href={'#'+result.id} onClick={event=>visitSearchResult(event,result.id)}><span>{result.category}</span><h3>{result.title}</h3><p>{result.text}</p><ArrowUpRight aria-hidden="true"/></a></li>)}</ul>:<p>No matches on this page. Try “reserved,” “payment plan,” or “VIP.”</p>}</div>:null}<p className="wf-results" role="status">{ticketCount} ticket {ticketCount===1?'option':'options'}</p>
  {sort === 'featured' ? <div className="wf-ticket-groups">{groups.map(group=>(
   <section key={group.key} className={`wf-ticket-group wf-ticket-category-${group.key}`} aria-labelledby={`ticket-group-${group.key}`}>
@@ -178,6 +190,7 @@ export function TicketsContent(){
    </div>
   </Section>
   <Section id="camping-addons" className="wf-ticket-addons" title="Camping add-ons">
+   <CampPurchaseNote />
    <TicketAddOnCards camping />
   </Section>
   <Section id="parking" title="Parking passes">
@@ -185,12 +198,14 @@ export function TicketsContent(){
   </Section>
   <Section id="groups" tone="blue"><div className="wf-split"><div><p className="wf-eyebrow">Bring your people</p><h2>A whole crew of country fans.</h2><p>Buying 10 or more VIP or Reserved seats? Group sales offers personalized seating help and payment-plan options.</p><FestivalButton href="/contact-us?topic=Tickets">Ask about group tickets</FestivalButton></div><FestivalImage className="wf-rounded-photo" photo={festivalPhoto('tickets-group')} loading="lazy"/></div></Section></TicketPlannerLayout>;
 }
+export function CampPurchaseNote() {
+ return <div id="camp-purchase-note">
+  <Note>A campsite, campground access wristband, and concert ticket are separate purchases. Each person entering a campground needs a wristband.</Note>
+ </div>;
+}
+
 export function CampsiteCards() {
- return <>
-  <div id="camp-purchase-note">
-   <Note>A campsite, campground access wristband, and concert ticket are separate purchases. Each person entering a campground needs a wristband.</Note>
-  </div>
-  <div className="wf-card-grid two">
+ return <div className="wf-card-grid two">
    {[data.camping.standard, data.camping.electric].map((site, index) => {
     const id = 'camp-pass-' + index;
     return <InfoCard key={id} id={id} title={site.name} href={site.href}
@@ -199,8 +214,7 @@ export function CampsiteCards() {
      <FeatureList items={site.facts} />
     </InfoCard>;
    })}
-  </div>
- </>;
+ </div>;
 }
 export function TicketAddOnCards({camping}: {camping: boolean}) {
  return (
@@ -210,6 +224,13 @@ export function TicketAddOnCards({camping}: {camping: boolean}) {
       label="Buy now" linkStyle="button" headingAction={<WishlistHeart id={'addon-'+addOn.id}/>}>
      <p className="wf-card-price">{addOn.price}</p>
      {'facts' in addOn ? <FeatureList items={addOn.facts!}/> : <p>Early arrival for VIP campers. Select your arrival option at checkout.</p>}
+     {(addOn.id === 'pit' || addOn.id === 'pit-daily') && (
+      <details className="wf-ticket-map">
+       <summary>View Pit Pass location</summary>
+       <SeatingMap variant="pit" pitPassId={addOn.id}
+        title="Main Stage Pit standing area" compact showHeading={false}/>
+      </details>
+     )}
     </InfoCard>
    ))}
   </div>

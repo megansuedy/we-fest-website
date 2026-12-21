@@ -7,7 +7,7 @@ import {campgrounds} from '@/lib/camping-page';
 import {GuideOptionsSearch, type GuideOption} from '@/components/guide-options-search';
 import {FestivalButton, InnerFestivalBanner, SiteFooter, SiteHeader} from '@/components/site-chrome';
 import {PerfectFestFit} from '@/components/ticket-planner';
-import {CampsiteCards, ParkingCards, TicketAddOnCards} from '@/components/tickets-travel-pages';
+import {CampPurchaseNote, CampsiteCards, ParkingCards, TicketAddOnCards} from '@/components/tickets-travel-pages';
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import festivalInfo from '@/lib/info-data.json';
@@ -114,6 +114,7 @@ export default function PlanningGuidePage() {
             </div>
           </Section>
           <Section id="camping-passes" title="Camping and lodging" description="Choose a standard or electric campsite at Soo Pass Ranch, or stay off-site near Detroit Lakes.">
+            <CampPurchaseNote />
             <CampsiteCards />
             <div className="wf-actions">
               <a className="wf-inline-link" href="/camping">Compare campgrounds and see arrival details<ArrowUpRight aria-hidden="true" /></a>

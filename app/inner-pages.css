@@ -96,9 +96,16 @@
 }
 .wf-ticket-type-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 10px;
 }
+.wf-ticket-type-grid.wf-ticket-pass-grid {
+  flex: 0 0 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.wf-ticket-category-addons { --ticket-color: #28616a; }
+.wf-ticket-category-camping { --ticket-color: #3e5832; }
+.wf-ticket-category-parking { --ticket-color: #795011; }
 .wf-ticket-type-tile > span {
   display: flex;
   height: 100%;
@@ -130,11 +137,12 @@
   border-color: var(--ticket-color, var(--blue));
   color: #fffaf0;
 }
+.wf-ticket-type-tile:focus-visible,
 .wf-ticket-type-tile > input:focus-visible + span {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .wf-ticket-type-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .wf-ticket-card .wf-ticket-top {
