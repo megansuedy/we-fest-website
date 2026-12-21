@@ -234,10 +234,13 @@ function CampgroundMarkers(handlers: MapMarkerHandlers) {
   </>;
 }
 
-export function CampgroundMap({onCampgroundLink, campgroundPath = '', highlightAccessibility = false}: {
+export function CampgroundMap({onCampgroundLink, campgroundPath = '', highlightAccessibility = false, showLegend = true, footerLink, campgroundLinkLabel = 'See campground details'}: {
   onCampgroundLink?: (id: string) => void;
   campgroundPath?: string;
+  campgroundLinkLabel?: string;
   highlightAccessibility?: boolean;
+  showLegend?: boolean;
+  footerLink?: {href: string; label: string};
 }) {
   const mapBody = useRef<HTMLDivElement>(null);
   const mapScroll = useRef<HTMLDivElement>(null);
@@ -332,19 +335,21 @@ export function CampgroundMap({onCampgroundLink, campgroundPath = '', highlightA
               <p className="wf-camp-map-facts">{camp.concerts} <span aria-hidden="true">·</span> {camp.power}</p>
               <CampsitePricing id={camp.id} pinned={!!selected} />
               {selected && <a className="wf-camp-map-details-link" href={campgroundPath + '#campground-' + camp.id}
-                onClick={() => { dismiss(); onCampgroundLink?.(camp.id); }}>See campground details <ArrowDown aria-hidden="true"/></a>}
+                onClick={() => { dismiss(); onCampgroundLink?.(camp.id); }}>{campgroundLinkLabel} <ArrowDown aria-hidden="true"/></a>}
             </>}
           </div>
         )}
       </div>
       <div className="wf-camp-map-foot">
-        <ul className="wf-camp-map-key" aria-label="Map legend">
+        {showLegend && <ul className="wf-camp-map-key" aria-label="Map legend">
           {(Object.keys(symbolStyles) as SymbolKind[]).map(kind => <li key={kind}>
             <svg viewBox="-15 -15 30 30" aria-hidden="true"><MapSymbol kind={kind}/></svg>{symbolStyles[kind].label}
           </li>)}
-        </ul>
+        </ul>}
         <p>Hover over a marker for details. Select a campground to see purchase links. Locations are approximate. Restrooms are available in every campground.</p>
-        <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>
+        {footerLink
+          ? <a href={footerLink.href}>{footerLink.label}</a>
+          : <a href={officialCampgroundMap} target="_blank" rel="noreferrer">Open official ranch map</a>}
       </div>
     </div>
   );

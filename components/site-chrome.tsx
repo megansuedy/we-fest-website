@@ -19,6 +19,10 @@ const siteNavigation = Object.values({
   ...navigation.tickets,
   links: [['Find Your Ticket', navigation.tickets.href], ...navigation.tickets.links],
  },
+ experience: {
+  ...navigation.experience,
+  links: [['WE Fest Experiences', navigation.experience.href], ...navigation.experience.links],
+ },
 });
 const footerColumns = [
  [navigation.tickets, navigation.music, navigation.experience, navigation.arrival],

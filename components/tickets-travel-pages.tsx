@@ -2,7 +2,7 @@
 import {FestivalImage} from '@/components/festival-image';
 import {festivalPhoto} from '@/lib/festival-photos';
 import {useEffect,useState} from "react";
-import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned} from "lucide-react";
+import {ArrowUpRight,Check,MapPin,Tent,Plug,BedDouble,CalendarDays,Ticket,Hotel,Waves,House,Bus,MapPinned,Accessibility,Armchair,Crown,UsersRound,type LucideIcon} from "lucide-react";
 import data from "@/lib/ticket-data.json";
 import {seatingPrices, seatingTiers} from "@/lib/seating-map";
 import {FestivalButton} from "@/components/site-chrome";
@@ -14,11 +14,15 @@ import {TicketPlannerLayout} from "@/components/ticket-planner";
 import {WishlistHeart} from "@/components/ticket-wishlist";
 
 const mapPath=(name:string)=>'/assets/inner/map-'+name+'.jpg';
-const ticketGroups: readonly {key:string; label:string; ids:readonly string[]}[] = [
- {key:'vip',label:'VIP',ids:['vip']},
- {key:'premium',label:'Premium Seating',ids:['reserved','grandstand-deck','lower-grandstand','reserved-lawn-chair']},
- {key:'ga',label:'GA',ids:['general-admission','ga-plus']},
- {key:'accessible',label:'Accessible',ids:['accessible-seats']},
+const ticketGroups: readonly {key:string; label:string; Icon:LucideIcon; ids:readonly string[]}[] = [
+ {key:'vip',label:'VIP',Icon:Crown,ids:['vip']},
+ {key:'premium',label:'Premium Seating',Icon:Armchair,ids:['reserved','grandstand-deck','lower-grandstand','reserved-lawn-chair']},
+ {key:'ga',label:'GA',Icon:UsersRound,ids:['general-admission','ga-plus']},
+ {key:'accessible',label:'Accessible',Icon:Accessibility,ids:['accessible-seats']},
+];
+const ticketTypeFilters = [
+ {key:'all', label:'All tickets', Icon:Ticket},
+ ...ticketGroups,
 ];
 const ticketCardLabels: Record<string,string> = {
  vip:'The VIP Life',
@@ -46,7 +50,7 @@ const ticketPageIndex:TicketPageResult[]=[
  })),
  {id:'camp-map',title:'Campground map',category:'Maps',text:'Find campsite prices and buy standard and electric campsites at Soo Pass Ranch.',keywords:'camping'},
  {id:'seating',title:'Concert Seating Map',category:'Maps',text:'Explore the concert bowl: VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas. View full map and seating locations.',keywords:'chart overview stage'},
- {id:'admission',title:'Wednesday kickoff & payment plans',category:'Ticket information',text:'3-day concert tickets include the Wednesday kickoff. Payment plans from $50 down. Four days. Your way. From a lawn chair in the bowl to the full VIP experience, choose how you want to spend your weekend.'},
+ {id:'admission',title:'Wednesday kickoff & payment plans',category:'Ticket information',text:'3-day concert tickets include the Wednesday kickoff. Payment plans from $50 down. Four days. Your way.'},
  {id:'ticket-price-note',title:'Prices, fees & availability',category:'Ticket information',text:ticketPriceNote},
  {id:'groups',title:'Group ticket sales',category:'Groups',text:'Buying 10 or more VIP or Reserved seats? Group sales offers personalized seating help and payment-plan options. Ask about group tickets. Bring your people. A whole crew of country fans.'},
 ];
@@ -69,6 +73,32 @@ function TicketTierPrices({ticketId}: {ticketId: string}) {
    </li>)}
   </ul>
  </details>;
+}
+
+function AdmissionCard({ticket, category, Heading = "h4"}: {ticket: (typeof data.tickets)[number]; category: string; Heading?: "h3" | "h4"}) {
+ return <article className={`wf-ticket-card wf-ticket-category-${category}`} id={ticket.id}>
+  <div className="wf-ticket-top">
+   <span>{ticketCardLabels[ticket.id]}</span>
+   <WishlistHeart id={ticket.id}/>
+  </div>
+  <Heading className="wf-ticket-card-title">{ticket.name.replace('3-Day ', '')}</Heading>
+  <p className="wf-ticket-price">{ticket.price}<small>3-day ticket · USD</small></p>
+  <TicketTierPrices ticketId={ticket.id}/>
+  <FeatureList items={ticket.features}/>
+  {'accessibility' in ticket && <p className="wf-small-note">{ticket.accessibility}</p>}
+  <div className="wf-ticket-bottom">
+   <FestivalButton href={ticket.href}>Buy now</FestivalButton>
+   {ticket.id === 'vip' && <a href="/vip-experience" className="wf-inline-link">Explore VIP<ArrowUpRight/></a>}
+  </div>
+  {ticket.id === 'general-admission' && <div className="wf-ticket-suggested-addon">
+   <span>Suggested add-on</span>
+   <a className="wf-inline-link" href="#addons">Explore Pit Passes <ArrowUpRight aria-hidden="true"/></a>
+  </div>}
+  <details className="wf-ticket-map">
+   <summary>View seating location</summary>
+   <MapViewer src={mapPath(ticket.id)} title={ticket.name+' seating map'} compact/>
+  </details>
+ </article>;
 }
 
 const normalizeTicketSearch=(value:string)=>value.toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -98,29 +128,53 @@ export function TicketsContent(){
 
  const groups=ticketGroups.filter(group=>kind==='all'||kind===group.key).map(group=>({
   ...group,
-  tickets:data.tickets.filter(ticket=>group.ids.includes(ticket.id))
-   .sort((a,b)=>sort==='price'?a.minPrice-b.minPrice:0),
+  tickets:data.tickets.filter(ticket=>group.ids.includes(ticket.id)),
  })).filter(group=>group.tickets.length);
+ const pricedTickets = sort === 'featured' ? [] : groups
+  .flatMap(group => group.tickets.map(ticket => ({ticket, category:group.key})))
+  .sort((a,b) => sort === 'price-asc'
+   ? a.ticket.minPrice - b.ticket.minPrice
+   : b.ticket.minPrice - a.ticket.minPrice);
  const ticketCount=groups.reduce((count,group)=>count+group.tickets.length,0);
  const terms=normalizeTicketSearch(query).split(' ').filter(Boolean);const matches=terms.length?ticketPageIndex.filter(entry=>{const text=normalizeTicketSearch([entry.title,entry.category,entry.text,entry.keywords??''].join(' '));return terms.every(term=>text.split(' ').some(word=>word.startsWith(term)))}):[];
  const visitSearchResult=(event:React.MouseEvent<HTMLAnchorElement>,id:string)=>{event.preventDefault();setKind('all');setQuery('');requestAnimationFrame(()=>requestAnimationFrame(()=>{const el=document.getElementById(id);if(el){history.pushState(null,'','#'+id);el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}}));};
  return <TicketPlannerLayout>
  <section id="seating" className="wf-ticket-seating-overview"><MapViewer src={mapPath('seating')} title="Concert Seating Map" description="VIP, Reserved, Grandstand, Lawn Chair, General Admission, and GA+ areas." minimal/></section>
- <Section id="admission" kicker="Four days. Your way." title="Compare ticket and pass options" description="From a lawn chair in the bowl to the full VIP experience, choose how you want to spend your weekend."><div className="wf-ticket-facts"><span><CalendarDays/>3-day concert tickets</span><span><Check/>Wednesday kickoff included</span><span><Ticket/>Payment plans from $50 down</span></div><div className="wf-filter-bar"><SearchField label="Search this page" value={query} onChange={setQuery} placeholder="Search tickets, campsites, add-ons, or parking…"/><label>Ticket type<select value={kind} onChange={e=>setKind(e.target.value)}><option value="all">All tickets</option>{ticketGroups.map(group=><option key={group.key} value={group.key}>{group.key==='ga'?'GA (General Admission)':group.label}</option>)}</select></label><label>Sort by<select value={sort} onChange={e=>setSort(e.target.value)}><option value="featured">Featured</option><option value="price">Category price: low to high</option></select></label></div>{query.trim()?<div className="wf-page-search-results" aria-label="Page search results"><div className="wf-search-results-heading"><p role="status">{matches.length} {matches.length===1?'result':'results'} on this page for “{query}”</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>{matches.length?<ul>{matches.map(result=><li key={result.id}><a href={'#'+result.id} onClick={event=>visitSearchResult(event,result.id)}><span>{result.category}</span><h3>{result.title}</h3><p>{result.text}</p><ArrowUpRight aria-hidden="true"/></a></li>)}</ul>:<p>No matches on this page. Try “reserved,” “payment plan,” or “VIP.”</p>}</div>:null}<p className="wf-results" role="status">{ticketCount} ticket {ticketCount===1?'option':'options'}</p>
- <div className="wf-ticket-groups">{groups.map(group=>(
+ <Section id="admission" kicker="Four days. Your way." title="Compare ticket and pass options"><div className="wf-ticket-facts"><span><CalendarDays/>3-day concert tickets</span><span><Check/>Wednesday kickoff included</span><span><Ticket/>Payment plans from $50 down</span></div><div className="wf-filter-bar"><SearchField label="Search this page" value={query} onChange={setQuery} placeholder="Search tickets, campsites, add-ons, or parking…"/>
+  <fieldset className="wf-ticket-type-filter">
+   <legend>Ticket type</legend>
+   <div className="wf-ticket-type-grid">
+    {ticketTypeFilters.map(({key,label,Icon})=>(
+     <label key={key} className={`wf-ticket-type-tile wf-ticket-category-${key}`}>
+      <input className="sr-only" type="radio" name="ticket-type" value={key}
+       checked={kind===key} onChange={()=>setKind(key)}/>
+      <span>
+       <Icon aria-hidden="true"/>
+       {key==='ga'?'GA (General Admission)':label}
+      </span>
+     </label>
+    ))}
+   </div>
+  </fieldset>
+  <label>Sort by<select value={sort} onChange={e=>setSort(e.target.value)}><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></label></div>{query.trim()?<div className="wf-page-search-results" aria-label="Page search results"><div className="wf-search-results-heading"><p role="status">{matches.length} {matches.length===1?'result':'results'} on this page for “{query}”</p><button type="button" onClick={()=>setQuery('')}>Clear search</button></div>{matches.length?<ul>{matches.map(result=><li key={result.id}><a href={'#'+result.id} onClick={event=>visitSearchResult(event,result.id)}><span>{result.category}</span><h3>{result.title}</h3><p>{result.text}</p><ArrowUpRight aria-hidden="true"/></a></li>)}</ul>:<p>No matches on this page. Try “reserved,” “payment plan,” or “VIP.”</p>}</div>:null}<p className="wf-results" role="status">{ticketCount} ticket {ticketCount===1?'option':'options'}</p>
+ {sort === 'featured' ? <div className="wf-ticket-groups">{groups.map(group=>(
   <section key={group.key} className={`wf-ticket-group wf-ticket-category-${group.key}`} aria-labelledby={`ticket-group-${group.key}`}>
    <h3 id={`ticket-group-${group.key}`}>{group.label}</h3>
-   <div className="wf-ticket-grid">{group.tickets.map(t=><article className={`wf-ticket-card ${t.id==='ga-plus'?'wf-ticket-featured':''}`} key={t.id} id={t.id}><div className="wf-ticket-top"><span>{ticketCardLabels[t.id]}</span><WishlistHeart id={t.id}/></div><h4 className="wf-ticket-card-title">{t.name.replace('3-Day ','')}</h4><p className="wf-ticket-price">{t.price}<small>3-day ticket · USD</small></p><TicketTierPrices ticketId={t.id}/><FeatureList items={t.features}/>{'accessibility' in t?<p className="wf-small-note">{t.accessibility}</p>:null}<div className="wf-ticket-bottom"><FestivalButton href={t.href}>Buy now</FestivalButton>{t.id==='vip'?<a href="/vip-experience" className="wf-inline-link">Explore VIP<ArrowUpRight/></a>:null}</div>{t.id==='general-admission' && <div className="wf-ticket-suggested-addon">
-    <span>Suggested add-on</span>
-    <a className="wf-inline-link" href="#addons">Explore Pit Passes <ArrowUpRight aria-hidden="true"/></a>
-   </div>}<details className="wf-ticket-map"><summary>View seating location</summary><MapViewer src={mapPath(t.id)} title={t.name+' seating map'} compact/></details></article>)}</div>
+   <div className="wf-ticket-grid">{group.tickets.map(ticket=>(
+    <AdmissionCard key={ticket.id} ticket={ticket} category={group.key}/>
+   ))}</div>
   </section>
- ))}</div>
+ ))}</div> : <div className="wf-ticket-grid">
+  {pricedTickets.map(({ticket, category})=>(
+   <AdmissionCard key={ticket.id} ticket={ticket} category={category} Heading="h3"/>
+  ))}
+ </div>}
  {!ticketCount&&<div className="wf-empty"><p>No ticket types match that search.</p><button onClick={()=>{setQuery('');setKind('all')}}>Reset filters</button></div>}<div id="ticket-price-note"><Note>{ticketPriceNote}</Note></div></Section><Section id="addons" className="wf-ticket-addons" title="Concert add-ons"><TicketAddOnCards camping={false}/></Section><Section id="camping-passes" title="Campsite tickets" description="Choose a standard or electric campsite at Soo Pass Ranch.">
    <CampsiteCards />
    <div id="camp-map" className="wf-ticket-camp-map">
     <h3>Campground map</h3>
-    <CampgroundMap campgroundPath="/camping" />
+    <CampgroundMap campgroundPath="/camping" showLegend={false}
+     footerLink={{href:"/camping",label:"More Info on Campsites"}}/>
    </div>
   </Section>
   <Section id="camping-addons" className="wf-ticket-addons" title="Camping add-ons">
@@ -150,7 +204,7 @@ export function CampsiteCards() {
 }
 export function TicketAddOnCards({camping}: {camping: boolean}) {
  return (
-  <div className="wf-card-grid three">
+  <div className={camping ? "wf-card-grid two" : "wf-card-grid three"}>
    {data.addOns.filter(addOn => camping !== addOn.id.startsWith('pit')).map(addOn => (
     <InfoCard key={addOn.id} id={'addon-'+addOn.id} title={addOn.name} href={addOn.href}
       label="Buy now" linkStyle="button" headingAction={<WishlistHeart id={'addon-'+addOn.id}/>}>
@@ -290,7 +344,11 @@ export function MapParkingContent() {
     </Section>
 
     <Section id="maps" className="wf-travel-maps" title="Festival maps">
-      <FestivalMapTabs />
+      <FestivalMapTabs ranchMapOptions={{
+        showLegend: false,
+        campgroundLinkLabel: "More info on camping",
+        footerLink: {href: "/camping", label: "More Camping Information"},
+      }} />
     </Section>
 
     <Section id="parking" className="wf-travel-tilt" title="Park your ride. Find your people.">

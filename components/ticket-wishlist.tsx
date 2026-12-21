@@ -66,8 +66,8 @@ export function WishlistHeart({id}: {id: string}) {
               <Heart aria-hidden="true" />
             </button>
           </TooltipTrigger>
-          <TooltipContent sideOffset={8} className="text-sm">
-            {saved ? 'Remove from wishlist' : 'Add to wishlist'}
+          <TooltipContent sideOffset={15} lineArrow className="wf-wishlist-tooltip">
+            {saved ? 'Remove from Wishlist' : 'Add to Wishlist'}
           </TooltipContent>
         </Tooltip>
       </TooltipProvider>

@@ -31,6 +31,24 @@
 .wf-ticket-featured{box-shadow:inset 0 5px var(--gold)}
 .wf-ticket-featured .wf-ticket-top{background:var(--gold)}
 .wf-badge{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.wf-badge-prohibited {
+  background: #a52832;
+  border-color: #a52832;
+  color: #fffaf0;
+}
+.wf-packing-list-compact { grid-template-columns: minmax(0, 1fr); }
+.wf-packing-list-compact > label {
+  align-items: flex-start;
+  padding: 8px 0;
+  font-size: 20px;
+  line-height: 1.3;
+}
+.wf-packing-list-compact > label:last-child { border-bottom: 0; }
+.wf-packing-list-compact input {
+  flex: none;
+  margin-top: 3px;
+  accent-color: var(--blue);
+}
 .wf-artist-card>div>span{background:var(--gold);color:var(--blue)}
 .wf-tone-blue .wf-eyebrow,.wf-tone-blue .wf-card-price,.wf-tone-blue .wf-note>span,.wf-tone-blue .wf-feature-list svg,.wf-tone-blue .wf-feature-icon{color:var(--gold)}
 .wf-tone-teal .wf-steps li>span{color:var(--blue);border-color:var(--blue)}
@@ -66,6 +84,59 @@
 .wf-ticket-category-premium{--ticket-color:#a83919}
 .wf-ticket-category-ga{--ticket-color:#356443}
 .wf-ticket-category-accessible{--ticket-color:#665277}
+
+.wf-ticket-type-filter {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+.wf-ticket-type-filter legend {
+  margin-bottom: 6px;
+  color: var(--blue);
+  font-size: 15px;
+}
+.wf-ticket-type-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+.wf-ticket-type-tile > span {
+  display: flex;
+  height: 100%;
+  min-height: 78px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 8px;
+  border: 1px solid var(--wf-border);
+  border-radius: 8px;
+  background: #fffef9;
+  color: var(--ticket-color, var(--blue));
+  cursor: pointer;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+.wf-ticket-type-tile svg {
+  width: 22px;
+  height: 22px;
+}
+.wf-ticket-type-tile:hover > span {
+  border-color: currentColor;
+}
+.wf-ticket-type-tile > input:checked + span {
+  background: var(--ticket-color, var(--blue));
+  border-color: var(--ticket-color, var(--blue));
+  color: #fffaf0;
+}
+.wf-ticket-type-tile > input:focus-visible + span {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .wf-ticket-type-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .wf-ticket-card .wf-ticket-top {
   margin: calc(-1 * var(--ticket-inset)) calc(-1 * var(--ticket-inset)) 24px;
   padding: 8px var(--ticket-inset);
@@ -93,11 +164,12 @@
 /* Pass families use lighter shades of the festival palette. */
 .wf-planner-content #addons{--pass-surface:#e0eff2;--pass-accent:#43919d;--pass-ink:#28616a}
 .wf-planner-content #camping-passes{--pass-surface:#e5eddf;--pass-accent:#6a824f;--pass-ink:#3e5832;background:transparent;border-radius:0}
+.wf-planner-content #camping-addons{--pass-surface:#f3e3d9;--pass-accent:#ad6346;--pass-ink:#773a25}
 .wf-planner-content #parking{--pass-surface:#fae9c9;--pass-accent:#d39934;--pass-ink:#795011}
 .wf-planner-content #camping-passes:before{display:none}
-.wf-planner-content :is(#addons,#camping-passes,#parking) .wf-info-card{background:var(--pass-surface);border-color:var(--pass-accent);border-top:5px solid var(--pass-accent)}
-.wf-planner-content :is(#addons,#camping-passes,#parking) .wf-info-card h3,.wf-planner-content :is(#addons,#camping-passes,#parking) .wf-card-price{color:var(--pass-ink)}
-.wf-planner-content :is(#addons,#camping-passes,#parking) .wf-feature-list>li>svg{color:var(--pass-ink)}
+.wf-planner-content :is(#addons,#camping-passes,#camping-addons,#parking) .wf-info-card{background:var(--pass-surface);border-color:var(--pass-accent);border-top:5px solid var(--pass-accent)}
+.wf-planner-content :is(#addons,#camping-passes,#camping-addons,#parking) .wf-info-card h3,.wf-planner-content :is(#addons,#camping-passes,#camping-addons,#parking) .wf-card-price{color:var(--pass-ink)}
+.wf-planner-content :is(#addons,#camping-passes,#camping-addons,#parking) .wf-feature-list>li>svg{color:var(--pass-ink)}
 /* Give the group-sales copy room before its call to action. */
 .wf-planner-content #groups .wf-split>div>p:last-of-type{margin-bottom:32px}
 

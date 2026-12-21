@@ -10,7 +10,95 @@ import {FestivalButton} from "@/components/site-chrome";
 import {FestivalMapTabs} from "@/components/festival-map-tabs";
 import {Callout,FAQList,FeatureList,InfoCard,Note,PageNav,SearchField,Section,SourceNote} from "@/components/inner-ui";
 
-export function FestivalInfoContent(){const p=data.pages['festival-info'];return <><PageNav items={[["Essentials","essentials"],["Bag & item policy","what-to-bring"],["Policies","festival-policies"],["Safety","safety"]]}/><Section id="essentials" kicker="A little planning. A great weekend." title="Good to know before you go."><div className="wf-card-grid four">{p.keyFacts.map(x=><InfoCard key={x.title} title={x.title}><p>{x.text}</p></InfoCard>)}</div><div className="wf-help-links"><a href="/tickets-passes"><Ticket/>Tickets & passes<ArrowUpRight/></a><a href="/map-parking"><MapPin/>Maps & parking<ArrowUpRight/></a><a href="/camping"><Users/>Camping details<ArrowUpRight/></a></div></Section><Section id="what-to-bring" kicker="Pack the right things" title="Ready for the concert bowl."><div className="wf-policy-columns"><div><span className="wf-badge">YES, BRING IT</span><h3>Welcome in.</h3><FeatureList items={p.allowedItems}/></div><div><span className="wf-badge">LEAVE IT AT HOME</span><h3>Not in the bowl.</h3><ul className="wf-plain-list">{p.notAllowedItems.map(x=><li key={x}>{x}</li>)}</ul></div></div><Note>Bag check: bags over 4.5 × 6.5 inches must be clear and single-compartment, with a maximum size of 12 × 6 × 12 inches. This list summarizes the live festival policy; security has final say on prohibited items.</Note></Section><Section id="festival-policies" tone="white" kicker="Look out for your people" title="Keep the good times good."><FAQList items={[{question:'Code of conduct and security',answer:'Follow festival rules and staff directions. Prohibited items may be confiscated, and violations can lead to removal without a refund. Weapons are not permitted anywhere on the ranch.'},{question:'Alcohol policy',answer:'Outside alcohol is not permitted in the concert bowl. Follow posted venue rules and directions from festival staff.'},{question:'Service animals',answer:'Pets and emotional-support animals do not qualify as service animals. Contact WE Fest in advance about bringing a service animal and completing the festival credentialing process.'}]}/><div className="wf-actions"><FestivalButton href="/accessibility-information">Accessibility information</FestivalButton><a className="wf-text-link" href="/faqs">Read the FAQs<ArrowUpRight/></a></div></Section><Section id="safety" kicker="Take care out there" title="Come prepared for the ranch."><div className="wf-card-grid three"><InfoCard title="Sun, rain, and everything between"><p>Bring sun protection, rain gear, and weather-appropriate clothing. Empty or sealed plastic water bottles are permitted under the published concert-bowl policy.</p></InfoCard><InfoCard title="Natural terrain"><p>Plan for grass, dirt, gravel, and walking distances. Rain can change ground conditions; the accessibility page explains available support.</p></InfoCard><InfoCard title="Medication"><p>Keep prescriptions in their labeled packaging with matching photo ID. Contact the festival before your visit about refrigerated medication or special medical dietary needs.</p></InfoCard></div><SourceNote href="https://wefest.com/faqs/" label="Official festival policies and FAQs"/></Section></>}
+function FestivalChecklist({items}: {items: string[]}) {
+  return (
+    <div className="wf-packing-list wf-packing-list-compact">
+      {items.map(item => (
+        <label key={item}>
+          <input type="checkbox" />
+          <span>{item}</span>
+        </label>
+      ))}
+    </div>
+  );
+}
+
+export function FestivalInfoContent() {
+  const page = data.pages['festival-info'];
+
+  return (
+    <>
+      <PageNav items={[
+        ["Essentials", "essentials"],
+        ["Bag & item policy", "what-to-bring"],
+        ["Policies", "festival-policies"],
+        ["Safety", "safety"],
+      ]} />
+      <Section id="essentials" kicker="A little planning. A great weekend." title="Good to know before you go.">
+        <div className="wf-card-grid four">
+          {page.keyFacts.map(({title, text}) => (
+            <InfoCard key={title} title={title} href={title === "Pets" ? "/contact-us" : undefined} label="Contact WE Fest">
+              <p>{text}</p>
+            </InfoCard>
+          ))}
+        </div>
+        <div className="wf-help-links">
+          <a href="/tickets-passes"><Ticket/>Tickets &amp; passes<ArrowUpRight/></a>
+          <a href="/map-parking"><MapPin/>Maps &amp; parking<ArrowUpRight/></a>
+          <a href="/camping"><Users/>Camping details<ArrowUpRight/></a>
+        </div>
+      </Section>
+      <Section id="what-to-bring" kicker="Pack the right things" title="Ready for the concert bowl.">
+        <div className="wf-policy-columns">
+          <div>
+            <span className="wf-badge">Yes, bring it</span>
+            <h3>Welcome in.</h3>
+            <FeatureList items={page.allowedItems}/>
+          </div>
+          <div>
+            <span className="wf-badge wf-badge-prohibited">Leave it at home</span>
+            <h3>Not in the bowl.</h3>
+            <ul className="wf-plain-list">
+              {page.notAllowedItems.map(item => <li key={item}>{item}</li>)}
+            </ul>
+          </div>
+        </div>
+        <Note>Bag check: bags over 4.5 × 6.5 inches must be clear and single-compartment, with a maximum size of 12 × 6 × 12 inches. This list summarizes the live festival policy; security has final say on prohibited items.</Note>
+      </Section>
+      <Section id="festival-policies" tone="white" kicker="Look out for your people" title="Keep the good times good.">
+        <FAQList items={[
+          {question:'Code of conduct and security',answer:'Follow festival rules and staff directions. Prohibited items may be confiscated, and violations can lead to removal without a refund. Weapons are not permitted anywhere on the ranch.'},
+          {question:'Alcohol policy',answer:'Outside alcohol is not permitted in the concert bowl. Follow posted venue rules and directions from festival staff.'},
+          {question:'Service animals',answer:'Pets and emotional-support animals do not qualify as service animals. Contact WE Fest in advance about bringing a service animal and completing the festival credentialing process.'},
+        ]} />
+        <div className="wf-actions">
+          <FestivalButton href="/accessibility-information">Accessibility information</FestivalButton>
+          <a className="wf-text-link" href="/faqs">Read the FAQs<ArrowUpRight/></a>
+        </div>
+      </Section>
+      <Section id="safety" kicker="Take care out there" title="Come prepared for the ranch.">
+        <div className="wf-card-grid three">
+          <InfoCard title="Sun, rain, and everything between">
+            <FestivalChecklist items={[
+              "Sunscreen",
+              "Rain gear",
+              "Weather-appropriate clothing",
+              "Sealed plastic water bottles",
+              "Empty plastic water bottles",
+            ]} />
+          </InfoCard>
+          <InfoCard title="Natural terrain">
+            <p>Plan for grass, dirt, gravel, and walking distances. Rain can change ground conditions; the accessibility page explains available support.</p>
+            <FestivalChecklist items={["Walking shoes", "Boots"]} />
+          </InfoCard>
+          <InfoCard title="Medication">
+            <p>Keep prescriptions in their labeled packaging with matching photo ID. Contact the festival before your visit about refrigerated medication or special medical dietary needs.</p>
+          </InfoCard>
+        </div>
+      </Section>
+    </>
+  );
+}
 export function FAQsContent(){const [query,setQuery]=useState(''),[category,setCategory]=useState('All questions');const items=data.pages.faqs.faqs.filter(x=>(x.question+' '+x.answer).toLowerCase().includes(query.toLowerCase())&&(category==='All questions'||x.category===category));return <><Section id="questions" kicker="A little help before the good times" title="You've got questions. We've got answers."><div className="wf-faq-search"><SearchField label="Search frequently asked questions" value={query} onChange={setQuery} placeholder="Try camping, tickets, bags…"/><div className="wf-chips">{['All questions','Concert','Tickets & passes','Camping','VIP','General'].map(x=><button key={x} aria-pressed={category===x} onClick={()=>setCategory(x)}>{x}</button>)}</div></div><p className="wf-results" role="status">{items.length} answers</p><FAQList items={items}/>{!items.length?<div className="wf-empty"><p>No answers match that search.</p><button onClick={()=>{setQuery('');setCategory('All questions')}}>Reset search</button></div>:null}<SourceNote href="https://wefest.com/faqs/"/><Callout title="Still wondering?" text="The WE Fest team can help you find the right answer." href="/contact-us" label="Get in touch" photo={festivalPhoto("faqs-contact")}/></Section></>}
 export function AccessibilityContent() {
   const page = data.pages["accessibility-information"];

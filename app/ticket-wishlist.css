@@ -1,3 +1,10 @@
+@font-face {
+  font-family: 'Caveat';
+  src: url('/fonts/caveat.ttf') format('truetype');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 .wf-header-find,
 .wf-header-wishlist {
   display: inline-flex;
@@ -140,6 +147,18 @@
   border-color: #9e330a;
 }
 .wf-wishlist-heart[aria-pressed="true"] svg { fill: currentColor; }
+.wf-wishlist-tooltip {
+  padding: 6px 12px;
+  border-radius: 5px;
+  background: var(--blue);
+  color: #fffaf0;
+  font: 700 22px/1.1 'Caveat', 'Bradley Hand', cursive;
+  white-space: nowrap;
+  box-shadow: 0 3px 10px #17252d24;
+}
+.wf-wishlist-tooltip svg {
+  color: var(--blue);
+}
 .wf-wishlist-heart-error {
   position: absolute;
   z-index: 1;

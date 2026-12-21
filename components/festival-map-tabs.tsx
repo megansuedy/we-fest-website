@@ -1,6 +1,6 @@
 "use client";
 
-import {useState} from 'react';
+import {useState, type ComponentProps} from 'react';
 import {Accessibility} from 'lucide-react';
 import {CampgroundMap} from '@/components/campground-map';
 import {VenueMap} from '@/components/venue-map';
@@ -13,7 +13,10 @@ const accessibilityNotes = {
   Seating: 'Highlighted on the seating map: Accessible VIP and the Accessible Seating Area. Ask Accessible Services about reserved, wheelchair-platform, and General Admission options.',
 };
 
-export function FestivalMapTabs({highlightAccessibility = false}: {highlightAccessibility?: boolean}) {
+export function FestivalMapTabs({highlightAccessibility = false, ranchMapOptions}: {
+  highlightAccessibility?: boolean;
+  ranchMapOptions?: Pick<ComponentProps<typeof CampgroundMap>, 'campgroundLinkLabel' | 'showLegend' | 'footerLink'>;
+}) {
   const [map, setMap] = useState<(typeof maps)[number]>('Ranch');
 
   return (
@@ -31,7 +34,7 @@ export function FestivalMapTabs({highlightAccessibility = false}: {highlightAcce
           <span>{accessibilityNotes[map]}</span>
         </p>
       )}
-      {map === 'Ranch' && <CampgroundMap campgroundPath="/camping" highlightAccessibility={highlightAccessibility} />}
+      {map === 'Ranch' && <CampgroundMap campgroundPath="/camping" highlightAccessibility={highlightAccessibility} {...ranchMapOptions} />}
       {map === 'Venue' && <VenueMap highlightAccessibility={highlightAccessibility} />}
       {map === 'Seating' && (
         <SeatingMap title="2027 seating overview" minimal highlightAccessibility={highlightAccessibility}
